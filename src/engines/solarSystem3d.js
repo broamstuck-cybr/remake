@@ -555,7 +555,7 @@ function createAnimatedSunMaterial(THREE) {
     });
 }
 
-export function mountTeenSchoolsSolar3D() {
+export function mountTeenSchoolsSolar3D(options = {}) {
     let destroyed = false;
     let rafId = 0;
     const mount = document.getElementById('tsSolar3DMount');
@@ -952,7 +952,7 @@ export function mountTeenSchoolsSolar3D() {
     // =========================================================================
     // 3.5 CHẾ ĐỘ HIỂN THỊ NHÃN: THIÊN VĂN (MẶC ĐỊNH CHẠY TRƯỚC) <-> HỆ SINH THÁI
     // =========================================================================
-    let labelMode = 'astronomy'; // 'astronomy' (mặc định chạy trước) | 'ecosystem'
+    let labelMode = options.initialMode === 'astronomy' ? 'astronomy' : 'ecosystem'; // 'ecosystem' (mặc định làm intro) | 'astronomy'
 
     function getBodySpecById(id) {
         if (id === 'sun') return SUN_SPEC;
@@ -1066,26 +1066,19 @@ export function mountTeenSchoolsSolar3D() {
     let closeupInterval = null;
 
     // Trạng thái màn mở đầu điện ảnh: Cận cảnh Trái Đất  Kéo lùi ra toàn cảnh + Nhãn rơi vào quỹ đạo
-    let isIntroPlaying = !!window.__TS_SHOULD_PLAY_INTRO;
+    let isIntroPlaying = options.playIntro !== undefined ? !!options.playIntro : true;
     let introElapsed = 0;
     let introLabelsDropped = false;
     let introStartYaw = 0.45;
-    const INTRO_HOLD_SEC = 1.05;
-    const INTRO_PULL_SEC = 2.05;
-    const INTRO_DROP_AT = 1.75;
+    const INTRO_HOLD_SEC = 0.55;
+    const INTRO_PULL_SEC = 1.65;
+    const INTRO_DROP_AT = 1.25;
     const originVec = new THREE.Vector3(0, 0, 0);
     const introEarthFocus = new THREE.Vector3();
 
-    function applyCameraFramingOffset(offsetProgress = 1) {
+    function applyCameraFramingOffset(_offsetProgress = 1) {
         const s = getSize();
-        const p = Math.max(0, Math.min(1, offsetProgress));
-        // Trên màn hình rộng ở chế độ bình thường: dịch tâm Hệ Mặt Trời sang phải ~16% và lên nhẹ 5%
-        // để vừa thoáng chữ bên trái, vừa đảm bảo toàn bộ 360° quỹ đạo Sao Hải Vương luôn nằm trọn trong khung hình!
-        if (!isFullscreen && !isCloseupMode && s.w >= 1024 && p > 0.001) {
-            camera.setViewOffset(s.w, s.h, -s.w * 0.16 * p, 0, s.w, s.h);
-        } else {
-            camera.clearViewOffset();
-        }
+        camera.clearViewOffset();
         camera.aspect = s.w / s.h;
         camera.updateProjectionMatrix();
     }
@@ -1096,9 +1089,7 @@ export function mountTeenSchoolsSolar3D() {
         const s = getSize();
         const aspect = Math.max(0.8, s.w / s.h);
         const hFov = 2 * Math.atan(Math.tan(vFov / 2) * aspect);
-        // Tính khoảng trống thực tế từ tâm Hệ Mặt Trời tới mép phải (tính cả độ lệch 16% và phối cảnh 3D gần camera)
-        const shiftRatio = (!isFullscreen && !isCloseupMode && s.w >= 1024) ? 0.16 : 0;
-        const rightHalfFrac = (1 - 2 * shiftRatio) * 0.90;
+        const rightHalfFrac = 0.90;
         const distW = (maxOrbitR / (Math.tan(hFov / 2) * rightHalfFrac)) + maxOrbitR * 0.34;
         const distH = ((maxOrbitR * Math.sin(0.45) + 4.8) / Math.tan(vFov / 2)) + maxOrbitR * 0.50;
         return Math.max(distW, distH) * (isFullscreen ? 0.88 : 1.0);
@@ -1124,6 +1115,7 @@ export function mountTeenSchoolsSolar3D() {
             clearTimeout(window.__TS_INTRO_FALLBACK_TIMER);
             window.__TS_INTRO_FALLBACK_TIMER = null;
         }
+        window.dispatchEvent(new CustomEvent('ts:solar-intro-done'));
         if (heroSection) {
             heroSection.classList.remove('is-intro-stage');
             heroSection.classList.add('is-intro-landing');
@@ -1279,6 +1271,30 @@ export function mountTeenSchoolsSolar3D() {
     }
 
     window.tsSolar3DFocus = focusBody;
+    window.tsSolar3DReplayIntro = function () {
+        if (destroyed) return;
+        const earthInit = planets.find((p) => p.spec.id === 'earth');
+        if (!earthInit) return;
+        focusedId = null;
+        exitCloseupMode();
+        isPaused = false;
+        isIntroPlaying = true;
+        introElapsed = 0;
+        introLabelsDropped = false;
+        lookCurrent.copy(earthInit.pivot.position);
+        lookCurrent.y += 0.16;
+        introStartYaw = Math.atan2(earthInit.pivot.position.x, earthInit.pivot.position.z) + 1.08;
+        camYaw = introStartYaw;
+        targetYaw = 0.45;
+        camPitch = 0.14;
+        camDist = 3.25;
+        ambient.intensity = 0.16;
+        keyFillLight.intensity = 0.12;
+        backRimLight.intensity = 0.16;
+        sunLight.intensity = 5.2;
+        if (typeof window.resetSolarHud === 'function') window.resetSolarHud();
+        updateControlsUI();
+    };
     window.tsSolar3DTogglePause = function () {
         isPaused = !isPaused;
         updateControlsUI();
@@ -1383,7 +1399,9 @@ export function mountTeenSchoolsSolar3D() {
     function animate(now) {
         if (destroyed) return;
         rafId = requestAnimationFrame(animate);
-        const dt = Math.min(0.05, (now - lastTime) / 1000);
+        const rawDt = Math.max(0, (now - lastTime) / 1000);
+        const dt = Math.min(0.05, rawDt);
+        const introDt = Math.min(0.25, rawDt);
         lastTime = now;
 
         const slideSolar = document.getElementById('tsHeroSlideSolar');
@@ -1417,7 +1435,7 @@ export function mountTeenSchoolsSolar3D() {
         let introLabelAlpha = 1;
 
         if (isIntroPlaying) {
-            introElapsed += dt;
+            introElapsed += introDt;
             const earth = planets.find((p) => p.spec.id === 'earth');
             const rawT = Math.max(0, Math.min(1, (introElapsed - INTRO_HOLD_SEC) / INTRO_PULL_SEC));
             const ease = rawT < 0.5
@@ -1442,7 +1460,7 @@ export function mountTeenSchoolsSolar3D() {
                 sunLight.intensity = 5.2 + (3.8 - 5.2) * ease;
             }
 
-            introLabelAlpha = rawT < 0.62 ? 0 : Math.min(1, (rawT - 0.62) / 0.38);
+            introLabelAlpha = rawT < 0.45 ? 0 : Math.min(1, (rawT - 0.45) / 0.55);
 
             if (introElapsed >= INTRO_DROP_AT) {
                 triggerCosmicLabelDrop();

@@ -3,7 +3,7 @@ import { HashRouter, Navigate, Route, Routes, useLocation } from "react-router-d
 import { AmbientField } from "./components/AmbientField";
 import { PixelCorgiBridge } from "./components/bridges/PixelCorgiBridge";
 import { CaremetricFooter, LunaNavbar, SearchCard } from "./components/pinui";
-import { GlassToastProvider, SkeletonGrid, ThreeUIDock } from "./components/sok";
+import { GlassToastProvider, SkeletonGrid } from "./components/sok";
 
 const HomePage = lazy(() => import("./pages/HomePage"));
 const CoursesPage = lazy(() => import("./pages/CoursesPage"));
@@ -88,8 +88,6 @@ function AppShell() {
       </div>
 
       <CaremetricFooter />
-      <div className="h-16" aria-hidden="true" />
-      <ThreeUIDock onOpenSearch={() => setSearchOpen(true)} />
       <PixelCorgiBridge />
     </div>
   );

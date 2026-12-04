@@ -6,13 +6,16 @@ import { mountTeenSchoolsSolar3D } from "../../engines/solarSystem3d.js";
 /**
  * SolarSystemBridge
  * Renders all 15+ contract DOM IDs required by solarSystem3d.js inside a clean Liquid Glass frame,
- * keeping 100% of the photorealistic WebGL2 shaders & 8-planet ecosystem navigation intact.
+ * keeping 100% of the photorealistic WebGL2 shaders & centered 8-planet Ecosystem Intro intact.
  */
 export function SolarSystemBridge() {
-  const [mode, setMode] = useState<"solar" | "ecosystem">("solar");
+  const [mode, setMode] = useState<"solar" | "ecosystem">("ecosystem");
 
   useEffect(() => {
-    const cleanup = mountTeenSchoolsSolar3D() as (() => void) | undefined;
+    const cleanup = mountTeenSchoolsSolar3D({
+      playIntro: true,
+      initialMode: "ecosystem",
+    }) as (() => void) | undefined;
     return () => {
       cleanup?.();
     };
@@ -22,6 +25,11 @@ export function SolarSystemBridge() {
     setMode(next);
     const fn = (window as unknown as { tsSolar3DSetMode?: (m: string) => void }).tsSolar3DSetMode;
     fn?.(next);
+  };
+
+  const replayIntro = () => {
+    const fn = (window as unknown as { tsSolar3DReplayIntro?: () => void }).tsSolar3DReplayIntro;
+    fn?.();
   };
 
   return (
@@ -52,8 +60,18 @@ export function SolarSystemBridge() {
             Trình duyệt chưa bật tăng tốc đồ họa 3D. Chọn hành tinh từ thanh điều hướng bên dưới.
           </div>
 
-          {/* Top Floating Glass Mode Switch */}
+          {/* Top Floating Glass Mode Switch + Replay Intro */}
           <div className="absolute top-3 left-3 z-20 flex items-center gap-1 rounded-full border border-[var(--border-glass)] bg-[var(--surface-glass)] p-1 backdrop-blur-md">
+            <button
+              id="tsTabBtnOrbit"
+              type="button"
+              onClick={() => switchMode("ecosystem")}
+              className={`min-h-[34px] rounded-full px-3 text-xs font-semibold transition-colors ${
+                mode === "ecosystem" ? "bg-[var(--accent)] text-[var(--accent-ink)]" : "text-[var(--fg-muted)] hover:text-[var(--fg)]"
+              }`}
+            >
+              Hệ sinh thái
+            </button>
             <button
               id="tsTabBtnSolar"
               type="button"
@@ -65,14 +83,14 @@ export function SolarSystemBridge() {
               Thiên văn
             </button>
             <button
-              id="tsTabBtnOrbit"
+              id="tsSolar3DReplayBtn"
               type="button"
-              onClick={() => switchMode("ecosystem")}
-              className={`min-h-[34px] rounded-full px-3 text-xs font-semibold transition-colors ${
-                mode === "ecosystem" ? "bg-[var(--accent)] text-[var(--accent-ink)]" : "text-[var(--fg-muted)] hover:text-[var(--fg)]"
-              }`}
+              onClick={replayIntro}
+              aria-label="Xem lại Intro"
+              title="Xem lại Intro"
+              className="btn-icon-only !h-[34px] !w-[34px] !min-h-[34px] !min-w-[34px]"
             >
-              Hệ sinh thái
+              <Sparkle size={15} weight="fill" />
             </button>
           </div>
 

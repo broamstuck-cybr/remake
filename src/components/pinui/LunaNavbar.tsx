@@ -15,8 +15,9 @@ import {
   UserCircle,
   X,
 } from "@phosphor-icons/react";
-import { AnimatePresence, motion } from "motion/react";
+import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { getStudentSession, type StudentSession } from "../../lib/storage";
+import { ThreeUIDock } from "../sok/ThreeUIDock";
 import { ThemeSwitch } from "./ThemeSwitch";
 
 /**
@@ -101,16 +102,75 @@ function BrandMark() {
 
 export function LunaNavbar({ onOpenSearch }: LunaNavbarProps) {
   const location = useLocation();
+  const reduceMotion = useReducedMotion();
   const [megaOpen, setMegaOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [collapsed, setCollapsed] = useState(false);
   const [session, setSession] = useState<StudentSession>(() => getStudentSession());
+  const headerRef = useRef<HTMLElement>(null);
   const megaRef = useRef<HTMLDivElement>(null);
   const hoverTimer = useRef<number | null>(null);
+  const idleTimer = useRef<number | null>(null);
+  const interactingRef = useRef(false);
+
+  const NAV_IDLE_MS = 4000;
+  const NAV_SPRING = reduceMotion
+    ? { duration: 0.01 }
+    : { type: "spring" as const, stiffness: 320, damping: 28 };
+
+  const clearIdleTimer = () => {
+    if (idleTimer.current) {
+      window.clearTimeout(idleTimer.current);
+      idleTimer.current = null;
+    }
+  };
+
+  const scheduleCollapse = () => {
+    clearIdleTimer();
+    idleTimer.current = window.setTimeout(() => {
+      if (!interactingRef.current) {
+        setCollapsed(true);
+      }
+    }, NAV_IDLE_MS);
+  };
+
+  const wakeNavbar = () => {
+    clearIdleTimer();
+    setCollapsed(false);
+  };
 
   useEffect(() => {
     setMegaOpen(false);
     setMobileOpen(false);
+    setCollapsed(false);
+    interactingRef.current = false;
+    scheduleCollapse();
+    return () => clearIdleTimer();
   }, [location.pathname]);
+
+  useEffect(() => {
+    const onOutsideDown = (e: PointerEvent) => {
+      if (headerRef.current && !headerRef.current.contains(e.target as Node)) {
+        interactingRef.current = false;
+        if (!megaOpen && !mobileOpen && !collapsed) {
+          scheduleCollapse();
+        }
+      }
+    };
+    document.addEventListener("pointerdown", onOutsideDown);
+    return () => document.removeEventListener("pointerdown", onOutsideDown);
+  }, [megaOpen, mobileOpen, collapsed]);
+
+  useEffect(() => {
+    if (megaOpen || mobileOpen) {
+      interactingRef.current = true;
+      wakeNavbar();
+      return;
+    }
+    if (!interactingRef.current && !collapsed) {
+      scheduleCollapse();
+    }
+  }, [megaOpen, mobileOpen, collapsed]);
 
   useEffect(() => {
     const onSession = (e: Event) => {
@@ -158,8 +218,78 @@ export function LunaNavbar({ onOpenSearch }: LunaNavbarProps) {
   };
 
   return (
-    <header className="sticky top-0 z-40 w-full px-3 pt-3 sm:px-6">
-      <div className="liquid-glass mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 rounded-full px-3 sm:px-5">
+    <header
+      ref={headerRef}
+      data-nav-state={collapsed ? "compact" : "expanded"}
+      className="pointer-events-none sticky top-0 z-40 flex h-[76px] w-full items-center justify-center px-3 pt-3 sm:px-6"
+    >
+      <AnimatePresence mode="popLayout" initial={false}>
+        {collapsed ? (
+          <motion.div
+            key="nav-compact-dock"
+            initial={reduceMotion ? { opacity: 0 } : { opacity: 0, scale: 0.94, y: -6 }}
+            animate={reduceMotion ? { opacity: 1 } : { opacity: 1, scale: 1, y: 0 }}
+            exit={reduceMotion ? { opacity: 0 } : { opacity: 0, scale: 0.94, y: -6 }}
+            transition={NAV_SPRING}
+            onPointerEnter={(e) => {
+              if (e.pointerType === "mouse") {
+                interactingRef.current = true;
+                wakeNavbar();
+              }
+            }}
+            onFocusCapture={() => {
+              interactingRef.current = false;
+              wakeNavbar();
+              scheduleCollapse();
+            }}
+            className="pointer-events-auto flex max-w-full justify-center"
+          >
+            <ThreeUIDock
+              embedded
+              onOpenSearch={triggerSearch}
+              onExpandNav={() => {
+                interactingRef.current = false;
+                wakeNavbar();
+                scheduleCollapse();
+              }}
+            />
+          </motion.div>
+        ) : (
+          <motion.div
+            key="nav-expanded-bar"
+            initial={reduceMotion ? { opacity: 0 } : { opacity: 0, scale: 0.97, y: -4 }}
+            animate={reduceMotion ? { opacity: 1 } : { opacity: 1, scale: 1, y: 0 }}
+            exit={reduceMotion ? { opacity: 0 } : { opacity: 0, scale: 0.97, y: -4 }}
+            transition={NAV_SPRING}
+            onPointerEnter={(e) => {
+              if (e.pointerType === "mouse") {
+                interactingRef.current = true;
+                wakeNavbar();
+              } else {
+                scheduleCollapse();
+              }
+            }}
+            onPointerMove={(e) => {
+              if (e.pointerType === "mouse") {
+                interactingRef.current = true;
+                clearIdleTimer();
+              }
+            }}
+            onPointerLeave={() => {
+              interactingRef.current = false;
+              if (!megaOpen && !mobileOpen) scheduleCollapse();
+            }}
+            onFocusCapture={() => {
+              clearIdleTimer();
+            }}
+            onBlurCapture={(e) => {
+              if (!e.currentTarget.contains(e.relatedTarget as Node | null)) {
+                interactingRef.current = false;
+                if (!megaOpen && !mobileOpen) scheduleCollapse();
+              }
+            }}
+            className="liquid-glass pointer-events-auto mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-3 rounded-full px-3 sm:px-5"
+          >
         {/* Brand */}
         <Link
           to="/"
@@ -340,7 +470,9 @@ export function LunaNavbar({ onOpenSearch }: LunaNavbarProps) {
             <List size={20} weight="regular" />
           </button>
         </div>
-      </div>
+      </motion.div>
+      )}
+      </AnimatePresence>
 
       {/* Mobile Drawer */}
       <AnimatePresence>

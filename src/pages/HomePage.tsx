@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowUpRight, Atom, Code, Compass, Planet } from "@phosphor-icons/react";
 import coursesData from "../data/courses.json";
@@ -52,10 +52,41 @@ const LEVEL_ROUTE_LABELS: Record<string, string> = {
   "/edufit": "EduFit AI",
 };
 
+const STORY_CHAPTERS = [
+  { id: "story-intro", num: "01", label: "Hệ sinh thái 3D" },
+  { id: "story-levels", num: "02", label: "Lộ trình lớp" },
+  { id: "story-rooms", num: "03", label: "Phòng thực hành" },
+  { id: "story-mastery", num: "04", label: "Luyện thi & AI" },
+  { id: "story-launch", num: "05", label: "Vào phòng học" },
+] as const;
+
 export function HomePage() {
   const levels = coursesData.levels as CourseLevel[];
   const rooms = coursesData.rooms as RoomItem[];
   const [selectedLevelId, setSelectedLevelId] = useState<string>(levels[2]?.id ?? "thpt");
+  const [activeChapter, setActiveChapter] = useState<string>("story-intro");
+
+  useEffect(() => {
+    const elements = STORY_CHAPTERS.map((c) => document.getElementById(c.id)).filter(
+      (el): el is HTMLElement => el !== null
+    );
+    if (!elements.length) return;
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((e) => e.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+        if (visible?.target.id) {
+          setActiveChapter(visible.target.id);
+        }
+      },
+      { rootMargin: "-25% 0px -45% 0px", threshold: [0.15, 0.4, 0.7] }
+    );
+
+    elements.forEach((el) => io.observe(el));
+    return () => io.disconnect();
+  }, []);
 
   const activeLevel = useMemo(
     () => levels.find((l) => l.id === selectedLevelId) ?? levels[0],
@@ -104,44 +135,135 @@ export function HomePage() {
     [rooms]
   );
 
+  const jumpToChapter = (id: string) => {
+    setActiveChapter(id);
+    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+  };
+
   return (
-    <main className="mx-auto w-full max-w-[1280px] space-y-16 px-4 pt-24 pb-24 md:px-6">
-      {/* 1. Full-bleed Obsidian Liquid Glass Hero + SolarSystemBridge */}
-      <div id="solar-stage" data-dog-poi="hero-solar">
-        <OrbitHero
-          kicker="TeenSchools · Nền tảng STEM & Hướng nghiệp"
-          headline={[
-            { text: "Học", serif: true },
-            { text: "Tương tác" },
-            { text: "Mở", breakAfter: true },
-            { text: "Tư duy" },
-            { text: "Khoa học", serif: true },
-          ]}
-          ctaLabel="Vào phòng học"
-          ctaTo="/phong-hoc"
-        >
-          <SolarSystemBridge />
-        </OrbitHero>
-      </div>
+    <main className="relative mx-auto w-full max-w-[1280px] space-y-20 px-4 pt-3 pb-24 md:px-6">
+      {/* Floating Vertical Storytelling Chapter Rail */}
+      <aside
+        aria-label="Mục lục câu chuyện trang chủ"
+        className="fixed top-1/2 right-4 z-30 hidden -translate-y-1/2 flex-col gap-1.5 rounded-full border border-[var(--border-glass)] bg-[var(--surface-glass)] p-2 shadow-xl backdrop-blur-xl xl:flex"
+      >
+        {STORY_CHAPTERS.map((chap) => {
+          const on = activeChapter === chap.id;
+          return (
+            <button
+              key={chap.id}
+              type="button"
+              onClick={() => jumpToChapter(chap.id)}
+              aria-label={`${chap.num} ${chap.label}`}
+              title={`${chap.num} · ${chap.label}`}
+              className={`group relative flex h-8 w-8 items-center justify-center rounded-full font-mono text-[11px] font-bold transition-all ${
+                on
+                  ? "bg-[var(--accent)] text-[var(--accent-ink)] scale-105"
+                  : "text-[var(--fg-muted)] hover:bg-[var(--surface-raised)] hover:text-[var(--fg)]"
+              }`}
+            >
+              {chap.num}
+            </button>
+          );
+        })}
+      </aside>
 
-      {/* 2. Rolling Digit Odometer Stats */}
-      <div data-dog-poi="odometer-stats">
-        <OdometerStats
-          items={[
-            { label: "Mô phỏng Vật lý 3D", value: 28, suffix: "+" },
-            { label: "Câu hỏi luyện thi chuẩn", value: 197 },
-            { label: "Chương mục kiến thức", value: 57 },
-            { label: "Trường ĐH đối chiếu EduFit", value: 61 },
-          ]}
-        />
-      </div>
+      {/* CHƯƠNG 01: Intro Hệ Sinh Thái 3D trung tâm + Đồng hồ quy mô */}
+      <section id="story-intro" aria-label="Chương 1: Vũ trụ Hệ sinh thái" className="space-y-8">
+        <div id="solar-stage" data-dog-poi="hero-solar">
+          <OrbitHero
+            stageFirst
+            kicker="CHƯƠNG 01 · HỆ SINH THÁI TRUNG TÂM"
+            headline={[
+              { text: "Học", serif: true },
+              { text: "Tương tác" },
+              { text: "Mở", breakAfter: true },
+              { text: "Tư duy" },
+              { text: "Khoa học", serif: true },
+            ]}
+            ctaLabel="Vào phòng học"
+            ctaTo="/phong-hoc"
+          >
+            <SolarSystemBridge />
+          </OrbitHero>
+        </div>
 
-      {/* 3. 12-Col Asymmetrical Bento Grid showcasing all 4 copy.homeFeatures */}
-      <section aria-label="Bốn trụ cột tương tác" className="space-y-6" data-dog-poi="bento-features">
+        <div data-dog-poi="odometer-stats">
+          <OdometerStats
+            items={[
+              { label: "Mô phỏng Vật lý 3D", value: 28, suffix: "+" },
+              { label: "Câu hỏi luyện thi chuẩn", value: 197 },
+              { label: "Chương mục kiến thức", value: 57 },
+              { label: "Trường ĐH đối chiếu EduFit", value: 61 },
+            ]}
+          />
+        </div>
+      </section>
+
+      {/* CHƯƠNG 02: Định vị hành trình người học theo 3 cấp */}
+      <section id="story-levels" aria-label="Chương 2: Lộ trình ba cấp học" className="glass-tray" data-dog-poi="levels-route">
+        <div className="glass-core liquid-glass p-6 md:p-10">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
+            <div className="space-y-6 lg:col-span-5">
+              <div>
+                <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">
+                  Chương 02 · Bạn đang ở chặng nào
+                </p>
+                <h2 className="font-display-serif mt-2 text-3xl font-semibold text-[var(--fg)]">
+                  Từ khối lệnh đến Đại học
+                </h2>
+                <p className="mt-2 max-w-[42ch] text-sm leading-relaxed text-[var(--fg-muted)]">
+                  Mỗi cấp lớp có bộ công cụ vừa sức: làm quen tư duy kéo thả, thực nghiệm trực quan rồi bứt phá luyện thi.
+                </p>
+              </div>
+
+              <SelectionList
+                items={selectionItems}
+                selectedId={selectedLevelId}
+                onSelect={setSelectedLevelId}
+                label="Chọn cấp học"
+              />
+
+              <ScrollDrawRoute stops={routeStops} />
+            </div>
+
+            <div className="flex flex-col justify-between rounded-3xl border border-[var(--border-glass)] bg-[var(--surface-raised)] p-6 md:p-8 lg:col-span-7">
+              <div>
+                <span className="inline-flex rounded-full border border-[var(--border-glass)] bg-[var(--accent-soft)] px-3 py-1 font-mono text-xs font-semibold text-[var(--accent)]">
+                  {activeLevel.grade} · {activeLevel.focus}
+                </span>
+                <h3 className="font-display-serif mt-4 text-3xl font-semibold text-[var(--fg)]">
+                  {activeLevel.title}
+                </h3>
+                <p className="mt-3 max-w-[52ch] text-sm leading-relaxed text-[var(--fg-muted)] md:text-base">
+                  {activeLevel.summary}
+                </p>
+              </div>
+
+              <div className="mt-8 space-y-3 border-t border-[var(--border)] pt-6">
+                <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[var(--fg-dim)]">
+                  Phòng học phù hợp
+                </p>
+                <div className="flex flex-wrap gap-2.5">
+                  {activeLevel.links.map((link) => (
+                    <Link key={link} to={link} className="btn-glass btn-glass-accent">
+                      {LEVEL_ROUTE_LABELS[link] ?? "Khám phá"}
+                      <ArrowUpRight size={15} weight="bold" />
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CHƯƠNG 03: Trải nghiệm trực tiếp 4 phòng cốt lõi + Triết lý thực hành */}
+      <section id="story-rooms" aria-label="Chương 3: Bốn trụ cột tương tác" className="space-y-8" data-dog-poi="bento-features">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">
-              Hệ sinh thái học tập
+              Chương 03 · Chạm tay vào kiến thức
             </p>
             <h2 className="font-display-serif mt-2 text-3xl font-semibold tracking-tight text-[var(--fg)] sm:text-4xl">
               Bốn phòng thực hành cốt lõi
@@ -187,131 +309,77 @@ export function HomePage() {
             );
           })}
         </div>
+
+        <WordFillParagraph
+          kicker="Triết lý thực hành"
+          text="Kiến thức *Vật lý* và *Tin học* trở nên rõ ràng khi học sinh tự tay thay đổi thông số, quan sát *đồ thị thực* và chạy mã nguồn ngay trên trình duyệt."
+        />
       </section>
 
-      {/* 4. ScrollDrawRoute + SelectionList (Tiểu học / THCS / THPT) */}
-      <section aria-label="Lộ trình ba cấp học" className="glass-tray" data-dog-poi="levels-route">
-        <div className="glass-core liquid-glass p-6 md:p-10">
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
-            <div className="space-y-6 lg:col-span-5">
-              <div>
-                <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">
-                  Lộ trình theo cấp lớp
-                </p>
-                <h2 className="font-display-serif mt-2 text-3xl font-semibold text-[var(--fg)]">
-                  Từ khối lệnh đến Đại học
-                </h2>
-              </div>
-
-              <SelectionList
-                items={selectionItems}
-                selectedId={selectedLevelId}
-                onSelect={setSelectedLevelId}
-                label="Chọn cấp học"
-              />
-
-              <ScrollDrawRoute stops={routeStops} />
-            </div>
-
-            <div className="flex flex-col justify-between rounded-3xl border border-[var(--border-glass)] bg-[var(--surface-raised)] p-6 md:p-8 lg:col-span-7">
-              <div>
-                <span className="inline-flex rounded-full border border-[var(--border-glass)] bg-[var(--accent-soft)] px-3 py-1 font-mono text-xs font-semibold text-[var(--accent)]">
-                  {activeLevel.grade} · {activeLevel.focus}
-                </span>
-                <h3 className="font-display-serif mt-4 text-3xl font-semibold text-[var(--fg)]">
-                  {activeLevel.title}
-                </h3>
-                <p className="mt-3 max-w-[52ch] text-sm leading-relaxed text-[var(--fg-muted)] md:text-base">
-                  {activeLevel.summary}
-                </p>
-              </div>
-
-              <div className="mt-8 space-y-3 border-t border-[var(--border)] pt-6">
-                <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[var(--fg-dim)]">
-                  Phòng học phù hợp
-                </p>
-                <div className="flex flex-wrap gap-2.5">
-                  {activeLevel.links.map((link) => (
-                    <Link key={link} to={link} className="btn-glass btn-glass-accent">
-                      {LEVEL_ROUTE_LABELS[link] ?? "Khám phá"}
-                      <ArrowUpRight size={15} weight="bold" />
-                    </Link>
-                  ))}
-                </div>
-              </div>
+      {/* CHƯƠNG 04: Tăng tốc luyện thi & Định hướng tương lai */}
+      <section id="story-mastery" aria-label="Chương 4: Luyện thi và định hướng" className="space-y-10">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
+          <div className="lg:col-span-5 lg:sticky lg:top-24 lg:self-start">
+            <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--signal)]">
+              Chương 04 · Luyện thi & Định hướng
+            </p>
+            <h2 className="font-display-serif mt-2 text-3xl font-semibold text-[var(--fg)] sm:text-4xl">
+              Bốn bước ôn luyện chắc kiến thức
+            </h2>
+            <p className="mt-3 max-w-[42ch] text-sm leading-relaxed text-[var(--fg-muted)]">
+              Chia nhỏ theo chương sách giáo khoa, chấm điểm tức thì và khoanh vùng phần cần ôn lại.
+            </p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Link to="/luyen-thi" className="btn-glass btn-glass-accent">
+                Vào luyện thi
+                <ArrowUpRight size={16} weight="bold" />
+              </Link>
+              <Link to="/phong-thi" className="btn-glass">
+                Làm đề ngay
+              </Link>
             </div>
           </div>
-        </div>
-      </section>
 
-      {/* 5. StickyStackCards (4 bước Luyện thi) */}
-      <section aria-label="Quy trình luyện thi 4 bước" className="grid grid-cols-1 gap-8 lg:grid-cols-12">
-        <div className="lg:col-span-5 lg:sticky lg:top-28 lg:self-start">
-          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--signal)]">
-            Luyện thi có hệ thống
-          </p>
-          <h2 className="font-display-serif mt-2 text-3xl font-semibold text-[var(--fg)] sm:text-4xl">
-            Bốn bước ôn luyện chắc kiến thức
-          </h2>
-          <p className="mt-3 max-w-[42ch] text-sm leading-relaxed text-[var(--fg-muted)]">
-            Chia nhỏ theo chương sách giáo khoa, chấm điểm tức thì và khoanh vùng phần cần ôn lại.
-          </p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <Link to="/luyen-thi" className="btn-glass btn-glass-accent">
-              Vào luyện thi
-              <ArrowUpRight size={16} weight="bold" />
-            </Link>
-            <Link to="/phong-thi" className="btn-glass">
-              Làm đề ngay
-            </Link>
+          <div className="lg:col-span-7">
+            <StickyStackCards items={examStackItems} />
           </div>
         </div>
 
-        <div className="lg:col-span-7">
-          <StickyStackCards items={examStackItems} />
-        </div>
+        <InnovationGlassShell
+          kicker="Kiến trúc mở TeenSchools"
+          headline={
+            <>
+              Học bằng <span className="italic text-[var(--accent)]">mô phỏng</span>, kiểm chứng bằng{" "}
+              <span className="italic text-[var(--signal)]">dữ liệu</span>
+            </>
+          }
+          leftTitle="Phòng Lab trên trình duyệt"
+          leftBody="Chạy Python 3 qua WebAssembly và ghép khối Scratch trực tiếp mà không cần cài đặt phần mềm nặng."
+          rightTitle="Hướng nghiệp EduFit AI"
+          rightBody="Đối chiếu 60 tiêu chí RIASEC với 61 trường đại học và 170 ngành đào tạo theo ba vùng điểm chuẩn."
+          cards={[
+            {
+              tag: "KHOA HỌC THỰC NGHIỆM",
+              title: "36 video Vật lý Đời sống",
+              desc: "Giải mã hiện tượng thực tế như sấm sét, quán tính, cộng hưởng âm học kèm ghi chú ôn tập.",
+              to: "/vat-ly-doi-song",
+            },
+            {
+              tag: "CỔNG HỌC VIÊN",
+              title: "Theo dõi tiến độ & lớp học",
+              desc: "Lưu lịch sử làm đề, bài Python đã xong, điểm đấu trường và danh sách bài tập theo lớp.",
+              to: "/hoc-vien",
+            },
+          ]}
+        />
       </section>
 
-      {/* 6. WordFillParagraph + InnovationGlassShell */}
-      <WordFillParagraph
-        kicker="Triết lý thực hành"
-        text="Kiến thức *Vật lý* và *Tin học* trở nên rõ ràng khi học sinh tự tay thay đổi thông số, quan sát *đồ thị thực* và chạy mã nguồn ngay trên trình duyệt."
-      />
-
-      <InnovationGlassShell
-        kicker="Kiến trúc mở TeenSchools"
-        headline={
-          <>
-            Học bằng <span className="italic text-[var(--accent)]">mô phỏng</span>, kiểm chứng bằng{" "}
-            <span className="italic text-[var(--signal)]">dữ liệu</span>
-          </>
-        }
-        leftTitle="Phòng Lab trên trình duyệt"
-        leftBody="Chạy Python 3 qua WebAssembly và ghép khối Scratch trực tiếp mà không cần cài đặt phần mềm nặng."
-        rightTitle="Hướng nghiệp EduFit AI"
-        rightBody="Đối chiếu 60 tiêu chí RIASEC với 61 trường đại học và 170 ngành đào tạo theo ba vùng điểm chuẩn."
-        cards={[
-          {
-            tag: "KHOA HỌC THỰC NGHIỆM",
-            title: "36 video Vật lý Đời sống",
-            desc: "Giải mã hiện tượng thực tế như sấm sét, quán tính, cộng hưởng âm học kèm ghi chú ôn tập.",
-            to: "/vat-ly-doi-song",
-          },
-          {
-            tag: "CỔNG HỌC VIÊN",
-            title: "Theo dõi tiến độ & lớp học",
-            desc: "Lưu lịch sử làm đề, bài Python đã xong, điểm đấu trường và danh sách bài tập theo lớp.",
-            to: "/hoc-vien",
-          },
-        ]}
-      />
-
-      {/* 7. PresenceCards linking straight into learning rooms */}
-      <section id="rooms-wall" aria-label="Truy cập nhanh phòng học" className="space-y-5" data-dog-poi="presence-rooms">
-        <div className="flex flex-wrap items-end justify-between gap-4">
+      {/* CHƯƠNG 05: Chọn phòng bắt đầu ngay */}
+      <section id="story-launch" aria-label="Chương 5: Chọn phòng vào học" className="space-y-5" data-dog-poi="presence-rooms">
+        <div id="rooms-wall" className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">
-              Phòng học trực tuyến
+              Chương 05 · Sẵn sàng khởi động
             </p>
             <h2 className="font-display-serif mt-2 text-3xl font-semibold text-[var(--fg)]">
               Chọn phòng bắt đầu ngay

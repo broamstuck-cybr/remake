@@ -98,10 +98,13 @@ export function AmbientField() {
         aria-hidden="true"
         className="pointer-events-none fixed inset-0 z-0 overflow-hidden"
         style={{
-          background: [
-            "radial-gradient(62vw 48vh at 14% 8%, var(--glow-warm), transparent 68%)",
-            "radial-gradient(54vw 46vh at 86% 16%, var(--glow-signal), transparent 72%)",
-            "radial-gradient(70vw 52vh at 50% 94%, var(--glow-warm), transparent 75%)",
+          backgroundColor: "var(--grad-base)",
+          backgroundImage: [
+            "radial-gradient(68vw 56vh at 16% 12%, var(--grad-sapphire), transparent 68%)",
+            "radial-gradient(58vw 48vh at 84% 18%, var(--grad-amber), transparent 68%)",
+            "radial-gradient(64vw 50vh at 52% 86%, var(--grad-gold), transparent 72%)",
+            "radial-gradient(46vw 36vh at 50% 44%, var(--grad-cream), transparent 64%)",
+            "linear-gradient(155deg, var(--grad-base) 0%, var(--grad-indigo) 52%, var(--grad-base) 100%)",
           ].join(","),
         }}
       >
