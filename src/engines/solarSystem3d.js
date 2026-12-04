@@ -555,7 +555,7 @@ function createAnimatedSunMaterial(THREE) {
     });
 }
 
-export async function mountTeenSchoolsSolar3D() {
+export function mountTeenSchoolsSolar3D() {
     let destroyed = false;
     let rafId = 0;
     const mount = document.getElementById('tsSolar3DMount');
@@ -923,7 +923,7 @@ export async function mountTeenSchoolsSolar3D() {
         if (labelsLayer) {
             labelEl = document.createElement('button');
             labelEl.type = 'button';
-            labelEl.className = 'ts-solar3d-label' + (spec.highlight ? 'is-earth' : '');
+            labelEl.className = 'ts-solar3d-label' + (spec.highlight ? ' is-earth' : '');
             labelEl.style.setProperty('--eco-accent', spec.ecoColor || '#38bdf8');
             labelEl.textContent = spec.name;
             labelEl.title = spec.hud;
@@ -1534,6 +1534,7 @@ export async function mountTeenSchoolsSolar3D() {
             renderer.dispose();
             mount.dataset.initialized = '0';
             mount.innerHTML = '';
+            if (labelsLayer) labelsLayer.innerHTML = '';
         } catch (e) {}
     };
 }

@@ -342,7 +342,8 @@
   overflow: hidden;
 }
 
-.ts-planet-chip {
+.ts-planet-chip,
+.ts-solar3d-label {
   position: absolute;
   top: 0;
   left: 0;
@@ -365,8 +366,14 @@
   transition: border-color var(--dur-fast) var(--ease-fluid), transform var(--dur-fast) var(--ease-spring);
 }
 
+.ts-solar3d-label {
+  opacity: 0;
+}
+
 .ts-planet-chip:hover,
-.ts-planet-chip.is-active {
+.ts-planet-chip.is-active,
+.ts-solar3d-label:hover,
+.ts-solar3d-label.is-earth {
   border-color: var(--accent);
 }
 

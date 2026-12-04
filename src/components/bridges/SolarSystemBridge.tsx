@@ -12,17 +12,8 @@ export function SolarSystemBridge() {
   const [mode, setMode] = useState<"solar" | "ecosystem">("solar");
 
   useEffect(() => {
-    let cleanup: (() => void) | undefined;
-    let cancelled = false;
-    mountTeenSchoolsSolar3D().then((fn: (() => void) | undefined) => {
-      if (cancelled) {
-        fn?.();
-      } else {
-        cleanup = fn;
-      }
-    });
+    const cleanup = mountTeenSchoolsSolar3D() as (() => void) | undefined;
     return () => {
-      cancelled = true;
       cleanup?.();
     };
   }, []);
