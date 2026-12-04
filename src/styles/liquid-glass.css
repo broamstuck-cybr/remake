@@ -438,9 +438,15 @@
 .ts-solar-stage {
   position: relative;
   width: 100%;
-  height: clamp(360px, 50dvh, 470px);
+  height: clamp(380px, 54dvh, 520px);
   border-radius: var(--radius-lg);
   overflow: hidden;
+}
+
+.ts-solar-stage--fullscreen {
+  height: 100dvh;
+  min-height: 620px;
+  border-radius: 0;
 }
 
 .ts-solar-canvas-wrap {
@@ -476,7 +482,7 @@
   box-shadow: 0 8px 20px -10px rgba(0, 0, 0, 0.55);
   cursor: pointer;
   white-space: nowrap;
-  transition: border-color var(--dur-fast) var(--ease-fluid), transform var(--dur-fast) var(--ease-spring);
+  transition: opacity 0.35s ease, border-color var(--dur-fast) var(--ease-fluid), transform var(--dur-fast) var(--ease-spring);
 }
 
 .ts-solar3d-label {

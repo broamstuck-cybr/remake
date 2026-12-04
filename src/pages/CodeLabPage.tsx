@@ -312,11 +312,11 @@ export function CodeLabPage() {
       await loadPyodideRuntime();
       setPyodideState("ready");
       setUsePyodide(true);
-      pushToast("Pyodide 3.12 sẵn sàng", "Đã nạp trình thông dịch Python đầy đủ.", "success");
+      pushToast("Thư viện mở rộng sẵn sàng", "Đã nạp trình chạy Python đầy đủ.", "success");
     } catch (err) {
       setPyodideState("idle");
       pushToast(
-        "Chưa nạp được Pyodide",
+        "Chưa nạp được thư viện",
         err instanceof Error ? err.message : "Kiểm tra kết nối mạng.",
         "warn",
       );
@@ -587,7 +587,7 @@ export function CodeLabPage() {
                     className={`btn-glass text-xs ${usePyodide ? "border-[var(--signal)] text-[var(--signal)]" : ""}`}
                   >
                     <Cube size={15} />
-                    <span>{usePyodide ? "Đang dùng Pyodide" : "Dùng trình chạy nhẹ"}</span>
+                    <span>{usePyodide ? "Thư viện đầy đủ" : "Trình chạy nhanh"}</span>
                   </button>
                 ) : (
                   <button
@@ -597,7 +597,7 @@ export function CodeLabPage() {
                     className="btn-glass text-xs"
                   >
                     <DownloadSimple size={15} />
-                    <span>{pyodideState === "loading" ? "Đang nạp Pyodide..." : "Nạp Pyodide 3.12"}</span>
+                    <span>{pyodideState === "loading" ? "Đang nạp..." : "Nạp thư viện Python"}</span>
                   </button>
                 )}
 

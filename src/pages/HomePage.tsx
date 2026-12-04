@@ -6,12 +6,7 @@ import copyData from "../data/copy.json";
 import type { CourseLevel, RoomItem } from "../types";
 import { SolarSystemBridge } from "../components/bridges/SolarSystemBridge";
 import { InnovationGlassShell } from "../components/motionsites/InnovationGlassShell";
-import {
-  OdometerStats,
-  OrbitHero,
-  PresenceCards,
-  SelectionList,
-} from "../components/pinui";
+import { OdometerStats, PresenceCards, SelectionList } from "../components/pinui";
 import {
   GlowBorderCard,
   ScrollDrawRoute,
@@ -54,7 +49,7 @@ const LEVEL_ROUTE_LABELS: Record<string, string> = {
 
 const FEATURE_ACCENTS: Record<string, { pill: string; badge: string; tint: string }> = {
   "solar-3d": {
-    pill: "3D WebGL2",
+    pill: "Vũ trụ 3D",
     badge: "Thiên văn & Quỹ đạo",
     tint: "radial-gradient(90% 100% at 15% 15%, rgba(242,123,75,0.24), transparent 65%)",
   },
@@ -64,13 +59,13 @@ const FEATURE_ACCENTS: Record<string, { pill: string; badge: string; tint: strin
     tint: "radial-gradient(90% 100% at 85% 20%, rgba(71,181,255,0.24), transparent 65%)",
   },
   "code-lab": {
-    pill: "Python + Scratch",
-    badge: "Chạy WebAssembly",
+    pill: "Python & Scratch",
+    badge: "Thực hành trực tuyến",
     tint: "radial-gradient(90% 100% at 20% 85%, rgba(45,212,191,0.24), transparent 65%)",
   },
   "edufit-ai": {
     pill: "61 Trường ĐH",
-    badge: "RIASEC · TT 74/2026",
+    badge: "Hướng nghiệp THPT",
     tint: "radial-gradient(90% 100% at 85% 80%, rgba(255,158,108,0.24), transparent 65%)",
   },
 };
@@ -164,7 +159,7 @@ export function HomePage() {
   };
 
   return (
-    <main className="relative mx-auto w-full max-w-[1280px] space-y-20 px-4 pt-3 pb-24 md:px-6">
+    <main className="relative w-full pb-24">
       {/* Floating Vertical Storytelling Chapter Rail */}
       <aside
         aria-label="Mục lục câu chuyện trang chủ"
@@ -191,26 +186,17 @@ export function HomePage() {
         })}
       </aside>
 
-      {/* CHƯƠNG 01: Intro Hệ Sinh Thái 3D trung tâm + Đồng hồ quy mô */}
-      <section id="story-intro" aria-label="Chương 1: Vũ trụ Hệ sinh thái" className="space-y-8">
-        <div id="solar-stage" data-dog-poi="hero-solar">
-          <OrbitHero
-            stageFirst
-            kicker="CHƯƠNG 01 · HỆ SINH THÁI TRUNG TÂM"
-            headline={[
-              { text: "Học", serif: true },
-              { text: "Tương tác" },
-              { text: "Mở", breakAfter: true },
-              { text: "Tư duy" },
-              { text: "Khoa học", serif: true },
-            ]}
-            ctaLabel="Vào phòng học"
-            ctaTo="/phong-hoc"
-          >
-            <SolarSystemBridge />
-          </OrbitHero>
+      {/* CHƯƠNG 01: Không gian Vũ trụ 3D toàn màn hình như Intro Game */}
+      <section id="story-intro" aria-label="Chương 1: Vũ trụ Hệ sinh thái" className="relative -mt-[76px] w-full">
+        <div id="solar-stage" data-dog-poi="hero-solar" className="w-full">
+          <SolarSystemBridge
+            fullScreen
+            onExploreClick={() => jumpToChapter("story-levels")}
+          />
         </div>
+      </section>
 
+      <div className="mx-auto w-full max-w-[1280px] space-y-20 px-4 pt-12 md:px-6">
         <div data-dog-poi="odometer-stats">
           <OdometerStats
             items={[
@@ -221,9 +207,8 @@ export function HomePage() {
             ]}
           />
         </div>
-      </section>
 
-      {/* CHƯƠNG 02: Định vị hành trình người học theo 3 cấp */}
+        {/* CHƯƠNG 02: Định vị hành trình người học theo 3 cấp */}
       <section id="story-levels" aria-label="Chương 2: Lộ trình ba cấp học" className="glass-tray" data-dog-poi="levels-route">
         <div className="glass-core liquid-glass p-6 md:p-10">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
@@ -395,7 +380,7 @@ export function HomePage() {
             </>
           }
           leftTitle="Phòng Lab trên trình duyệt"
-          leftBody="Chạy Python 3 qua WebAssembly và ghép khối Scratch trực tiếp mà không cần cài đặt phần mềm nặng."
+          leftBody="Chạy Python 3 và ghép khối Scratch trực tiếp mà không cần cài đặt phần mềm nặng."
           rightTitle="Hướng nghiệp EduFit AI"
           rightBody="Đối chiếu 60 tiêu chí RIASEC với 61 trường đại học và 170 ngành đào tạo theo ba vùng điểm chuẩn."
           cards={[
@@ -434,6 +419,7 @@ export function HomePage() {
 
         <PresenceCards items={presenceItems} />
       </section>
+      </div>
     </main>
   );
 }

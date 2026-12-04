@@ -69,7 +69,7 @@ const PLANET_SPECS = [
         angle0: 5.4, type: 'jupiter',
         hud: 'Sao Mộc · 5,20 AU · Chu kỳ: 11,86 năm · g = 24,79 m/s² (Lớn nhất)',
         ecoName: 'Python', ecoIcon: '', ecoColor: '#34d399',
-        ecoDesc: 'Python cơ bản 5 chương · 17 bài thực hành chạy trực tiếp Pyodide trên trình duyệt.',
+        ecoDesc: 'Python cơ bản 5 chương · 17 bài thực hành chạy trực tiếp trên trình duyệt.',
         ecoCta: 'Vào học Python', ecoUrl: '#/khoa-hoc/python', ecoNavType: 'python'
     },
     {
@@ -586,7 +586,7 @@ export function mountTeenSchoolsSolar3D(options = {}) {
 
     const getSize = () => ({
         w: Math.max(320, mount.clientWidth || window.innerWidth || 1200),
-        h: Math.max(380, mount.clientHeight || 555)
+        h: Math.max(420, mount.clientHeight || window.innerHeight || 720)
     });
     const sz = getSize();
 
@@ -1065,14 +1065,15 @@ export function mountTeenSchoolsSolar3D(options = {}) {
     let closeupRemainSec = 0;
     let closeupInterval = null;
 
-    // Trạng thái màn mở đầu điện ảnh: Cận cảnh Trái Đất  Kéo lùi ra toàn cảnh + Nhãn rơi vào quỹ đạo
+    // Trạng thái màn mở đầu điện ảnh: Cận cảnh Trái Đất -> Kéo lùi ra toàn cảnh + Nhãn rơi vào quỹ đạo
     let isIntroPlaying = options.playIntro !== undefined ? !!options.playIntro : true;
+    const introStartedAt = performance.now();
     let introElapsed = 0;
     let introLabelsDropped = false;
     let introStartYaw = 0.45;
-    const INTRO_HOLD_SEC = 0.55;
-    const INTRO_PULL_SEC = 1.65;
-    const INTRO_DROP_AT = 1.25;
+    const INTRO_HOLD_SEC = 0.65;
+    const INTRO_PULL_SEC = 2.15;
+    const INTRO_DROP_AT = 1.35;
     const originVec = new THREE.Vector3(0, 0, 0);
     const introEarthFocus = new THREE.Vector3();
 
@@ -1228,7 +1229,7 @@ export function mountTeenSchoolsSolar3D(options = {}) {
             btnPause.setAttribute('aria-pressed', isPaused ? 'true' : 'false');
         }
         if (dock) {
-            dock.classList.toggle('hidden', !isFullscreen && !isCloseupMode);
+            dock.classList.remove('hidden');
             dock.querySelectorAll('[data-body-id]').forEach((b) => {
                 b.classList.toggle('is-active', b.dataset.bodyId === (focusedId || 'all'));
             });
@@ -1250,7 +1251,7 @@ export function mountTeenSchoolsSolar3D(options = {}) {
             targetDist = 3.55;
             enterCloseupMode30s();
             if (typeof window.setSolarHud === 'function') {
-                            window.setSolarHud('Cận cảnh Trái Đất & Mặt Trăng · tự trở lại toàn cảnh sau 30 giây');
+                window.setSolarHud('Cận cảnh Trái Đất & Mặt Trăng · tự trở lại toàn cảnh sau 30 giây');
             }
         } else if (id === 'sun') {
             focusedId = 'sun';
@@ -1267,6 +1268,7 @@ export function mountTeenSchoolsSolar3D(options = {}) {
             enterCloseupMode30s();
             if (typeof window.resetSolarHud === 'function') window.resetSolarHud();
         }
+        window.dispatchEvent(new CustomEvent('ts:solar-focus-change', { detail: { id: focusedId } }));
         updateControlsUI();
     }
 
@@ -1362,17 +1364,21 @@ export function mountTeenSchoolsSolar3D(options = {}) {
         targetDist = Math.max(2.3, Math.min(68, targetDist + e.deltaY * 0.02));
     }, { passive: false });
 
-    document.addEventListener('keydown', (e) => {
+    const onKeyDown = (e) => {
         if (e.key === 'Escape') {
             if (isIntroPlaying) finishIntro(true);
             else if (isFullscreen) window.tsSolar3DToggleFullscreen();
             else if (isCloseupMode) focusBody('all');
         }
-    });
+    };
+    document.addEventListener('keydown', onKeyDown);
 
-    window.addEventListener('scroll', () => {
-        if (isIntroPlaying && window.scrollY > 45) finishIntro(true);
-    }, { passive: true });
+    const onWindowScroll = () => {
+        if (isIntroPlaying && performance.now() - introStartedAt > 420 && window.scrollY > 95) {
+            finishIntro(true);
+        }
+    };
+    window.addEventListener('scroll', onWindowScroll, { passive: true });
 
     function onResize() {
         const s = getSize();
@@ -1385,6 +1391,12 @@ export function mountTeenSchoolsSolar3D(options = {}) {
         }
     }
     window.addEventListener('resize', onResize);
+
+    let mountObserver = null;
+    if ('ResizeObserver' in window) {
+        mountObserver = new ResizeObserver(() => onResize());
+        mountObserver.observe(mount);
+    }
 
     if ('IntersectionObserver' in window) {
         const io = new IntersectionObserver((entries) => {
@@ -1546,8 +1558,12 @@ export function mountTeenSchoolsSolar3D(options = {}) {
 
     return () => {
         destroyed = true;
+        stopCloseupTimer();
         cancelAnimationFrame(rafId);
+        document.removeEventListener('keydown', onKeyDown);
+        window.removeEventListener('scroll', onWindowScroll);
         window.removeEventListener('resize', onResize);
+        if (mountObserver) mountObserver.disconnect();
         try {
             renderer.dispose();
             mount.dataset.initialized = '0';

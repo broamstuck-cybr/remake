@@ -267,14 +267,14 @@ export function LunaNavbar({ onOpenSearch }: LunaNavbarProps) {
             <Link
               to="/"
               aria-label="TeenSchools Trang chủ"
-              className="inline-flex h-10 shrink-0 items-center gap-2 rounded-full border border-[var(--border-glass)] bg-[var(--surface-raised)] px-3 text-sm font-bold tracking-tight whitespace-nowrap text-[var(--fg)] transition-colors hover:border-[var(--accent)]"
+              className="inline-flex h-10 shrink-0 items-center gap-2 rounded-full border border-[var(--border-glass)] bg-[var(--surface-raised)] px-2.5 lg:px-3 text-[13px] lg:text-sm font-bold tracking-tight whitespace-nowrap text-[var(--fg)] transition-colors hover:border-[var(--accent)]"
             >
               <BrandMark />
-              <span className="hidden sm:inline">TeenSchools</span>
+              <span className="hidden md:inline">TeenSchools</span>
             </Link>
 
-            {/* Desktop Nav — Merged into 6 crisp non-wrapping items */}
-            <nav aria-label="Điều hướng chính" className="hidden items-center gap-1 lg:flex">
+            {/* Desktop Nav — Visible down to md (768px) so browser zoom never hides nav links */}
+            <nav aria-label="Điều hướng chính" className="hidden items-center gap-0.5 lg:gap-1 md:flex">
               {/* 1. Phòng học hover dropdown */}
               <button
                 type="button"
@@ -282,7 +282,7 @@ export function LunaNavbar({ onOpenSearch }: LunaNavbarProps) {
                 aria-haspopup="true"
                 onMouseEnter={() => handleOpenMenu("rooms")}
                 onClick={() => setOpenMenu((m) => (m === "rooms" ? null : "rooms"))}
-                className={`inline-flex min-h-[38px] shrink-0 items-center gap-1 rounded-full px-3 text-xs font-semibold whitespace-nowrap transition-colors ${
+                className={`inline-flex min-h-[36px] lg:min-h-[38px] shrink-0 items-center gap-1 rounded-full px-2 lg:px-3 text-[11px] lg:text-xs font-semibold whitespace-nowrap transition-colors ${
                   location.pathname.startsWith("/phong") || openMenu === "rooms"
                     ? "bg-[var(--accent-soft)] text-[var(--accent)]"
                     : "text-[var(--fg-muted)] hover:bg-[var(--surface)] hover:text-[var(--fg)]"
@@ -290,7 +290,7 @@ export function LunaNavbar({ onOpenSearch }: LunaNavbarProps) {
               >
                 <span>Phòng học</span>
                 <CaretDown
-                  size={13}
+                  size={12}
                   weight="bold"
                   className={`transition-transform duration-200 ${openMenu === "rooms" ? "rotate-180" : ""}`}
                 />
@@ -303,7 +303,7 @@ export function LunaNavbar({ onOpenSearch }: LunaNavbarProps) {
                 aria-haspopup="true"
                 onMouseEnter={() => handleOpenMenu("study")}
                 onClick={() => setOpenMenu((m) => (m === "study" ? null : "study"))}
-                className={`inline-flex min-h-[38px] shrink-0 items-center gap-1 rounded-full px-3 text-xs font-semibold whitespace-nowrap transition-colors ${
+                className={`inline-flex min-h-[36px] lg:min-h-[38px] shrink-0 items-center gap-1 rounded-full px-2 lg:px-3 text-[11px] lg:text-xs font-semibold whitespace-nowrap transition-colors ${
                   studyActive || openMenu === "study"
                     ? "bg-[var(--accent)] text-[var(--accent-ink)]"
                     : "text-[var(--fg-muted)] hover:bg-[var(--surface)] hover:text-[var(--fg)]"
@@ -311,7 +311,7 @@ export function LunaNavbar({ onOpenSearch }: LunaNavbarProps) {
               >
                 <span>Học tập</span>
                 <CaretDown
-                  size={13}
+                  size={12}
                   weight="bold"
                   className={`transition-transform duration-200 ${openMenu === "study" ? "rotate-180" : ""}`}
                 />
@@ -329,7 +329,7 @@ export function LunaNavbar({ onOpenSearch }: LunaNavbarProps) {
                     to={link.to}
                     aria-current={active ? "page" : undefined}
                     onMouseEnter={handleCloseMenuDelayed}
-                    className={`inline-flex min-h-[38px] shrink-0 items-center rounded-full px-3 text-xs font-semibold whitespace-nowrap transition-colors ${
+                    className={`inline-flex min-h-[36px] lg:min-h-[38px] shrink-0 items-center rounded-full px-2 lg:px-3 text-[11px] lg:text-xs font-semibold whitespace-nowrap transition-colors ${
                       active
                         ? "bg-[var(--accent)] text-[var(--accent-ink)]"
                         : "text-[var(--fg-muted)] hover:bg-[var(--surface)] hover:text-[var(--fg)]"
@@ -342,17 +342,17 @@ export function LunaNavbar({ onOpenSearch }: LunaNavbarProps) {
             </nav>
 
             {/* Right Actions */}
-            <div className="flex shrink-0 items-center gap-2">
+            <div className="flex shrink-0 items-center gap-1.5 lg:gap-2">
               <button
                 type="button"
                 onClick={triggerSearch}
                 aria-label="Tìm kiếm nhanh (Ctrl+K)"
                 aria-keyshortcuts="Meta+K Control+K"
-                className="inline-flex h-10 shrink-0 items-center gap-2 rounded-full border border-[var(--border-glass)] bg-[var(--surface)] px-3 text-xs font-medium whitespace-nowrap text-[var(--fg-muted)] transition-colors hover:border-[var(--accent)] hover:text-[var(--fg)]"
+                className="inline-flex h-10 shrink-0 items-center gap-2 rounded-full border border-[var(--border-glass)] bg-[var(--surface)] px-2.5 xl:px-3 text-xs font-medium whitespace-nowrap text-[var(--fg-muted)] transition-colors hover:border-[var(--accent)] hover:text-[var(--fg)]"
               >
                 <MagnifyingGlass size={16} weight="regular" />
-                <span className="hidden sm:inline">Tìm nhanh</span>
-                <kbd className="hidden rounded-md border border-[var(--border)] bg-[var(--bg-elevated)] px-1.5 py-0.5 font-mono text-[10px] text-[var(--fg-dim)] md:inline">
+                <span className="hidden xl:inline">Tìm nhanh</span>
+                <kbd className="hidden rounded-md border border-[var(--border)] bg-[var(--bg-elevated)] px-1.5 py-0.5 font-mono text-[10px] text-[var(--fg-dim)] xl:inline">
                   ⌘K
                 </kbd>
               </button>
@@ -362,10 +362,10 @@ export function LunaNavbar({ onOpenSearch }: LunaNavbarProps) {
               <Link
                 to={session.signedIn ? "/hoc-vien" : "/dang-nhap"}
                 aria-label="Cổng học viên"
-                className="hidden h-10 shrink-0 items-center gap-2 rounded-full border border-[var(--border-glass)] bg-[var(--surface-raised)] px-3.5 text-xs font-semibold whitespace-nowrap text-[var(--fg)] transition-colors hover:border-[var(--accent)] sm:inline-flex"
+                className="hidden h-10 shrink-0 items-center gap-1.5 rounded-full border border-[var(--border-glass)] bg-[var(--surface-raised)] px-2.5 lg:px-3.5 text-xs font-semibold whitespace-nowrap text-[var(--fg)] transition-colors hover:border-[var(--accent)] md:inline-flex"
               >
                 <UserCircle size={17} weight={session.signedIn ? "fill" : "regular"} className="text-[var(--accent)]" />
-                <span className="max-w-[110px] truncate">
+                <span className="hidden max-w-[110px] truncate lg:inline">
                   {session.signedIn ? session.name : "Học viên"}
                 </span>
               </Link>
@@ -375,7 +375,7 @@ export function LunaNavbar({ onOpenSearch }: LunaNavbarProps) {
                 aria-label="Mở menu điều hướng"
                 aria-expanded={mobileOpen}
                 onClick={() => setMobileOpen(true)}
-                className="btn-icon-only !h-10 !w-10 !min-h-[40px] !min-w-[40px] lg:hidden"
+                className="btn-icon-only !h-10 !w-10 !min-h-[40px] !min-w-[40px] md:hidden"
               >
                 <List size={20} weight="regular" />
               </button>
@@ -539,7 +539,7 @@ export function LunaNavbar({ onOpenSearch }: LunaNavbarProps) {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={() => setMobileOpen(false)}
-              className="pointer-events-auto fixed inset-0 z-50 bg-black/55 backdrop-blur-sm lg:hidden"
+              className="pointer-events-auto fixed inset-0 z-50 bg-black/55 backdrop-blur-sm md:hidden"
             />
             <motion.aside
               initial={{ x: "100%" }}
@@ -547,7 +547,7 @@ export function LunaNavbar({ onOpenSearch }: LunaNavbarProps) {
               exit={{ x: "100%" }}
               transition={{ type: "spring", stiffness: 320, damping: 32 }}
               aria-label="Menu di động"
-              className="glass-scroll pointer-events-auto fixed inset-y-0 right-0 z-50 flex w-[min(360px,92vw)] flex-col border-l border-[var(--border-glass)] bg-[var(--bg-elevated)] p-5 shadow-2xl lg:hidden"
+              className="glass-scroll pointer-events-auto fixed inset-y-0 right-0 z-50 flex w-[min(360px,92vw)] flex-col border-l border-[var(--border-glass)] bg-[var(--bg-elevated)] p-5 shadow-2xl md:hidden"
             >
               <div className="flex items-center justify-between border-b border-[var(--border)] pb-4">
                 <div className="flex items-center gap-2.5 text-sm font-bold text-[var(--fg)]">

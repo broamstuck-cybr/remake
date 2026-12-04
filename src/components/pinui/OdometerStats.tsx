@@ -39,7 +39,7 @@ const EASE_OUT = [0.16, 1, 0.3, 1] as const;
 
 const CARD_META_PRESETS: StatCardMeta[] = [
   {
-    badge: "3D WebGL",
+    badge: "Trực quan",
     to: "/phong-mo-phong",
     cta: "Mở phòng 3D",
     unit: "mô phỏng",
