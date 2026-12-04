@@ -100,15 +100,31 @@ export function AmbientField() {
         style={{
           backgroundColor: "var(--grad-base)",
           backgroundImage: [
-            "radial-gradient(68vw 56vh at 16% 12%, var(--grad-sapphire), transparent 68%)",
-            "radial-gradient(58vw 48vh at 84% 18%, var(--grad-amber), transparent 68%)",
-            "radial-gradient(64vw 50vh at 52% 86%, var(--grad-gold), transparent 72%)",
-            "radial-gradient(46vw 36vh at 50% 44%, var(--grad-cream), transparent 64%)",
-            "linear-gradient(155deg, var(--grad-base) 0%, var(--grad-indigo) 52%, var(--grad-base) 100%)",
+            "radial-gradient(64vw 52vh at 14% 10%, var(--grad-sapphire), transparent 64%)",
+            "radial-gradient(56vw 46vh at 88% 16%, var(--grad-amber), transparent 64%)",
+            "radial-gradient(62vw 52vh at 24% 78%, var(--grad-gold), transparent 68%)",
+            "radial-gradient(58vw 48vh at 82% 84%, var(--grad-sapphire), transparent 68%)",
+            "radial-gradient(48vw 36vh at 50% 42%, var(--grad-cream), transparent 62%)",
+            "linear-gradient(142deg, var(--grad-base) 0%, var(--grad-indigo) 48%, var(--grad-base) 100%)",
           ].join(","),
         }}
       >
-        <canvas ref={canvasRef} className="block h-full w-full opacity-80" />
+        {/* Oblique Silk Aurora Ribbons (Mesh Aurora depth behind frosted glass) */}
+        <div
+          className="absolute -inset-x-[15%] top-[8%] h-[42vh] -rotate-6 opacity-80 blur-3xl"
+          style={{
+            background:
+              "linear-gradient(95deg, transparent 5%, var(--grad-sapphire) 32%, var(--grad-gold) 58%, var(--grad-amber) 86%, transparent 98%)",
+          }}
+        />
+        <div
+          className="absolute -inset-x-[12%] bottom-[6%] h-[36vh] rotate-3 opacity-70 blur-3xl"
+          style={{
+            background:
+              "linear-gradient(105deg, transparent 8%, var(--grad-gold) 28%, var(--grad-sapphire) 58%, var(--grad-amber) 84%, transparent 96%)",
+          }}
+        />
+        <canvas ref={canvasRef} className="relative z-[1] block h-full w-full opacity-75" />
         <div
           className="absolute inset-0 opacity-[0.025]"
           style={{

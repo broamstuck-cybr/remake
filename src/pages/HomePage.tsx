@@ -56,22 +56,22 @@ const FEATURE_ACCENTS: Record<string, { pill: string; badge: string; tint: strin
   "solar-3d": {
     pill: "3D WebGL2",
     badge: "Thiên văn & Quỹ đạo",
-    tint: "radial-gradient(90% 100% at 15% 15%, rgba(232,180,84,0.22), transparent 65%)",
+    tint: "radial-gradient(90% 100% at 15% 15%, rgba(242,123,75,0.24), transparent 65%)",
   },
   "physics-sims": {
     pill: "28 Thí nghiệm",
     badge: "Vật lý Trực quan",
-    tint: "radial-gradient(90% 100% at 85% 20%, rgba(56,189,248,0.22), transparent 65%)",
+    tint: "radial-gradient(90% 100% at 85% 20%, rgba(71,181,255,0.24), transparent 65%)",
   },
   "code-lab": {
     pill: "Python + Scratch",
     badge: "Chạy WebAssembly",
-    tint: "radial-gradient(90% 100% at 20% 85%, rgba(104,196,176,0.22), transparent 65%)",
+    tint: "radial-gradient(90% 100% at 20% 85%, rgba(45,212,191,0.24), transparent 65%)",
   },
   "edufit-ai": {
     pill: "61 Trường ĐH",
     badge: "RIASEC · TT 74/2026",
-    tint: "radial-gradient(90% 100% at 85% 80%, rgba(224,101,27,0.22), transparent 65%)",
+    tint: "radial-gradient(90% 100% at 85% 80%, rgba(255,158,108,0.24), transparent 65%)",
   },
 };
 
