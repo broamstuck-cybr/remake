@@ -1,0 +1,3158 @@
+{
+ "maths": [
+  {
+   "id": 1013,
+   "grade": 2,
+   "level": 2,
+   "topic": "Tìm x Lớp 2",
+   "q": "Tìm x biết: x + 15 = 42. Giá trị của x là:",
+   "options": {
+    "A": "27",
+    "B": "37",
+    "C": "57",
+    "D": "23"
+   },
+   "answer": "A",
+   "explain": "Muốn tìm số hạng chưa biết, ta lấy tổng trừ đi số hạng đã biết: x = 42 - 15 = 27.",
+   "hint": ""
+  },
+  {
+   "id": 1007,
+   "grade": 3,
+   "level": 1,
+   "topic": "Đo thời gian Lớp 3",
+   "q": "Một giờ đồng hồ có bao nhiêu phút?",
+   "options": {
+    "A": "24 phút",
+    "B": "30 phút",
+    "C": "60 phút",
+    "D": "100 phút"
+   },
+   "answer": "C",
+   "explain": "Quy ước đo thời gian chuẩn: 1 ngày có 24 giờ, 1 giờ có 60 phút, 1 phút có 60 giây.",
+   "hint": ""
+  },
+  {
+   "id": 1016,
+   "grade": 4,
+   "level": 2,
+   "topic": "Rút gọn phân số Lớp 4",
+   "q": "Rút gọn phân số 18/24 về phân số tối giản ta được:",
+   "options": {
+    "A": "9/12",
+    "B": "3/4",
+    "C": "6/8",
+    "D": "2/3"
+   },
+   "answer": "B",
+   "explain": "Chia cả tử và mẫu cho ước chung lớn nhất là 6: 18 : 6 = 3 và 24 : 6 = 4. Vậy phân số tối giản là 3/4.",
+   "hint": ""
+  },
+  {
+   "id": 1017,
+   "grade": 4,
+   "level": 2,
+   "topic": "Trung bình cộng Lớp 4",
+   "q": "Trung bình cộng của ba số 15, 25 và 50 là:",
+   "options": {
+    "A": "30",
+    "B": "45",
+    "C": "90",
+    "D": "35"
+   },
+   "answer": "A",
+   "explain": "Tổng của ba số là 15 + 25 + 50 = 90. Trung bình cộng = 90 / 3 = 30.",
+   "hint": ""
+  },
+  {
+   "id": 1010,
+   "grade": 5,
+   "level": 1,
+   "topic": "Số thập phân Lớp 5",
+   "q": "Phân số thập phân 1/2 được viết dưới dạng số thập phân là:",
+   "options": {
+    "A": "0,2",
+    "B": "0,5",
+    "C": "1,2",
+    "D": "2,1"
+   },
+   "answer": "B",
+   "explain": "1/2 = 5/10 = 0,5.",
+   "hint": ""
+  },
+  {
+   "id": 1012,
+   "grade": 5,
+   "level": 1,
+   "topic": "Hình tròn Lớp 5",
+   "q": "Một hình tròn có bán kính r = 4 cm. Đường kính của hình tròn đó là:",
+   "options": {
+    "A": "2 cm",
+    "B": "8 cm",
+    "C": "12 cm",
+    "D": "16 cm"
+   },
+   "answer": "B",
+   "explain": "Đường kính của hình tròn gấp đôi bán kính: d = 2 × r = 2 × 4 = 8 cm.",
+   "hint": ""
+  },
+  {
+   "id": 1019,
+   "grade": 5,
+   "level": 2,
+   "topic": "Toán chuyển động đều Lớp 5",
+   "q": "Một người đi xe máy với vận tốc 42 km/h trong 2,5 giờ. Quãng đường người đó đi được là:",
+   "options": {
+    "A": "84 km",
+    "B": "105 km",
+    "C": "95 km",
+    "D": "126 km"
+   },
+   "answer": "B",
+   "explain": "Quãng đường s = v × t = 42 × 2,5 = 105 km.",
+   "hint": ""
+  },
+  {
+   "id": 1023,
+   "grade": 5,
+   "level": 3,
+   "topic": "Chuyển động ngược chiều Lớp 5",
+   "q": "Hai thành phố A và B cách nhau 120 km. Xe ô tô đi từ A với vận tốc 50 km/h, cùng lúc đó xe máy đi từ B về A với vận tốc 30 km/h. Sau bao lâu hai xe gặp nhau?",
+   "options": {
+    "A": "1 giờ",
+    "B": "1,5 giờ",
+    "C": "2 giờ",
+    "D": "2,5 giờ"
+   },
+   "answer": "B",
+   "explain": "Tổng vận tốc hai xe = 50 + 30 = 80 km/h. Thời gian gặp nhau = 120 / 80 = 1,5 giờ (1 giờ 30 phút).",
+   "hint": ""
+  },
+  {
+   "id": 1024,
+   "grade": 5,
+   "level": 3,
+   "topic": "Dãy phân số có quy luật Lớp 5",
+   "q": "Tính giá trị của tổng: S = 1/(1×2) + 1/(2×3) + 1/(3×4) + 1/(4×5):",
+   "options": {
+    "A": "3/5",
+    "B": "4/5",
+    "C": "5/6",
+    "D": "1/5"
+   },
+   "answer": "B",
+   "explain": "Ta có 1/(n×(n+1)) = 1/n - 1/(n+1). Triệt tiêu các số hạng trung gian: S = 1 - 1/5 = 4/5.",
+   "hint": ""
+  },
+  {
+   "id": 2001,
+   "grade": 6,
+   "level": 1,
+   "topic": "Số nguyên Lớp 6",
+   "q": "Số nguyên âm lớn nhất là số nào sau đây?",
+   "options": {
+    "A": "0",
+    "B": "-1",
+    "C": "-10",
+    "D": "-∞"
+   },
+   "answer": "B",
+   "explain": "Trên trục số, số nguyên âm nằm bên trái số 0 và càng gần 0 thì càng lớn. Số nguyên âm lớn nhất là -1.",
+   "hint": ""
+  },
+  {
+   "id": 2003,
+   "grade": 6,
+   "level": 1,
+   "topic": "Phép tính số nguyên Lớp 6",
+   "q": "Kết quả của phép tính: (-12) + (-18) là:",
+   "options": {
+    "A": "-30",
+    "B": "30",
+    "C": "-6",
+    "D": "6"
+   },
+   "answer": "A",
+   "explain": "Cộng hai số nguyên âm: cộng hai phần tự nhiên rồi đặt dấu trừ đằng trước: -(12 + 18) = -30.",
+   "hint": ""
+  },
+  {
+   "id": 2013,
+   "grade": 7,
+   "level": 2,
+   "topic": "Tam giác cân Lớp 7",
+   "q": "Tam giác ABC cân tại A có góc ở đỉnh Â = 40 độ. Số đo góc ở đáy B̂ là:",
+   "options": {
+    "A": "70 độ",
+    "B": "60 độ",
+    "C": "80 độ",
+    "D": "50 độ"
+   },
+   "answer": "A",
+   "explain": "Tam giác cân có hai góc đáy bằng nhau: B̂ = Ĉ = (180° - Â) / 2 = (180° - 40°) / 2 = 70°.",
+   "hint": ""
+  },
+  {
+   "id": 2019,
+   "grade": 7,
+   "level": 3,
+   "topic": "Giá trị nhỏ nhất Lớp 7/8",
+   "q": "Giá trị nhỏ nhất của biểu thức A = (x - 3)² + 7 đạt được khi x bằng:",
+   "options": {
+    "A": "x = 0",
+    "B": "x = 3",
+    "C": "x = -3",
+    "D": "x = 7"
+   },
+   "answer": "B",
+   "explain": "Vì (x - 3)² ≥ 0 với mọi x, nên A = (x - 3)² + 7 ≥ 7. Dấu '=' xảy ra khi x - 3 = 0 ⇔ x = 3.",
+   "hint": ""
+  },
+  {
+   "id": 2007,
+   "grade": 8,
+   "level": 1,
+   "topic": "Tứ giác đặc biệt Lớp 8",
+   "q": "Tứ giác có bốn cạnh bằng nhau là hình gì?",
+   "options": {
+    "A": "Hình chữ nhật",
+    "B": "Hình thang cân",
+    "C": "Hình thoi",
+    "D": "Hình bình hành"
+   },
+   "answer": "C",
+   "explain": "Định nghĩa: Hình thoi là tứ giác có bốn cạnh bằng nhau.",
+   "hint": ""
+  },
+  {
+   "id": 2014,
+   "grade": 8,
+   "level": 2,
+   "topic": "Định lý Pythagoras Lớp 8",
+   "q": "Một tam giác vuông có hai cạnh góc vuông dài 6 cm và 8 cm. Độ dài cạnh huyền là:",
+   "options": {
+    "A": "9 cm",
+    "B": "10 cm",
+    "C": "12 cm",
+    "D": "14 cm"
+   },
+   "answer": "B",
+   "explain": "Theo định lý Pythagoras: c² = a² + b² = 6² + 8² = 36 + 64 = 100 ⇒ c = √100 = 10 cm.",
+   "hint": ""
+  },
+  {
+   "id": 2015,
+   "grade": 8,
+   "level": 2,
+   "topic": "Phân tích đa thức thành nhân tử Lớp 8",
+   "q": "Phân tích đa thức x² - 16 thành nhân tử ta được:",
+   "options": {
+    "A": "(x - 4)²",
+    "B": "(x + 4)²",
+    "C": "(x - 4)(x + 4)",
+    "D": "(x - 8)(x + 8)"
+   },
+   "answer": "C",
+   "explain": "Hiệu hai bình phương: a² - b² = (a - b)(a + b). Ở đây x² - 16 = x² - 4² = (x - 4)(x + 4).",
+   "hint": ""
+  },
+  {
+   "id": 2020,
+   "grade": 8,
+   "level": 3,
+   "topic": "Định lý Thales Lớp 8",
+   "q": "Cho tam giác ABC có đoạn thẳng MN song song với BC (M ∈ AB, N ∈ AC). Biết AM = 3 cm, MB = 6 cm, AN = 4 cm. Độ dài đoạn NC là:",
+   "options": {
+    "A": "6 cm",
+    "B": "8 cm",
+    "C": "10 cm",
+    "D": "12 cm"
+   },
+   "answer": "B",
+   "explain": "Theo định lý Thales: AM / MB = AN / NC ⇔ 3 / 6 = 4 / NC ⇔ 1/2 = 4 / NC ⇒ NC = 4 × 2 = 8 cm.",
+   "hint": ""
+  },
+  {
+   "id": 2018,
+   "grade": 9,
+   "level": 2,
+   "topic": "Hệ thức lượng trong tam giác vuông Lớp 9",
+   "q": "Tam giác ABC vuông tại A có đường cao AH. Biết BH = 4 cm và CH = 9 cm. Độ dài đường cao AH là:",
+   "options": {
+    "A": "6 cm",
+    "B": "6,5 cm",
+    "C": "7 cm",
+    "D": "36 cm"
+   },
+   "answer": "A",
+   "explain": "Hệ thức lượng: AH² = BH · CH = 4 · 9 = 36 ⇒ AH = √36 = 6 cm.",
+   "hint": ""
+  },
+  {
+   "id": 2021,
+   "grade": 9,
+   "level": 3,
+   "topic": "Rút gọn biểu thức chứa căn Lớp 9",
+   "q": "Rút gọn biểu thức: P = √(4 + 2√3) - √3. Kết quả là:",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "√3",
+    "D": "1 + 2√3"
+   },
+   "answer": "A",
+   "explain": "Ta có 4 + 2√3 = (√3 + 1)². Do đó √(4 + 2√3) = |√3 + 1| = √3 + 1. Vậy P = (√3 + 1) - √3 = 1.",
+   "hint": ""
+  },
+  {
+   "id": 2023,
+   "grade": 9,
+   "level": 3,
+   "topic": "Thể tích khối nón Lớp 9",
+   "q": "Một hình nón có bán kính đáy r = 3 cm và chiều cao h = 4 cm. Thể tích V của khối nón đó là:",
+   "options": {
+    "A": "12π cm³",
+    "B": "36π cm³",
+    "C": "16π cm³",
+    "D": "24π cm³"
+   },
+   "answer": "A",
+   "explain": "Thể tích khối nón V = 1/3 · π · r² · h = 1/3 · π · 3² · 4 = 1/3 · π · 9 · 4 = 12π cm³.",
+   "hint": ""
+  },
+  {
+   "id": 101,
+   "grade": 10,
+   "level": 1,
+   "topic": "Văn hóa & Tập hợp",
+   "q": "Số phần tử của tập hợp A = {x ∈ ℝ | x² - 4 = 0} là bao nhiêu?",
+   "options": {
+    "A": "0",
+    "B": "1",
+    "C": "2",
+    "D": "4"
+   },
+   "answer": "C",
+   "explain": "Phương trình x² - 4 = 0 tương đương x² = 4 ⇔ x = 2 hoặc x = -2. Cả hai nghiệm đều là số thực, vậy tập A có đúng 2 phần tử.",
+   "hint": ""
+  },
+  {
+   "id": 102,
+   "grade": 10,
+   "level": 1,
+   "topic": "Mệnh đề toán học",
+   "q": "Mệnh đề phủ định của mệnh đề: '∀x ∈ ℝ, x² + 1 > 0' là mệnh đề nào sau đây?",
+   "options": {
+    "A": "∃x ∈ ℝ, x² + 1 ≤ 0",
+    "B": "∀x ∈ ℝ, x² + 1 ≤ 0",
+    "C": "∃x ∈ ℝ, x² + 1 < 0",
+    "D": "∀x ∈ ℝ, x² + 1 < 0"
+   },
+   "answer": "A",
+   "explain": "Phủ định của lượng từ 'với mọi' (∀) là 'tồn tại' (∃), và phủ định của bất đẳng thức '>' là '≤'. Vậy mệnh đề phủ định là: ∃x ∈ ℝ, x² + 1 ≤ 0.",
+   "hint": ""
+  },
+  {
+   "id": 103,
+   "grade": 10,
+   "level": 1,
+   "topic": "Bất phương trình bậc nhất 2 ẩn",
+   "q": "Điểm nào sau đây thuộc miền nghiệm của bất phương trình: 2x - y + 3 > 0?",
+   "options": {
+    "A": "(-2; 0)",
+    "B": "(0; 5)",
+    "C": "(1; 1)",
+    "D": "(-3; -1)"
+   },
+   "answer": "C",
+   "explain": "Thay tọa độ (1; 1) vào vế trái: 2(1) - 1 + 3 = 4 > 0 (thỏa mãn). Các điểm khác đều cho giá trị ≤ 0.",
+   "hint": ""
+  },
+  {
+   "id": 104,
+   "grade": 10,
+   "level": 1,
+   "topic": "Hàm số bậc hai",
+   "q": "Tọa độ đỉnh I của parabol (P): y = x² - 4x + 3 là:",
+   "options": {
+    "A": "I(2; -1)",
+    "B": "I(-2; 15)",
+    "C": "I(4; 3)",
+    "D": "I(2; 1)"
+   },
+   "answer": "A",
+   "explain": "Hoành độ đỉnh x_I = -b/(2a) = -(-4)/(2·1) = 2. Tung độ đỉnh y_I = 2² - 4·2 + 3 = 4 - 8 + 3 = -1. Vậy đỉnh I(2; -1).",
+   "hint": ""
+  },
+  {
+   "id": 105,
+   "grade": 10,
+   "level": 1,
+   "topic": "Hàm số bậc hai",
+   "q": "Trục đối xứng của đồ thị hàm số y = ax² + bx + c (a ≠ 0) là đường thẳng có phương trình:",
+   "options": {
+    "A": "x = -b / (2a)",
+    "B": "x = b / (2a)",
+    "C": "y = -Δ / (4a)",
+    "D": "x = -b / a"
+   },
+   "answer": "A",
+   "explain": "Trục đối xứng của parabol luôn đi qua đỉnh và vuông góc với trục Ox, có phương trình x = -b / (2a).",
+   "hint": ""
+  },
+  {
+   "id": 106,
+   "grade": 10,
+   "level": 1,
+   "topic": "Hệ thức lượng trong tam giác",
+   "q": "Trong tam giác ABC với các cạnh a, b, c, theo định lý cosin ta có hệ thức nào sau đây đúng?",
+   "options": {
+    "A": "a² = b² + c² - 2bc·cos A",
+    "B": "a² = b² + c² + 2bc·cos A",
+    "C": "a² = b² + c² - bc·cos A",
+    "D": "a² = b² + c² - 2bc·sin A"
+   },
+   "answer": "A",
+   "explain": "Định lý cosin mở rộng từ định lý Pythagoras: a² = b² + c² - 2bc·cos A.",
+   "hint": ""
+  },
+  {
+   "id": 107,
+   "grade": 10,
+   "level": 1,
+   "topic": "Hệ thức lượng trong tam giác",
+   "q": "Trong tam giác ABC có bán kính đường tròn ngoại tiếp là R. Định lý sin khẳng định tỉ số a / sin A bằng:",
+   "options": {
+    "A": "R",
+    "B": "2R",
+    "C": "R / 2",
+    "D": "4R"
+   },
+   "answer": "B",
+   "explain": "Định lý sin phát biểu: a/sin A = b/sin B = c/sin C = 2R, trong đó R là bán kính đường tròn ngoại tiếp tam giác.",
+   "hint": ""
+  },
+  {
+   "id": 108,
+   "grade": 10,
+   "level": 1,
+   "topic": "Hệ thức lượng trong tam giác",
+   "q": "Công thức Heron tính diện tích tam giác có nửa chu vi p = (a + b + c) / 2 là:",
+   "options": {
+    "A": "S = √(p(p - a)(p - b)(p - c))",
+    "B": "S = p(p - a)(p - b)(p - c)",
+    "C": "S = √(p(a + b)(b + c)(c + a))",
+    "D": "S = ½ p(p - a)(p - b)(p - c)"
+   },
+   "answer": "A",
+   "explain": "Công thức Heron lừng danh thời cổ đại cho phép tính diện tích tam giác chỉ dựa vào độ dài ba cạnh: S = √(p(p - a)(p - b)(p - c)).",
+   "hint": ""
+  },
+  {
+   "id": 109,
+   "grade": 10,
+   "level": 1,
+   "topic": "Véctơ trong mặt phẳng",
+   "q": "Cho hai vectơ a = (2; -3) và b = (4; m). Hai vectơ này cùng phương khi giá trị của m bằng:",
+   "options": {
+    "A": "m = -6",
+    "B": "m = 6",
+    "C": "m = -3",
+    "D": "m = 8"
+   },
+   "answer": "A",
+   "explain": "Hai vectơ cùng phương khi tỉ lệ tọa độ bằng nhau: 4 / 2 = m / (-3) ⇔ 2 = m / (-3) ⇔ m = -6.",
+   "hint": ""
+  },
+  {
+   "id": 110,
+   "grade": 10,
+   "level": 1,
+   "topic": "Véctơ trong mặt phẳng",
+   "q": "Tích vô hướng của hai vectơ a và b được xác định theo công thức nào sau đây?",
+   "options": {
+    "A": "a · b = |a| · |b| · cos(a, b)",
+    "B": "a · b = |a| · |b| · sin(a, b)",
+    "C": "a · b = |a| · |b| · tan(a, b)",
+    "D": "a · b = |a| + |b|"
+   },
+   "answer": "A",
+   "explain": "Tích vô hướng của hai vectơ bằng tích độ dài của chúng nhân với cosin của góc xen giữa: a · b = |a| · |b| · cos(a, b).",
+   "hint": ""
+  },
+  {
+   "id": 111,
+   "grade": 10,
+   "level": 1,
+   "topic": "Thống kê mô tả",
+   "q": "Trung vị (Median) của mẫu số liệu sắp xếp theo thứ tự: 3, 5, 7, 9, 11 là giá trị nào?",
+   "options": {
+    "A": "7",
+    "B": "5",
+    "C": "9",
+    "D": "35"
+   },
+   "answer": "A",
+   "explain": "Mẫu số liệu có n = 5 phần tử (lẻ), trung vị chính là số đứng ở vị trí chính giữa (vị trí thứ 3), đó là số 7.",
+   "hint": ""
+  },
+  {
+   "id": 112,
+   "grade": 10,
+   "level": 2,
+   "topic": "Thống kê mô tả",
+   "q": "Mối quan hệ giữa phương sai s² và độ lệch chuẩn s của một mẫu số liệu là:",
+   "options": {
+    "A": "s = √(s²)",
+    "B": "s = (s²)²",
+    "C": "s = 2·s²",
+    "D": "s = s² / 2"
+   },
+   "answer": "A",
+   "explain": "Độ lệch chuẩn s được định nghĩa là căn bậc hai số học của phương sai: s = √(s²).",
+   "hint": ""
+  },
+  {
+   "id": 113,
+   "grade": 10,
+   "level": 2,
+   "topic": "Hình học tọa độ Oxy",
+   "q": "Phương trình tổng quát của đường thẳng đi qua điểm M(1; 2) và có VTPT n = (3; -2) là:",
+   "options": {
+    "A": "3x - 2y + 1 = 0",
+    "B": "3x - 2y - 1 = 0",
+    "C": "2x + 3y - 8 = 0",
+    "D": "3x + 2y - 7 = 0"
+   },
+   "answer": "A",
+   "explain": "Phương trình có dạng 3(x - 1) - 2(y - 2) = 0 ⇔ 3x - 3 - 2y + 4 = 0 ⇔ 3x - 2y + 1 = 0.",
+   "hint": ""
+  },
+  {
+   "id": 114,
+   "grade": 10,
+   "level": 2,
+   "topic": "Hình học tọa độ Oxy",
+   "q": "Khoảng cách từ điểm M(3; 4) đến đường thẳng Δ: 3x - 4y + 12 = 0 bằng:",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "5",
+    "D": "0.5"
+   },
+   "answer": "A",
+   "explain": "Áp dụng công thức d(M, Δ) = |3·3 - 4·4 + 12| / √(3² + (-4)²) = |9 - 16 + 12| / √25 = |5| / 5 = 1.",
+   "hint": ""
+  },
+  {
+   "id": 115,
+   "grade": 10,
+   "level": 2,
+   "topic": "Hình học tọa độ Oxy",
+   "q": "Đường tròn (C): (x - 2)² + (y + 3)² = 16 có tọa độ tâm I và bán kính R lần lượt là:",
+   "options": {
+    "A": "I(2; -3) và R = 4",
+    "B": "I(-2; 3) và R = 4",
+    "C": "I(2; -3) và R = 16",
+    "D": "I(-2; 3) và R = 16"
+   },
+   "answer": "A",
+   "explain": "Phương trình chuẩn (x - a)² + (y - b)² = R² cho tâm I(a; b) = (2; -3) và bán kính R = √16 = 4.",
+   "hint": ""
+  },
+  {
+   "id": 116,
+   "grade": 10,
+   "level": 2,
+   "topic": "Đại số tổ hợp",
+   "q": "Có bao nhiêu cách xếp 5 bạn học sinh ngồi vào một hàng ghế gồm 5 chỗ?",
+   "options": {
+    "A": "120 cách",
+    "B": "24 cách",
+    "C": "25 cách",
+    "D": "720 cách"
+   },
+   "answer": "A",
+   "explain": "Số cách xếp 5 bạn vào 5 chỗ là số hoán vị của 5 phần tử: P₅ = 5! = 5 × 4 × 3 × 2 × 1 = 120 cách.",
+   "hint": ""
+  },
+  {
+   "id": 117,
+   "grade": 10,
+   "level": 2,
+   "topic": "Đại số tổ hợp",
+   "q": "Từ một nhóm gồm 10 bạn học sinh, có bao nhiêu cách chọn ra một ban cán sự gồm 3 bạn?",
+   "options": {
+    "A": "120 cách",
+    "B": "720 cách",
+    "C": "30 cách",
+    "D": "1000 cách"
+   },
+   "answer": "A",
+   "explain": "Chọn 3 bạn trong 10 bạn không phân biệt thứ tự là một tổ hợp chập 3 của 10: C₁₀³ = 10! / (3! · 7!) = (10 · 9 · 8) / (3 · 2 · 1) = 120 cách.",
+   "hint": ""
+  },
+  {
+   "id": 118,
+   "grade": 10,
+   "level": 2,
+   "topic": "Đại số tổ hợp",
+   "q": "Hệ số của x³ trong khai triển nhị thức Newton (x + 2)⁴ là:",
+   "options": {
+    "A": "8",
+    "B": "24",
+    "C": "16",
+    "D": "4"
+   },
+   "answer": "A",
+   "explain": "Số hạng chứa x³ trong khai triển (x + 2)⁴ là: C₄¹ · x³ · 2¹ = 4 · 2 · x³ = 8x³. Vậy hệ số là 8.",
+   "hint": ""
+  },
+  {
+   "id": 119,
+   "grade": 10,
+   "level": 2,
+   "topic": "Xác suất cổ điển",
+   "q": "Gieo đồng thời hai con xúc xắc cân đối. Xác suất để tổng số chấm xuất hiện bằng 7 là:",
+   "options": {
+    "A": "1/6",
+    "B": "1/12",
+    "C": "7/36",
+    "D": "1/36"
+   },
+   "answer": "A",
+   "explain": "Không gian mẫu có 6 × 6 = 36 phần tử. Các cặp có tổng bằng 7 là: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) gồm 6 biến cố thuận lợi. P = 6/36 = 1/6.",
+   "hint": ""
+  },
+  {
+   "id": 120,
+   "grade": 10,
+   "level": 2,
+   "topic": "Hàm số bậc hai",
+   "q": "Tập nghiệm của bất phương trình bậc hai: x² - 5x + 6 < 0 là khoảng nào sau đây?",
+   "options": {
+    "A": "(2; 3)",
+    "B": "(-∞; 2) ∪ (3; +∞)",
+    "C": "[2; 3]",
+    "D": "(-3; -2)"
+   },
+   "answer": "A",
+   "explain": "Phương trình x² - 5x + 6 = 0 có hai nghiệm phân biệt x = 2 và x = 3. Hệ số a = 1 > 0, tam thức mang dấu âm ở 'trong khoảng hai nghiệm', tức là x ∈ (2; 3).",
+   "hint": ""
+  },
+  {
+   "id": 121,
+   "grade": 10,
+   "level": 2,
+   "topic": "Hình học tọa độ Oxy",
+   "q": "Trong mặt phẳng Oxy, phương trình chính tắc của elip (E) có độ dài trục lớn bằng 10 và độ dài trục bé bằng 6 là:",
+   "options": {
+    "A": "x² / 25 + y² / 9 = 1",
+    "B": "x² / 100 + y² / 36 = 1",
+    "C": "x² / 25 + y² / 16 = 1",
+    "D": "x² / 9 + y² / 25 = 1"
+   },
+   "answer": "A",
+   "explain": "Ta có 2a = 10 ⇔ a = 5 ⇒ a² = 25. Trục bé 2b = 6 ⇔ b = 3 ⇒ b² = 9. Phương trình elip chính tắc: x²/25 + y²/9 = 1.",
+   "hint": ""
+  },
+  {
+   "id": 122,
+   "grade": 10,
+   "level": 2,
+   "topic": "Tập hợp & Mệnh đề",
+   "q": "Cho tập hợp X có 4 phần tử. Số tập hợp con của X là bao nhiêu?",
+   "options": {
+    "A": "16",
+    "B": "8",
+    "C": "12",
+    "D": "4"
+   },
+   "answer": "A",
+   "explain": "Số tập hợp con của một tập hợp gồm n phần tử được tính theo công thức 2ⁿ. Với n = 4, số tập con là 2⁴ = 16.",
+   "hint": ""
+  },
+  {
+   "id": 123,
+   "grade": 10,
+   "level": 3,
+   "topic": "Hệ thức lượng trong tam giác",
+   "q": "Tam giác ABC có a = 6, b = 8 và c = 10. Bán kính đường tròn nội tiếp r của tam giác này bằng:",
+   "options": {
+    "A": "2",
+    "B": "3",
+    "C": "1.5",
+    "D": "4"
+   },
+   "answer": "A",
+   "explain": "Nhận thấy 6² + 8² = 36 + 64 = 100 = 10², tam giác ABC vuông tại A. Diện tích S = ½ · 6 · 8 = 24. Nửa chu vi p = (6 + 8 + 10)/2 = 12. Bán kính nội tiếp r = S / p = 24 / 12 = 2.",
+   "hint": ""
+  },
+  {
+   "id": 124,
+   "grade": 10,
+   "level": 3,
+   "topic": "Bất đẳng thức & Cực trị",
+   "q": "Cho hai số dương x, y thỏa mãn x + y = 6. Giá trị lớn nhất của tích P = x · y là:",
+   "options": {
+    "A": "9",
+    "B": "12",
+    "C": "8",
+    "D": "36"
+   },
+   "answer": "A",
+   "explain": "Áp dụng bất đẳng thức AM-GM (Cauchy): x · y ≤ ((x + y)/2)² = (6/2)² = 3² = 9. Dấu bằng xảy ra khi x = y = 3.",
+   "hint": ""
+  },
+  {
+   "id": 125,
+   "grade": 10,
+   "level": 3,
+   "topic": "Véctơ & Hình học phẳng",
+   "q": "Cho tam giác đều ABC cạnh bằng a. Độ dài của vectơ tổng (AB + AC) bằng:",
+   "options": {
+    "A": "a√3",
+    "B": "2a",
+    "C": "a",
+    "D": "a√3 / 2"
+   },
+   "answer": "A",
+   "explain": "Gọi M là trung điểm của BC. Theo quy tắc trung điểm: AB + AC = 2AM. Vì tam giác đều cạnh a, đường trung tuyến AM = a√3/2. Do đó |AB + AC| = 2 · (a√3/2) = a√3.",
+   "hint": ""
+  },
+  {
+   "id": 126,
+   "grade": 10,
+   "level": 3,
+   "topic": "Hình học tọa độ Oxy",
+   "q": "Phương trình đường tròn tiếp xúc với trục Ox tại điểm A(3; 0) và đi qua điểm B(0; 1) có tâm nằm ở góc phần tư thứ nhất là:",
+   "options": {
+    "A": "(x - 3)² + (y - 5)² = 25",
+    "B": "(x - 3)² + (y - 4)² = 16",
+    "C": "(x - 3)² + (y - 3)² = 9",
+    "D": "(x - 5)² + (y - 3)² = 9"
+   },
+   "answer": "A",
+   "explain": "Vì tiếp xúc Ox tại (3; 0) nên tâm có dạng I(3; R). Bán kính R = IB ⇔ R² = (3 - 0)² + (R - 1)² = 9 + R² - 2R + 1 ⇒ 2R = 10 ⇔ R = 5. Vậy (x - 3)² + (y - 5)² = 25.",
+   "hint": ""
+  },
+  {
+   "id": 127,
+   "grade": 10,
+   "level": 3,
+   "topic": "Đại số tổ hợp",
+   "q": "Từ các chữ số 0, 1, 2, 3, 4, 5 có thể lập được bao nhiêu số tự nhiên có 4 chữ số đôi một khác nhau?",
+   "options": {
+    "A": "300 số",
+    "B": "360 số",
+    "C": "120 số",
+    "D": "240 số"
+   },
+   "answer": "A",
+   "explain": "Gọi số cần tìm là abcd. Chữ số a có 5 cách chọn (khác 0). Ba chữ số còn lại b, c, d là chỉnh hợp chập 3 của 5 chữ số còn lại: A₅³ = 5 × 4 × 3 = 60. Tổng số cách: 5 × 60 = 300 số.",
+   "hint": ""
+  },
+  {
+   "id": 128,
+   "grade": 10,
+   "level": 3,
+   "topic": "Hàm số & Tập xác định",
+   "q": "Tập xác định của hàm số y = √(4 - x²) / (x - 1) là:",
+   "options": {
+    "A": "[-2; 2] \\ {1}",
+    "B": "(-2; 2) \\ {1}",
+    "C": "[-2; 2]",
+    "D": "[2; +∞)"
+   },
+   "answer": "A",
+   "explain": "Điều kiện xác định: 4 - x² ≥ 0 ⇔ -2 ≤ x ≤ 2 và mẫu số x - 1 ≠ 0 ⇔ x ≠ 1. Vậy D = [-2; 2] \\ {1}.",
+   "hint": ""
+  },
+  {
+   "id": 129,
+   "grade": 10,
+   "level": 3,
+   "topic": "Hệ phương trình & Tọa độ",
+   "q": "Số giao điểm của đường thẳng d: y = 2x - 1 và parabol (P): y = x² là:",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "0",
+    "D": "Vô số"
+   },
+   "answer": "A",
+   "explain": "Phương trình hoành độ giao điểm: x² = 2x - 1 ⇔ x² - 2x + 1 = 0 ⇔ (x - 1)² = 0 ⇔ x = 1. Phương trình có nghiệm kép, do đó đường thẳng tiếp xúc với parabol tại đúng 1 điểm duy nhất (1; 1).",
+   "hint": ""
+  },
+  {
+   "id": 130,
+   "grade": 10,
+   "level": 3,
+   "topic": "Xác suất nâng cao",
+   "q": "Một hộp có 5 viên bi xanh và 4 viên bi đỏ. Lấy ngẫu nhiên 3 viên bi. Xác suất để lấy được ít nhất 1 viên bi đỏ là:",
+   "options": {
+    "A": "37/42",
+    "B": "5/42",
+    "C": "1/2",
+    "D": "25/42"
+   },
+   "answer": "A",
+   "explain": "Số cách chọn 3 bi tùy ý: C₉³ = 84. Biến cố đối 'không có bi đỏ nào' (cả 3 bi đều xanh): C₅³ = 10 cách. Xác suất biến cố đối: P(đối) = 10/84 = 5/42. Vậy xác suất cần tìm là 1 - 5/42 = 37/42.",
+   "hint": ""
+  },
+  {
+   "id": 131,
+   "grade": 10,
+   "level": 3,
+   "topic": "Hình học lượng giác",
+   "q": "Nếu tan α = 2 thì giá trị của biểu thức P = (2 sin α + 3 cos α) / (sin α - 2 cos α) bằng:",
+   "options": {
+    "A": "Biểu thức không xác định (mẫu bằng 0)",
+    "B": "7",
+    "C": "5",
+    "D": "-1"
+   },
+   "answer": "A",
+   "explain": "Chia cả tử và mẫu cho cos α (vì tan α = 2 nên cos α ≠ 0): P = (2 tan α + 3) / (tan α - 2) = (2·2 + 3) / (2 - 2) = 7 / 0 (mẫu bằng 0 không xác định).",
+   "hint": ""
+  },
+  {
+   "id": 132,
+   "grade": 10,
+   "level": 3,
+   "topic": "Phương pháp tọa độ",
+   "q": "Góc giữa hai đường thẳng d₁: x + 2y - 3 = 0 và d₂: 2x - y + 5 = 0 bằng:",
+   "options": {
+    "A": "90°",
+    "B": "45°",
+    "C": "60°",
+    "D": "30°"
+   },
+   "answer": "A",
+   "explain": "VTPT của d₁ là n₁ = (1; 2) và của d₂ là n₂ = (2; -1). Tích vô hướng n₁ · n₂ = 1·2 + 2·(-1) = 2 - 2 = 0. Vậy hai đường thẳng vuông góc với nhau (góc 90°).",
+   "hint": ""
+  },
+  {
+   "id": 133,
+   "grade": 10,
+   "level": 3,
+   "topic": "Vận dụng cao tổ hợp",
+   "q": "Có bao nhiêu số tự nhiên có 3 chữ số mà các chữ số đều là số chẵn?",
+   "options": {
+    "A": "100 số",
+    "B": "125 số",
+    "C": "60 số",
+    "D": "80 số"
+   },
+   "answer": "A",
+   "explain": "Tập các chữ số chẵn là {0, 2, 4, 6, 8} (5 chữ số). Số cần tìm dạng abc: chữ số a có 4 cách chọn (khác 0); chữ số b có 5 cách chọn; chữ số c có 5 cách chọn. Tổng: 4 × 5 × 5 = 100 số.",
+   "hint": ""
+  },
+  {
+   "id": 201,
+   "grade": 11,
+   "level": 1,
+   "topic": "Hàm số lượng giác",
+   "q": "Chu kỳ tuần hoàn T của hàm số y = sin(x) là:",
+   "options": {
+    "A": "2π",
+    "B": "π",
+    "C": "π / 2",
+    "D": "4π"
+   },
+   "answer": "A",
+   "explain": "Hàm số sin(x) và cos(x) có chu kỳ tuần hoàn cơ sở là T = 2π, trong khi tan(x) và cot(x) có chu kỳ là π.",
+   "hint": ""
+  },
+  {
+   "id": 202,
+   "grade": 11,
+   "level": 1,
+   "topic": "Phương trình lượng giác",
+   "q": "Nghiệm của phương trình lượng giác cơ bản sin(x) = 0 là:",
+   "options": {
+    "A": "x = kπ (k ∈ ℤ)",
+    "B": "x = π/2 + kπ (k ∈ ℤ)",
+    "C": "x = k2π (k ∈ ℤ)",
+    "D": "x = π/2 + k2π (k ∈ ℤ)"
+   },
+   "answer": "A",
+   "explain": "Trên đường tròn lượng giác, trục sin là trục tung. Điểm có tung độ bằng 0 là hai điểm mút trên trục hoành: 0 và π, biểu diễn chung là x = kπ (k ∈ ℤ).",
+   "hint": ""
+  },
+  {
+   "id": 203,
+   "grade": 11,
+   "level": 1,
+   "topic": "Dãy số & Cấp số cộng",
+   "q": "Cho cấp số cộng (uₙ) có số hạng đầu u₁ = 3 và công sai d = 2. Số hạng thứ tư u₄ bằng:",
+   "options": {
+    "A": "9",
+    "B": "11",
+    "C": "8",
+    "D": "7"
+   },
+   "answer": "A",
+   "explain": "Số hạng tổng quát của cấp số cộng: uₙ = u₁ + (n - 1)d. Với n = 4: u₄ = 3 + (4 - 1)·2 = 3 + 6 = 9.",
+   "hint": ""
+  },
+  {
+   "id": 204,
+   "grade": 11,
+   "level": 1,
+   "topic": "Cấp số nhân",
+   "q": "Cho cấp số nhân (uₙ) có u₁ = 2 và công bội q = 3. Số hạng thứ ba u₃ bằng:",
+   "options": {
+    "A": "18",
+    "B": "12",
+    "C": "8",
+    "D": "54"
+   },
+   "answer": "A",
+   "explain": "Số hạng tổng quát của cấp số nhân: uₙ = u₁ · qⁿ⁻¹. Với n = 3: u₃ = 2 · 3³⁻¹ = 2 · 9 = 18.",
+   "hint": ""
+  },
+  {
+   "id": 205,
+   "grade": 11,
+   "level": 1,
+   "topic": "Giới hạn dãy số",
+   "q": "Giá trị của giới hạn lim (1 / n²) khi n tiến tới dương vô cùng bằng:",
+   "options": {
+    "A": "0",
+    "B": "1",
+    "C": "+∞",
+    "D": "Không tồn tại"
+   },
+   "answer": "A",
+   "explain": "Khi mẫu số n² tăng dần tới vô cùng, phân số 1/n² tiến dần về 0 theo định lý giới hạn cơ bản.",
+   "hint": ""
+  },
+  {
+   "id": 206,
+   "grade": 11,
+   "level": 1,
+   "topic": "Giới hạn hàm số",
+   "q": "Giới hạn lim(x → 0) của [sin(x) / x] bằng:",
+   "options": {
+    "A": "1",
+    "B": "0",
+    "C": "+∞",
+    "D": "π"
+   },
+   "answer": "A",
+   "explain": "Đây là giới hạn lượng giác cơ bản quan trọng nhất của giải tích toán học: lim(x → 0) [sin(x) / x] = 1.",
+   "hint": ""
+  },
+  {
+   "id": 207,
+   "grade": 11,
+   "level": 1,
+   "topic": "Quy tắc tính đạo hàm",
+   "q": "Đạo hàm của hàm số f(x) = x⁴ là:",
+   "options": {
+    "A": "4x³",
+    "B": "x³ / 4",
+    "C": "4x",
+    "D": "3x⁴"
+   },
+   "answer": "A",
+   "explain": "Theo quy tắc lũy thừa (xⁿ)' = n · xⁿ⁻¹, ta có đạo hàm của x⁴ là 4 · x³.",
+   "hint": ""
+  },
+  {
+   "id": 208,
+   "grade": 11,
+   "level": 1,
+   "topic": "Đạo hàm lượng giác",
+   "q": "Đạo hàm của hàm số f(x) = cos(x) là:",
+   "options": {
+    "A": "-sin(x)",
+    "B": "sin(x)",
+    "C": "tan(x)",
+    "D": "-cos(x)"
+   },
+   "answer": "A",
+   "explain": "Đạo hàm của hàm cosin luôn có dấu trừ đi kèm: (cos x)' = -sin x.",
+   "hint": ""
+  },
+  {
+   "id": 209,
+   "grade": 11,
+   "level": 1,
+   "topic": "Đạo hàm lượng giác",
+   "q": "Đạo hàm của hàm số f(x) = tan(x) trên tập xác định là:",
+   "options": {
+    "A": "1 / cos²(x)",
+    "B": "1 / sin²(x)",
+    "C": "-1 / cos²(x)",
+    "D": "cot(x)"
+   },
+   "answer": "A",
+   "explain": "(tan x)' = 1 / cos² x = 1 + tan² x.",
+   "hint": ""
+  },
+  {
+   "id": 210,
+   "grade": 11,
+   "level": 1,
+   "topic": "Hình học không gian",
+   "q": "Hai đường thẳng phân biệt cùng vuông góc với một mặt phẳng thì chúng có quan hệ gì với nhau?",
+   "options": {
+    "A": "Song song với nhau",
+    "B": "Cắt nhau",
+    "C": "Vuông góc với nhau",
+    "D": "Trùng nhau"
+   },
+   "answer": "A",
+   "explain": "Theo định lý quan hệ vuông góc - song song trong không gian: Hai đường thẳng phân biệt cùng vuông góc với một mặt phẳng thì song song với nhau.",
+   "hint": ""
+  },
+  {
+   "id": 211,
+   "grade": 11,
+   "level": 1,
+   "topic": "Hình học không gian",
+   "q": "Nếu một đường thẳng vuông góc với hai đường thẳng cắt nhau cùng nằm trong một mặt phẳng thì đường thẳng đó:",
+   "options": {
+    "A": "Vuông góc với mặt phẳng đó",
+    "B": "Song song với mặt phẳng đó",
+    "C": "Nằm trong mặt phẳng đó",
+    "D": "Tạo với mặt phẳng góc 45°"
+   },
+   "answer": "A",
+   "explain": "Định lý cơ bản chứng minh đường thẳng vuông góc mặt phẳng: Nếu đường thẳng d vuông góc với hai đường thẳng cắt nhau a và b nằm trong mặt phẳng (P) thì d ⊥ (P).",
+   "hint": ""
+  },
+  {
+   "id": 212,
+   "grade": 11,
+   "level": 2,
+   "topic": "Cấp số cộng",
+   "q": "Tổng 10 số hạng đầu tiên của cấp số cộng có u₁ = 1 và công sai d = 3 bằng:",
+   "options": {
+    "A": "145",
+    "B": "150",
+    "C": "280",
+    "D": "120"
+   },
+   "answer": "A",
+   "explain": "Áp dụng công thức Sₙ = n/2 · [2u₁ + (n - 1)d]. Với n = 10: S₁₀ = (10/2) · [2·1 + 9·3] = 5 · [2 + 27] = 5 · 29 = 145.",
+   "hint": ""
+  },
+  {
+   "id": 213,
+   "grade": 11,
+   "level": 2,
+   "topic": "Ý nghĩa hình học của đạo hàm",
+   "q": "Hệ số góc k của tiếp tuyến với đồ thị hàm số y = x² - 3x + 2 tại điểm có hoành độ x₀ = 2 là:",
+   "options": {
+    "A": "k = 1",
+    "B": "k = -1",
+    "C": "k = 4",
+    "D": "k = 0"
+   },
+   "answer": "A",
+   "explain": "Đạo hàm y' = 2x - 3. Hệ số góc k = y'(2) = 2(2) - 3 = 4 - 3 = 1.",
+   "hint": ""
+  },
+  {
+   "id": 214,
+   "grade": 11,
+   "level": 2,
+   "topic": "Tiếp tuyến đồ thị hàm số",
+   "q": "Phương trình tiếp tuyến của đồ thị hàm số y = x³ tại điểm M(1; 1) là:",
+   "options": {
+    "A": "y = 3x - 2",
+    "B": "y = 3x + 2",
+    "C": "y = x",
+    "D": "y = 3x - 1"
+   },
+   "answer": "A",
+   "explain": "Đạo hàm y' = 3x². Tại x₀ = 1, hệ số góc k = y'(1) = 3·1² = 3. Phương trình tiếp tuyến: y - 1 = 3(x - 1) ⇔ y = 3x - 3 + 1 = 3x - 2.",
+   "hint": ""
+  },
+  {
+   "id": 215,
+   "grade": 11,
+   "level": 2,
+   "topic": "Giới hạn hàm số",
+   "q": "Giá trị của giới hạn lim(x → 2) [(x² - 4) / (x - 2)] bằng:",
+   "options": {
+    "A": "4",
+    "B": "2",
+    "C": "0",
+    "D": "Vô định"
+   },
+   "answer": "A",
+   "explain": "Dạng vô định 0/0. Phân tích nhân tử tử số: x² - 4 = (x - 2)(x + 2). Rút gọn với mẫu: lim(x → 2) (x + 2) = 2 + 2 = 4.",
+   "hint": ""
+  },
+  {
+   "id": 216,
+   "grade": 11,
+   "level": 2,
+   "topic": "Cấp số nhân lùi vô hạn",
+   "q": "Tổng của cấp số nhân lùi vô hạn: S = 1 + 1/2 + 1/4 + 1/8 + ... có giá trị là:",
+   "options": {
+    "A": "2",
+    "B": "1.5",
+    "C": "3",
+    "D": "Không hội tụ"
+   },
+   "answer": "A",
+   "explain": "Cấp số nhân có u₁ = 1 và công bội q = 1/2 (|q| < 1). Tổng lùi vô hạn S = u₁ / (1 - q) = 1 / (1 - 1/2) = 1 / (1/2) = 2.",
+   "hint": ""
+  },
+  {
+   "id": 217,
+   "grade": 11,
+   "level": 2,
+   "topic": "Đạo hàm hàm hợp",
+   "q": "Đạo hàm của hàm số y = (2x + 1)⁵ là:",
+   "options": {
+    "A": "10(2x + 1)⁴",
+    "B": "5(2x + 1)⁴",
+    "C": "2(2x + 1)⁴",
+    "D": "10x⁴"
+   },
+   "answer": "A",
+   "explain": "Theo quy tắc đạo hàm hàm hợp [uⁿ]' = n · uⁿ⁻¹ · u'. Ở đây u = 2x + 1 ⇒ u' = 2. Do đó y' = 5(2x + 1)⁴ · 2 = 10(2x + 1)⁴.",
+   "hint": ""
+  },
+  {
+   "id": 218,
+   "grade": 11,
+   "level": 2,
+   "topic": "Đạo hàm căn thức",
+   "q": "Đạo hàm của hàm số y = √(x² + 1) là:",
+   "options": {
+    "A": "x / √(x² + 1)",
+    "B": "1 / (2√(x² + 1))",
+    "C": "2x / √(x² + 1)",
+    "D": "x / (x² + 1)"
+   },
+   "answer": "A",
+   "explain": "Quy tắc đạo hàm căn thức [√u]' = u' / (2√u). Ở đây u = x² + 1 ⇒ u' = 2x. Ta được y' = 2x / (2√(x² + 1)) = x / √(x² + 1).",
+   "hint": ""
+  },
+  {
+   "id": 219,
+   "grade": 11,
+   "level": 2,
+   "topic": "Hình học không gian",
+   "q": "Cho hình chóp S.ABCD có đáy ABCD là hình vuông và SA ⊥ (ABCD). Góc giữa đường thẳng SC và mặt phẳng đáy (ABCD) là góc nào?",
+   "options": {
+    "A": "Góc SCA",
+    "B": "Góc SCB",
+    "C": "Góc SCD",
+    "D": "Góc SAC"
+   },
+   "answer": "A",
+   "explain": "Vì SA ⊥ (ABCD) nên hình chiếu vuông góc của S lên (ABCD) chính là A. Do đó hình chiếu của đoạn thẳng SC lên đáy là AC. Góc giữa SC và đáy chính là góc SCA.",
+   "hint": ""
+  },
+  {
+   "id": 220,
+   "grade": 11,
+   "level": 2,
+   "topic": "Công thức cộng lượng giác",
+   "q": "Công thức lượng giác nào sau đây là đúng đối với sin(a + b)?",
+   "options": {
+    "A": "sin(a)cos(b) + cos(a)sin(b)",
+    "B": "sin(a)cos(b) - cos(a)sin(b)",
+    "C": "cos(a)cos(b) - sin(a)sin(b)",
+    "D": "sin(a)sin(b) + cos(a)cos(b)"
+   },
+   "answer": "A",
+   "explain": "Công thức cộng sin: sin(a + b) = sin a cos b + cos a sin b (Sin thì sin cos cos sin).",
+   "hint": ""
+  },
+  {
+   "id": 221,
+   "grade": 11,
+   "level": 2,
+   "topic": "Công thức nhân đôi lượng giác",
+   "q": "Biểu thức cos(2x) bằng biểu thức nào sau đây?",
+   "options": {
+    "A": "cos²(x) - sin²(x)",
+    "B": "cos²(x) + sin²(x)",
+    "C": "2cos(x)",
+    "D": "2sin(x)cos(x)"
+   },
+   "answer": "A",
+   "explain": "Công thức nhân đôi: cos(2x) = cos²(x) - sin²(x) = 2cos²(x) - 1 = 1 - 2sin²(x).",
+   "hint": ""
+  },
+  {
+   "id": 222,
+   "grade": 11,
+   "level": 2,
+   "topic": "Hàm số liên tục",
+   "q": "Hàm số f(x) liên tục tại điểm x₀ khi và chỉ khi thỏa mãn điều kiện nào sau đây?",
+   "options": {
+    "A": "lim(x → x₀) f(x) = f(x₀)",
+    "B": "f(x₀) > 0",
+    "C": "f'(x₀) = 0",
+    "D": "lim(x → x₀) f(x) = 0"
+   },
+   "answer": "A",
+   "explain": "Định nghĩa hàm số liên tục: f(x) xác định tại x₀, tồn tại giới hạn khi x → x₀ và giới hạn này bằng đúng giá trị hàm số f(x₀).",
+   "hint": ""
+  },
+  {
+   "id": 223,
+   "grade": 11,
+   "level": 3,
+   "topic": "Xác suất có điều kiện",
+   "q": "Cho hai biến cố A và B có P(B) = 0.5 và P(A ∩ B) = 0.2. Xác suất có điều kiện P(A|B) bằng:",
+   "options": {
+    "A": "0.4",
+    "B": "0.1",
+    "C": "0.7",
+    "D": "0.25"
+   },
+   "answer": "A",
+   "explain": "Định lý xác suất có điều kiện: P(A|B) = P(A ∩ B) / P(B) = 0.2 / 0.5 = 0.4.",
+   "hint": ""
+  },
+  {
+   "id": 224,
+   "grade": 11,
+   "level": 3,
+   "topic": "Đạo hàm phân thức bậc nhất",
+   "q": "Đạo hàm của hàm số y = (2x - 1) / (x + 3) là:",
+   "options": {
+    "A": "7 / (x + 3)²",
+    "B": "5 / (x + 3)²",
+    "C": "-7 / (x + 3)²",
+    "D": "1 / (x + 3)²"
+   },
+   "answer": "A",
+   "explain": "Áp dụng công thức tính nhanh đạo hàm phân thức bậc nhất: ((ax + b)/(cx + d))' = (ad - bc) / (cx + d)². Ở đây ad - bc = 2·3 - (-1)·1 = 6 + 1 = 7. Vậy y' = 7 / (x + 3)².",
+   "hint": ""
+  },
+  {
+   "id": 225,
+   "grade": 11,
+   "level": 3,
+   "topic": "Hình học không gian",
+   "q": "Cho tứ diện đều ABCD cạnh a. Khoảng cách giữa hai đường thẳng chéo nhau AB và CD bằng:",
+   "options": {
+    "A": "a√2 / 2",
+    "B": "a√3 / 2",
+    "C": "a / 2",
+    "D": "a√6 / 3"
+   },
+   "answer": "A",
+   "explain": "Gọi M, N lần lượt là trung điểm của AB và CD. Đoạn MN là đoạn vuông góc chung của AB và CD. Tam giác MCD cân tại M có MC = MD = a√3/2. Do đó MN = √(MC² - NC²) = √((3a²/4) - (a²/4)) = √(2a²/4) = a√2/2.",
+   "hint": ""
+  },
+  {
+   "id": 226,
+   "grade": 11,
+   "level": 3,
+   "topic": "Phương trình lượng giác nâng cao",
+   "q": "Số nghiệm của phương trình sin(x) + cos(x) = √2 trên đoạn [0; 2π] là:",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "0",
+    "D": "4"
+   },
+   "answer": "A",
+   "explain": "Biến đổi: √2 sin(x + π/4) = √2 ⇔ sin(x + π/4) = 1 ⇔ x + π/4 = π/2 + k2π ⇔ x = π/4 + k2π. Trong đoạn [0; 2π] chỉ có k = 0 cho nghiệm x = π/4 duy nhất.",
+   "hint": ""
+  },
+  {
+   "id": 227,
+   "grade": 11,
+   "level": 3,
+   "topic": "Giới hạn vô định nâng cao",
+   "q": "Giá trị của giới hạn lim(x → 0) [(√(1 + 2x) - 1) / x] bằng:",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "0.5",
+    "D": "0"
+   },
+   "answer": "A",
+   "explain": "Nhân liên hợp tử và mẫu với (√(1 + 2x) + 1): Tử số = (1 + 2x) - 1 = 2x. Rút gọn x: lim(x → 0) [2 / (√(1 + 2x) + 1)] = 2 / (1 + 1) = 1.",
+   "hint": ""
+  },
+  {
+   "id": 228,
+   "grade": 11,
+   "level": 3,
+   "topic": "Dãy số truy hồi",
+   "q": "Cho dãy số (uₙ) xác định bởi u₁ = 1 và uₙ₊₁ = 2uₙ + 1 với mọi n ≥ 1. Công thức số hạng tổng quát uₙ là:",
+   "options": {
+    "A": "uₙ = 2ⁿ - 1",
+    "B": "uₙ = 2ⁿ⁺¹ - 1",
+    "C": "uₙ = 2ⁿ",
+    "D": "uₙ = 2ⁿ⁻¹ + 1"
+   },
+   "answer": "A",
+   "explain": "Cộng 1 vào hai vế: uₙ₊₁ + 1 = 2(uₙ + 1). Đặt vₙ = uₙ + 1 là CSN có v₁ = 2 và công bội q = 2 ⇒ vₙ = 2ⁿ ⇒ uₙ = 2ⁿ - 1. Thử lại: u₁ = 1, u₂ = 3, u₃ = 7 đúng.",
+   "hint": ""
+  },
+  {
+   "id": 229,
+   "grade": 11,
+   "level": 3,
+   "topic": "Đạo hàm cấp cao",
+   "q": "Đạo hàm cấp hai y'' của hàm số y = sin(2x) là:",
+   "options": {
+    "A": "-4 sin(2x)",
+    "B": "-2 sin(2x)",
+    "C": "4 cos(2x)",
+    "D": "-4 cos(2x)"
+   },
+   "answer": "A",
+   "explain": "Đạo hàm cấp một: y' = 2 cos(2x). Đạo hàm cấp hai: y'' = 2 · (-2 sin(2x)) = -4 sin(2x).",
+   "hint": ""
+  },
+  {
+   "id": 230,
+   "grade": 11,
+   "level": 3,
+   "topic": "Hình học không gian",
+   "q": "Cho hình lập phương ABCD.A'B'C'D' cạnh a. Góc giữa hai đường thẳng AC và A'D bằng:",
+   "options": {
+    "A": "60°",
+    "B": "90°",
+    "C": "45°",
+    "D": "30°"
+   },
+   "answer": "A",
+   "explain": "Vì A'D // B'C nên góc giữa AC và A'D bằng góc giữa AC và B'C. Tam giác ACB' có ba cạnh AC, CB', B'A đều là các đường chéo của các mặt vuông cạnh a nên AC = CB' = B'A = a√2. Tam giác ACB' đều, do đó góc bằng 60°.",
+   "hint": ""
+  },
+  {
+   "id": 231,
+   "grade": 11,
+   "level": 3,
+   "topic": "Xác suất & Biến cố độc lập",
+   "q": "Hai xạ thủ cùng bắn độc lập vào một bia. Xác suất bắn trúng của xạ thủ thứ nhất là 0.7 và xạ thủ thứ hai là 0.8. Xác suất để có ít nhất một xạ thủ bắn trúng bia là:",
+   "options": {
+    "A": "0.94",
+    "B": "0.56",
+    "C": "0.85",
+    "D": "0.90"
+   },
+   "answer": "A",
+   "explain": "Xác suất bắn trượt của xạ thủ 1 là 1 - 0.7 = 0.3. Của xạ thủ 2 là 1 - 0.8 = 0.2. Vì hai người độc lập nên xác suất cả hai cùng trượt là 0.3 × 0.2 = 0.06. Xác suất có ít nhất 1 người trúng: 1 - 0.06 = 0.94.",
+   "hint": ""
+  },
+  {
+   "id": 232,
+   "grade": 11,
+   "level": 3,
+   "topic": "Hạ bậc lượng giác",
+   "q": "Công thức hạ bậc của sin²(x) là:",
+   "options": {
+    "A": "(1 - cos(2x)) / 2",
+    "B": "(1 + cos(2x)) / 2",
+    "C": "(1 - sin(2x)) / 2",
+    "D": "1 - cos(2x)"
+   },
+   "answer": "A",
+   "explain": "Từ công thức cos(2x) = 1 - 2sin²(x) suy ra sin²(x) = (1 - cos(2x)) / 2.",
+   "hint": ""
+  },
+  {
+   "id": 233,
+   "grade": 11,
+   "level": 3,
+   "topic": "Ứng dụng vật lý của đạo hàm",
+   "q": "Một chất điểm chuyển động có phương trình s(t) = t³ - 3t² + 5 (s tính bằng mét, t tính bằng giây). Gia tốc tức thời của chất điểm tại thời điểm t = 3s bằng:",
+   "options": {
+    "A": "12 m/s²",
+    "B": "9 m/s²",
+    "C": "6 m/s²",
+    "D": "18 m/s²"
+   },
+   "answer": "A",
+   "explain": "Vận tốc v(t) = s'(t) = 3t² - 6t. Gia tốc a(t) = v'(t) = s''(t) = 6t - 6. Tại t = 3: a(3) = 6·3 - 6 = 18 - 6 = 12 m/s².",
+   "hint": ""
+  },
+  {
+   "id": 301,
+   "grade": 12,
+   "level": 1,
+   "topic": "Tính đơn điệu hàm số",
+   "q": "Hàm số y = f(x) có đạo hàm f'(x) > 0 với mọi x ∈ (a; b). Kết luận nào sau đây là đúng?",
+   "options": {
+    "A": "Hàm số đồng biến trên khoảng (a; b)",
+    "B": "Hàm số nghịch biến trên khoảng (a; b)",
+    "C": "Hàm số đạt cực đại trên khoảng (a; b)",
+    "D": "Hàm số là hàm hằng trên khoảng (a; b)"
+   },
+   "answer": "A",
+   "explain": "Định lý cơ bản về tính đơn điệu: Đạo hàm mang dấu dương trên một khoảng thì hàm số đồng biến (tăng) trên khoảng đó.",
+   "hint": ""
+  },
+  {
+   "id": 302,
+   "grade": 12,
+   "level": 1,
+   "topic": "Cực trị hàm số",
+   "q": "Cho hàm số f(x) có f'(x₀) = 0 và f''(x₀) < 0. Điểm x₀ là điểm gì của hàm số?",
+   "options": {
+    "A": "Điểm cực đại",
+    "B": "Điểm cực tiểu",
+    "C": "Điểm uốn",
+    "D": "Không phải cực trị"
+   },
+   "answer": "A",
+   "explain": "Theo quy tắc II tìm cực trị: f'(x₀) = 0 và f''(x₀) < 0 thì x₀ là điểm cực đại của hàm số.",
+   "hint": ""
+  },
+  {
+   "id": 303,
+   "grade": 12,
+   "level": 1,
+   "topic": "Đường tiệm cận",
+   "q": "Tiệm cận ngang của đồ thị hàm số y = (2x + 1) / (x - 3) là đường thẳng có phương trình:",
+   "options": {
+    "A": "y = 2",
+    "B": "x = 3",
+    "C": "y = -1/3",
+    "D": "x = 2"
+   },
+   "answer": "A",
+   "explain": "lim(x → ±∞) (2x + 1)/(x - 3) = 2. Do đó tiệm cận ngang là đường thẳng y = 2.",
+   "hint": ""
+  },
+  {
+   "id": 304,
+   "grade": 12,
+   "level": 1,
+   "topic": "Đường tiệm cận",
+   "q": "Tiệm cận đứng của đồ thị hàm số y = (x + 1) / (x - 2) là đường thẳng:",
+   "options": {
+    "A": "x = 2",
+    "B": "y = 1",
+    "C": "x = -1",
+    "D": "y = 2"
+   },
+   "answer": "A",
+   "explain": "Mẫu số bằng 0 tại x = 2 (tử số 2 + 1 = 3 ≠ 0). Giới hạn một bên tiến tới vô cùng nên x = 2 là tiệm cận đứng.",
+   "hint": ""
+  },
+  {
+   "id": 305,
+   "grade": 12,
+   "level": 1,
+   "topic": "Hàm số mũ & logarit",
+   "q": "Đạo hàm của hàm số y = e^(2x) là:",
+   "options": {
+    "A": "2e^(2x)",
+    "B": "e^(2x)",
+    "C": "e^(2x) / 2",
+    "D": "2x e^(2x-1)"
+   },
+   "answer": "A",
+   "explain": "Theo quy tắc [e^u]' = u' · e^u. Với u = 2x ⇒ u' = 2, ta có đạo hàm là 2e^(2x).",
+   "hint": ""
+  },
+  {
+   "id": 306,
+   "grade": 12,
+   "level": 1,
+   "topic": "Hàm số mũ & logarit",
+   "q": "Tập xác định D của hàm số y = ln(x - 3) là:",
+   "options": {
+    "A": "(3; +∞)",
+    "B": "[3; +∞)",
+    "C": "ℝ \\ {3}",
+    "D": "(-∞; 3)"
+   },
+   "answer": "A",
+   "explain": "Điều kiện xác định của hàm logarit: biểu thức dưới dấu logarit phải dương ngặt: x - 3 > 0 ⇔ x > 3. Vậy D = (3; +∞).",
+   "hint": ""
+  },
+  {
+   "id": 307,
+   "grade": 12,
+   "level": 1,
+   "topic": "Nguyên hàm & Tích phân",
+   "q": "Họ nguyên hàm của hàm số f(x) = 3x² là:",
+   "options": {
+    "A": "x³ + C",
+    "B": "6x + C",
+    "C": "x³ / 3 + C",
+    "D": "3x³ + C"
+   },
+   "answer": "A",
+   "explain": "∫ 3x² dx = 3 · (x³/3) + C = x³ + C.",
+   "hint": ""
+  },
+  {
+   "id": 308,
+   "grade": 12,
+   "level": 1,
+   "topic": "Hình học Oxyz",
+   "q": "Trong không gian Oxyz, tọa độ của vectơ đơn vị k trên trục Oz là:",
+   "options": {
+    "A": "(0; 0; 1)",
+    "B": "(1; 0; 0)",
+    "C": "(0; 1; 0)",
+    "D": "(1; 1; 1)"
+   },
+   "answer": "A",
+   "explain": "Các vectơ đơn vị trên hệ trục Oxyz lần lượt là: i = (1; 0; 0) trên Ox, j = (0; 1; 0) trên Oy, và k = (0; 0; 1) trên Oz.",
+   "hint": ""
+  },
+  {
+   "id": 309,
+   "grade": 12,
+   "level": 1,
+   "topic": "Hình học Oxyz",
+   "q": "Trong không gian Oxyz, khoảng cách từ điểm M(1; 2; 2) đến gốc tọa độ O(0; 0; 0) bằng:",
+   "options": {
+    "A": "3",
+    "B": "5",
+    "C": "√5",
+    "D": "9"
+   },
+   "answer": "A",
+   "explain": "OM = √(x² + y² + z²) = √(1² + 2² + 2²) = √(1 + 4 + 4) = √9 = 3.",
+   "hint": ""
+  },
+  {
+   "id": 310,
+   "grade": 12,
+   "level": 1,
+   "topic": "Khối đa diện & Thể tích",
+   "q": "Thể tích V của khối chóp có diện tích đáy B và chiều cao h được tính theo công thức:",
+   "options": {
+    "A": "V = 1/3 · B · h",
+    "B": "V = B · h",
+    "C": "V = 1/2 · B · h",
+    "D": "V = 4/3 · B · h"
+   },
+   "answer": "A",
+   "explain": "Thể tích khối chóp nhọn bằng một phần ba diện tích đáy nhân với chiều cao tương ứng: V = ⅓ B·h.",
+   "hint": ""
+  },
+  {
+   "id": 311,
+   "grade": 12,
+   "level": 1,
+   "topic": "Khối tròn xoay",
+   "q": "Thể tích V của khối cầu có bán kính R được tính theo công thức nào sau đây?",
+   "options": {
+    "A": "V = 4/3 · πR³",
+    "B": "V = 4 · πR²",
+    "C": "V = 1/3 · πR³",
+    "D": "V = 2 · πR³"
+   },
+   "answer": "A",
+   "explain": "Công thức thể tích khối cầu kinh điển của Archimedes: V = ⁴/₃ πR³.",
+   "hint": ""
+  },
+  {
+   "id": 312,
+   "grade": 12,
+   "level": 2,
+   "topic": "Giá trị lớn nhất & nhỏ nhất",
+   "q": "Giá trị lớn nhất của hàm số y = -x² + 4x - 1 trên đoạn [0; 3] bằng:",
+   "options": {
+    "A": "3",
+    "B": "-1",
+    "C": "2",
+    "D": "4"
+   },
+   "answer": "A",
+   "explain": "Đạo hàm y' = -2x + 4 = 0 ⇔ x = 2 ∈ [0; 3]. Tính các giá trị: y(0) = -1, y(2) = -4 + 8 - 1 = 3, y(3) = -9 + 12 - 1 = 2. Vậy giá trị lớn nhất là 3 tại x = 2.",
+   "hint": ""
+  },
+  {
+   "id": 313,
+   "grade": 12,
+   "level": 2,
+   "topic": "Nguyên hàm & Tích phân",
+   "q": "Tích phân I = ∫₀¹ (2x + 1) dx có giá trị bằng:",
+   "options": {
+    "A": "2",
+    "B": "1",
+    "C": "3",
+    "D": "0.5"
+   },
+   "answer": "A",
+   "explain": "Nguyên hàm F(x) = x² + x. Áp dụng công thức Newton-Leibniz: I = F(1) - F(0) = (1² + 1) - 0 = 2.",
+   "hint": ""
+  },
+  {
+   "id": 314,
+   "grade": 12,
+   "level": 2,
+   "topic": "Ứng dụng tích phân tính diện tích",
+   "q": "Diện tích hình phẳng giới hạn bởi đồ thị y = x², trục hoành Ox và hai đường thẳng x = 0, x = 3 bằng:",
+   "options": {
+    "A": "9",
+    "B": "27",
+    "C": "3",
+    "D": "18"
+   },
+   "answer": "A",
+   "explain": "S = ∫₀³ x² dx = [x³/3]₀³ = 27/3 - 0 = 9.",
+   "hint": ""
+  },
+  {
+   "id": 315,
+   "grade": 12,
+   "level": 2,
+   "topic": "Hình học Oxyz",
+   "q": "Phương trình mặt cầu có tâm I(1; -2; 3) và bán kính R = 2 là:",
+   "options": {
+    "A": "(x - 1)² + (y + 2)² + (z - 3)² = 4",
+    "B": "(x + 1)² + (y - 2)² + (z + 3)² = 4",
+    "C": "(x - 1)² + (y + 2)² + (z - 3)² = 2",
+    "D": "(x - 1)² + (y - 2)² + (z - 3)² = 4"
+   },
+   "answer": "A",
+   "explain": "Phương trình chính tắc mặt cầu tâm I(a; b; c): (x - a)² + (y - b)² + (z - c)² = R². Thay số: (x - 1)² + (y + 2)² + (z - 3)² = 2² = 4.",
+   "hint": ""
+  },
+  {
+   "id": 316,
+   "grade": 12,
+   "level": 2,
+   "topic": "Hình học Oxyz",
+   "q": "Một vectơ pháp tuyến của mặt phẳng (P): 2x - 3y + z - 5 = 0 là:",
+   "options": {
+    "A": "n = (2; -3; 1)",
+    "B": "n = (2; 3; 1)",
+    "C": "n = (2; -3; -5)",
+    "D": "n = (-3; 1; -5)"
+   },
+   "answer": "A",
+   "explain": "Các hệ số trước x, y, z trong phương trình tổng quát Ax + By + Cz + D = 0 chính là tọa độ vectơ pháp tuyến: n = (2; -3; 1).",
+   "hint": ""
+  },
+  {
+   "id": 317,
+   "grade": 12,
+   "level": 2,
+   "topic": "Phương trình mũ",
+   "q": "Nghiệm của phương trình 2^(x - 1) = 16 là:",
+   "options": {
+    "A": "x = 5",
+    "B": "x = 4",
+    "C": "x = 3",
+    "D": "x = 6"
+   },
+   "answer": "A",
+   "explain": "Ta có 16 = 2⁴. Phương trình trở thành 2^(x - 1) = 2⁴ ⇔ x - 1 = 4 ⇔ x = 5.",
+   "hint": ""
+  },
+  {
+   "id": 318,
+   "grade": 12,
+   "level": 2,
+   "topic": "Phương trình logarit",
+   "q": "Nghiệm của phương trình log₃(2x - 1) = 2 là:",
+   "options": {
+    "A": "x = 5",
+    "B": "x = 4",
+    "C": "x = 9",
+    "D": "x = 3.5"
+   },
+   "answer": "A",
+   "explain": "Điều kiện 2x - 1 > 0 ⇔ x > ½. Phương trình: 2x - 1 = 3² = 9 ⇔ 2x = 10 ⇔ x = 5 (thỏa mãn).",
+   "hint": ""
+  },
+  {
+   "id": 319,
+   "grade": 12,
+   "level": 2,
+   "topic": "Số phức cơ bản",
+   "q": "Môđun của số phức z = 3 - 4i bằng:",
+   "options": {
+    "A": "5",
+    "B": "7",
+    "C": "1",
+    "D": "25"
+   },
+   "answer": "A",
+   "explain": "Môđun của số phức z = a + bi là |z| = √(a² + b²) = √(3² + (-4)²) = √(9 + 16) = √25 = 5.",
+   "hint": ""
+  },
+  {
+   "id": 320,
+   "grade": 12,
+   "level": 2,
+   "topic": "Số phức liên hợp",
+   "q": "Số phức liên hợp của số phức z = -2 + 5i là:",
+   "options": {
+    "A": "z̄ = -2 - 5i",
+    "B": "z̄ = 2 - 5i",
+    "C": "z̄ = 2 + 5i",
+    "D": "z̄ = -5 + 2i"
+   },
+   "answer": "A",
+   "explain": "Số phức liên hợp của z = a + bi là z̄ = a - bi (giữ nguyên phần thực, đổi dấu phần ảo). Vậy z̄ = -2 - 5i.",
+   "hint": ""
+  },
+  {
+   "id": 321,
+   "grade": 12,
+   "level": 2,
+   "topic": "Khối nón & Diện tích",
+   "q": "Một hình nón có bán kính đáy r = 3 và đường sinh l = 5. Chiều cao h của hình nón bằng:",
+   "options": {
+    "A": "4",
+    "B": "2",
+    "C": "√34",
+    "D": "6"
+   },
+   "answer": "A",
+   "explain": "Mối quan hệ giữa đường sinh, bán kính và chiều cao hình nón là l² = h² + r² ⇒ h = √(l² - r²) = √(5² - 3²) = √(25 - 9) = √16 = 4.",
+   "hint": ""
+  },
+  {
+   "id": 322,
+   "grade": 12,
+   "level": 2,
+   "topic": "Đổi cơ số logarit",
+   "q": "Biểu thức log₂(8) có giá trị bằng:",
+   "options": {
+    "A": "3",
+    "B": "4",
+    "C": "2",
+    "D": "8"
+   },
+   "answer": "A",
+   "explain": "Vì 8 = 2³ nên log₂(8) = log₂(2³) = 3.",
+   "hint": ""
+  },
+  {
+   "id": 323,
+   "grade": 12,
+   "level": 3,
+   "topic": "Khảo sát hàm số & Nhận dạng đồ thị",
+   "q": "Đồ thị hàm số y = (ax + b) / (cx + d) có tiệm cận đứng x = 1 và tiệm cận ngang y = 2. Đồ thị đi qua điểm A(0; -1). Khi đó biểu thức a + b + c + d (với c = 1) bằng:",
+   "options": {
+    "A": "3",
+    "B": "1",
+    "C": "5",
+    "D": "-1"
+   },
+   "answer": "A",
+   "explain": "Với c = 1: TCĐ x = -d/c = -d = 1 ⇒ d = -1. TCN y = a/c = a = 2. Đồ thị qua A(0; -1) ⇒ b/d = -1 ⇒ b/(-1) = -1 ⇒ b = 1. Khi đó a + b + c + d = 2 + 1 + 1 + (-1) = 3.",
+   "hint": ""
+  },
+  {
+   "id": 324,
+   "grade": 12,
+   "level": 3,
+   "topic": "Tích phân từng phần",
+   "q": "Giá trị của tích phân I = ∫₀¹ x · e^x dx bằng:",
+   "options": {
+    "A": "1",
+    "B": "e - 1",
+    "C": "e",
+    "D": "2"
+   },
+   "answer": "A",
+   "explain": "Đặt u = x ⇒ du = dx; dv = e^x dx ⇒ v = e^x. Ta có I = [x e^x]₀¹ - ∫₀¹ e^x dx = (1·e - 0) - [e^x]₀¹ = e - (e - 1) = 1.",
+   "hint": ""
+  },
+  {
+   "id": 325,
+   "grade": 12,
+   "level": 3,
+   "topic": "Thể tích tròn xoay",
+   "q": "Thể tích khối tròn xoay sinh ra khi quay hình phẳng giới hạn bởi đường y = √x, trục Ox và x = 4 quanh trục Ox là:",
+   "options": {
+    "A": "8π",
+    "B": "16π",
+    "C": "4π",
+    "D": "8"
+   },
+   "answer": "A",
+   "explain": "Công thức V = π ∫₀⁴ y² dx = π ∫₀⁴ (√x)² dx = π ∫₀⁴ x dx = π [x²/2]₀⁴ = π · (16/2) = 8π.",
+   "hint": ""
+  },
+  {
+   "id": 326,
+   "grade": 12,
+   "level": 3,
+   "topic": "Hình học Oxyz nâng cao",
+   "q": "Khoảng cách từ điểm M(1; 2; 3) đến mặt phẳng (P): 2x - y + 2z + 3 = 0 bằng:",
+   "options": {
+    "A": "3",
+    "B": "2",
+    "C": "9",
+    "D": "1"
+   },
+   "answer": "A",
+   "explain": "d(M, P) = |2(1) - 2 + 2(3) + 3| / √(2² + (-1)² + 2²) = |2 - 2 + 6 + 3| / √(4 + 1 + 4) = |9| / √9 = 9 / 3 = 3.",
+   "hint": ""
+  },
+  {
+   "id": 327,
+   "grade": 12,
+   "level": 3,
+   "topic": "Hình học Oxyz - Tích có hướng",
+   "q": "Cho hai vectơ a = (1; 0; 2) và b = (0; 1; -1). Tích có hướng [a, b] có tọa độ là:",
+   "options": {
+    "A": "(-2; 1; 1)",
+    "B": "(2; -1; -1)",
+    "C": "(-2; -1; 1)",
+    "D": "(2; 1; 1)"
+   },
+   "answer": "A",
+   "explain": "Tọa độ tích có hướng: x = 0·(-1) - 2·1 = -2; y = 2·0 - 1·(-1) = 1; z = 1·1 - 0·0 = 1. Vậy [a, b] = (-2; 1; 1).",
+   "hint": ""
+  },
+  {
+   "id": 328,
+   "grade": 12,
+   "level": 3,
+   "topic": "Phương trình đường thẳng Oxyz",
+   "q": "Đường thẳng d đi qua điểm M(1; -1; 2) và có VTCP u = (2; 1; -3) có phương trình chính tắc là:",
+   "options": {
+    "A": "(x - 1)/2 = (y + 1)/1 = (z - 2)/(-3)",
+    "B": "(x + 1)/2 = (y - 1)/1 = (z + 2)/(-3)",
+    "C": "(x - 2)/1 = (y - 1)/(-1) = (z + 3)/2",
+    "D": "(x - 1)/2 = (y - 1)/1 = (z - 2)/3"
+   },
+   "answer": "A",
+   "explain": "Phương trình chính tắc đường thẳng qua M(x₀; y₀; z₀) có VTCP u = (a; b; c): (x - x₀)/a = (y - y₀)/b = (z - z₀)/c. Thay số được (x - 1)/2 = (y + 1)/1 = (z - 2)/(-3).",
+   "hint": ""
+  },
+  {
+   "id": 329,
+   "grade": 12,
+   "level": 3,
+   "topic": "Bất phương trình mũ & logarit",
+   "q": "Tập nghiệm S của bất phương trình log₂(x - 1) < 3 là khoảng:",
+   "options": {
+    "A": "(1; 9)",
+    "B": "(-∞; 9)",
+    "C": "(1; 8)",
+    "D": "[1; 9)"
+   },
+   "answer": "A",
+   "explain": "Điều kiện xác định: x - 1 > 0 ⇔ x > 1. Bất phương trình: log₂(x - 1) < 3 ⇔ x - 1 < 2³ = 8 ⇔ x < 9. Kết hợp điều kiện ta được S = (1; 9).",
+   "hint": ""
+  },
+  {
+   "id": 330,
+   "grade": 12,
+   "level": 3,
+   "topic": "Cực trị hàm số có tham số",
+   "q": "Hàm số y = x³ - 3mx² + 3(m² - 1)x + 2 đạt cực tiểu tại x = 2 khi tham số m bằng:",
+   "options": {
+    "A": "m = 1",
+    "B": "m = 3",
+    "C": "m = 2",
+    "D": "m = -1"
+   },
+   "answer": "A",
+   "explain": "y' = 3x² - 6mx + 3(m² - 1) = 3(x² - 2mx + m² - 1) = 3(x - m - 1)(x - m + 1). Hai nghiệm là x₁ = m - 1 (cực đại) và x₂ = m + 1 (cực tiểu). Để đạt cực tiểu tại x = 2 thì m + 1 = 2 ⇔ m = 1.",
+   "hint": ""
+  },
+  {
+   "id": 331,
+   "grade": 12,
+   "level": 3,
+   "topic": "Số phức nâng cao",
+   "q": "Tập hợp các điểm biểu diễn số phức z thỏa mãn |z - (1 + 2i)| = 3 trên mặt phẳng phức là:",
+   "options": {
+    "A": "Đường tròn tâm I(1; 2), bán kính R = 3",
+    "B": "Đường tròn tâm I(-1; -2), bán kính R = 3",
+    "C": "Đường tròn tâm I(1; 2), bán kính R = 9",
+    "D": "Đường thẳng 2x + y - 3 = 0"
+   },
+   "answer": "A",
+   "explain": "Đặt z = x + yi. Phương trình |(x - 1) + (y - 2)i| = 3 ⇔ (x - 1)² + (y - 2)² = 3² = 9. Đây là phương trình đường tròn tâm I(1; 2) và bán kính R = 3.",
+   "hint": ""
+  },
+  {
+   "id": 332,
+   "grade": 12,
+   "level": 3,
+   "topic": "Thể tích khối lăng trụ đứng",
+   "q": "Cho hình lăng trụ đứng ABC.A'B'C' có đáy ABC là tam giác vuông tại A, AB = 3, AC = 4 và cạnh bên AA' = 5. Thể tích V của khối lăng trụ bằng:",
+   "options": {
+    "A": "30",
+    "B": "60",
+    "C": "10",
+    "D": "20"
+   },
+   "answer": "A",
+   "explain": "Diện tích đáy S_ABC = ½ · AB · AC = ½ · 3 · 4 = 6. Chiều cao lăng trụ h = AA' = 5. Thể tích lăng trụ V = B · h = 6 · 5 = 30.",
+   "hint": ""
+  },
+  {
+   "id": 333,
+   "grade": 12,
+   "level": 3,
+   "topic": "Vị trí tương đối mặt cầu & mặt phẳng",
+   "q": "Trong không gian Oxyz, mặt phẳng (P): x + 2y - 2z + 1 = 0 tiếp xúc với mặt cầu (S): (x - 1)² + (y - 2)² + (z + 1)² = R² khi bán kính R bằng:",
+   "options": {
+    "A": "8/3",
+    "B": "7/3",
+    "C": "2",
+    "D": "3"
+   },
+   "answer": "A",
+   "explain": "Mặt phẳng tiếp xúc với mặt cầu khi và chỉ khi khoảng cách từ tâm I(1; 2; -1) đến mặt phẳng bằng bán kính R: R = d(I, P) = |1 + 2(2) - 2(-1) + 1| / √(1² + 2² + (-2)²) = |1 + 4 + 2 + 1| / √9 = 8 / 3.",
+   "hint": ""
+  },
+  {
+   "id": 334,
+   "grade": 12,
+   "level": 3,
+   "topic": "Toán tối ưu thực tế (GTLN & GTNN)",
+   "q": "Một người nông dân muốn rào một khu vườn hình chữ nhật có một cạnh giáp bờ sông thẳng (không cần rào cạnh này). Biết người đó có 40 mét lưới rào. Diện tích lớn nhất của khu vườn rào được là:",
+   "options": {
+    "A": "200 m²",
+    "B": "100 m²",
+    "C": "400 m²",
+    "D": "150 m²"
+   },
+   "answer": "A",
+   "explain": "Gọi x là chiều rộng (2 cạnh vuông góc với bờ sông). Chiều dài giáp bờ sông là 40 - 2x. Diện tích S(x) = x(40 - 2x) = -2x² + 40x. Hàm bậc hai đạt cực đại tại x = -40 / (2·(-2)) = 10 m. Khi đó diện tích lớn nhất là S = 10 · (40 - 20) = 200 m².",
+   "hint": ""
+  }
+ ],
+ "physics": [
+  {
+   "id": 101,
+   "grade": 10,
+   "level": 1,
+   "topic": "Vật lý 10 - Đơn vị SI",
+   "q": "Trong hệ đơn vị quốc tế SI, đơn vị chuẩn để đo lực là gì?",
+   "options": {
+    "A": "Joule (J)",
+    "B": "Newton (N)",
+    "C": "Watt (W)",
+    "D": "Pascal (Pa)"
+   },
+   "answer": "B",
+   "explain": "Đơn vị đo lực trong hệ SI là Newton (N), được đặt theo tên của Isaac Newton (1 N = 1 kg·m/s²).",
+   "hint": "Lực được định nghĩa qua định luật 2 của tôi: F = m·a. Tên đơn vị chính là họ của tôi đấy!"
+  },
+  {
+   "id": 103,
+   "grade": 10,
+   "level": 1,
+   "topic": "Vật lý 10 - Rơi tự do",
+   "q": "Chuyển động rơi tự do của một vật trong trọng trường là chuyển động gì?",
+   "options": {
+    "A": "Thẳng đều",
+    "B": "Thẳng chậm dần đều",
+    "C": "Thẳng nhanh dần đều",
+    "D": "Biến đổi không đều"
+   },
+   "answer": "C",
+   "explain": "Rơi tự do chỉ chịu tác dụng của trọng lực với gia tốc rơi tự do g không đổi, vận tốc tăng đều v = gt.",
+   "hint": "Khi quả táo rụng từ cành cây xuống đất, nó rơi ngày một nhanh hơn theo phương thẳng đứng."
+  },
+  {
+   "id": 105,
+   "grade": 10,
+   "level": 1,
+   "topic": "Vật lý 10 - Động lượng",
+   "q": "Vectơ động lượng p của một vật có khối lượng m chuyển động với vận tốc v được tính theo công thức:",
+   "options": {
+    "A": "p = m·v²",
+    "B": "p = m·v",
+    "C": "p = 0.5·m·v²",
+    "D": "p = m / v"
+   },
+   "answer": "B",
+   "explain": "Vectơ động lượng bằng tích khối lượng m và vectơ vận tốc v: p = m·v, có đơn vị là kg·m/s.",
+   "hint": "Động lượng tỉ lệ bậc nhất với vận tốc, phân biệt với động năng là bậc hai v²."
+  },
+  {
+   "id": 106,
+   "grade": 10,
+   "level": 1,
+   "topic": "Vật lý 10 - Chuyển động tròn",
+   "q": "Trong chuyển động tròn đều, vectơ gia tốc hướng tâm có đặc điểm nào?",
+   "options": {
+    "A": "Cùng hướng vận tốc",
+    "B": "Ngược hướng vận tốc",
+    "C": "Vuông góc quỹ đạo và hướng vào tâm",
+    "D": "Tiếp tuyến đường tròn"
+   },
+   "answer": "C",
+   "explain": "Gia tốc hướng tâm an = v²/R luôn vuông góc với vận tốc và hướng thẳng vào tâm để đổi hướng chuyển động.",
+   "hint": "Từ 'hướng tâm' mang nghĩa vector luôn nhắm thẳng vào tâm quỹ đạo quay."
+  },
+  {
+   "id": 107,
+   "grade": 10,
+   "level": 1,
+   "topic": "Vật lý 10 - Động năng",
+   "q": "Nếu vận tốc của vật tăng lên 2 lần trong khi khối lượng không đổi thì động năng của vật sẽ:",
+   "options": {
+    "A": "Tăng 2 lần",
+    "B": "Tăng 4 lần",
+    "C": "Giảm 2 lần",
+    "D": "Không đổi"
+   },
+   "answer": "B",
+   "explain": "Động năng Wd = 0.5·m·v² tỉ lệ với bình phương vận tốc nên v tăng 2 thì Wd tăng 2² = 4 lần.",
+   "hint": "Vận tốc tăng gấp đôi thì năng lượng chuyển động tăng gấp 4 lần vì có số mũ 2."
+  },
+  {
+   "id": 108,
+   "grade": 10,
+   "level": 1,
+   "topic": "Vật lý 10 - Công suất",
+   "q": "Công suất P là đại lượng đặc trưng cho:",
+   "options": {
+    "A": "Khả năng thực hiện công nhiều hay ít",
+    "B": "Tốc độ thực hiện công trong một đơn vị thời gian",
+    "C": "Năng lượng tích lũy của vật",
+    "D": "Lực tác dụng mạnh hay yếu"
+   },
+   "answer": "B",
+   "explain": "Công suất P = A / t đặc trưng cho tốc độ sinh công nhanh hay chậm của lực trong một đơn vị thời gian (Watt = J/s).",
+   "hint": "Động cơ công suất lớn nghĩa là làm xong cùng một khối lượng công việc trong thời gian ngắn hơn."
+  },
+  {
+   "id": 109,
+   "grade": 10,
+   "level": 1,
+   "topic": "Vật lý 10 - Trọng lực",
+   "q": "Trọng lực tác dụng lên một vật có khối lượng m ở gần mặt đất có độ lớn được tính bởi:",
+   "options": {
+    "A": "P = m / g",
+    "B": "P = m·g",
+    "C": "P = m·g²",
+    "D": "P = 0.5·m·g"
+   },
+   "answer": "B",
+   "explain": "Trọng lực P = m·g là lực hút của Trái Đất tác dụng lên vật, hướng thẳng đứng về phía tâm Trái Đất.",
+   "hint": "Độ lớn trọng lực chính là trọng lượng của vật, lấy khối lượng nhân gia tốc trọng trường g."
+  },
+  {
+   "id": 110,
+   "grade": 10,
+   "level": 1,
+   "topic": "Vật lý 10 - Biến dạng đàn hồi",
+   "q": "Trong giới hạn đàn hồi của lò xo, độ lớn của lực đàn hồi tuân theo định luật nào?",
+   "options": {
+    "A": "Định luật Newton I",
+    "B": "Định luật Hooke (Húc)",
+    "C": "Định luật Pascal",
+    "D": "Định luật Bernoulli"
+   },
+   "answer": "B",
+   "explain": "Định luật Hooke: Fdh = k·|Δl|, lực đàn hồi tỉ lệ thuận với độ biến dạng của lò xo.",
+   "hint": "Nhà bác học Robert Hooke cùng thời với tôi đã phát minh ra định luật kéo dãn lò xo này."
+  },
+  {
+   "id": 111,
+   "grade": 10,
+   "level": 1,
+   "topic": "Vật lý 10 - Đơn vị công",
+   "q": "Trong hệ SI, công cơ học có đơn vị là Joule (J). 1 Joule tương đương với:",
+   "options": {
+    "A": "1 N·m",
+    "B": "1 N/m",
+    "C": "1 N·s",
+    "D": "1 W/s"
+   },
+   "answer": "A",
+   "explain": "Vì công A = F·s nên 1 J = 1 N · 1 m = 1 N·m = 1 kg·m²/s².",
+   "hint": "Lực 1 Newton tác dụng làm vật dịch chuyển quãng đường 1 mét theo phương của lực sẽ sinh công 1 Joule."
+  },
+  {
+   "id": 112,
+   "grade": 10,
+   "level": 2,
+   "topic": "Vật lý 10 - Định luật Newton III",
+   "q": "Theo định luật III Newton, hai lực trực đối trong tương tác có đặc điểm:",
+   "options": {
+    "A": "Cùng đặt lên một vật và triệt tiêu nhau",
+    "B": "Cùng phương, cùng chiều, cùng độ lớn",
+    "C": "Cùng phương, ngược chiều, cùng độ lớn và đặt lên hai vật khác nhau",
+    "D": "Xuất hiện trước sau độc lập"
+   },
+   "answer": "C",
+   "explain": "Hai lực trực đối xuất hiện đồng thời thành cặp tác dụng - phản lực, ngược chiều, cùng độ lớn và đặt vào 2 vật khác nhau nên không triệt tiêu.",
+   "hint": "Khi bạn tựa lưng vào tường, tường đẩy lại bạn một lực đúng bằng lực bạn tựa vào nó."
+  },
+  {
+   "id": 113,
+   "grade": 10,
+   "level": 2,
+   "topic": "Vật lý 10 - Cơ năng bảo toàn",
+   "q": "Một vật thả rơi tự do từ độ cao h. Tại vị trí động năng bằng 3 lần thế năng, độ cao của vật là:",
+   "options": {
+    "A": "h / 4",
+    "B": "h / 3",
+    "C": "h / 2",
+    "D": "3h / 4"
+   },
+   "answer": "A",
+   "explain": "Cơ năng W = Wd + Wt = 4Wt => mgh = 4mgh' => h' = h / 4.",
+   "hint": "Cơ năng chia 4 phần (3 phần động năng + 1 phần thế năng), vậy độ cao chỉ còn 1/4."
+  },
+  {
+   "id": 114,
+   "grade": 10,
+   "level": 2,
+   "topic": "Vật lý 10 - Cân bằng mômen",
+   "q": "Điều kiện cân bằng của một vật có trục quay cố định là:",
+   "options": {
+    "A": "Tổng lực tác dụng bằng 0",
+    "B": "Tổng mômen lực làm quay theo chiều kim đồng hồ bằng tổng mômen ngược chiều",
+    "C": "Mômen lực lớn nhất bằng 0",
+    "D": "Vật không chịu lực nào"
+   },
+   "answer": "B",
+   "explain": "Quy tắc mômen: Σ M(thuận) = Σ M(ngược) quanh cùng một trục quay.",
+   "hint": "Bập bênh muốn thăng bằng thì tích lực nhân cánh tay đòn 2 bên phải cân xứng nhau."
+  },
+  {
+   "id": 117,
+   "grade": 10,
+   "level": 2,
+   "topic": "Vật lý 10 - Ma sát trượt",
+   "q": "Độ lớn lực ma sát trượt tác dụng lên vật đang trượt trên mặt sàn ngang KHÔNG phụ thuộc vào:",
+   "options": {
+    "A": "Áp lực N lên mặt sàn",
+    "B": "Bản chất bề mặt tiếp xúc",
+    "C": "Diện tích bề mặt tiếp xúc",
+    "D": "Tình trạng nhẵn hay ráp của bề mặt"
+   },
+   "answer": "C",
+   "explain": "Công thức Fms = µ·N. Lực ma sát trượt không phụ thuộc vào diện tích tiếp xúc giữa hai vật.",
+   "hint": "Đặt viên gạch nằm ngang hay dựng đứng viên gạch lên để kéo thì lực ma sát trượt vẫn như nhau."
+  },
+  {
+   "id": 119,
+   "grade": 10,
+   "level": 2,
+   "topic": "Vật lý 10 - Thế năng đàn hồi",
+   "q": "Thế năng đàn hồi của lò xo có độ cứng k khi bị biến dạng một đoạn Δl được tính bằng:",
+   "options": {
+    "A": "Wt = k·Δl",
+    "B": "Wt = 0.5·k·(Δl)²",
+    "C": "Wt = 0.5·k²·Δl",
+    "D": "Wt = k·(Δl)²"
+   },
+   "answer": "B",
+   "explain": "Thế năng đàn hồi tích lũy trong lò xo: Wt = 0.5·k·(Δl)² (đơn vị Joule).",
+   "hint": "Công thức thế năng đàn hồi có dạng tương tự động năng: một nửa k nhân bình phương độ biến dạng."
+  },
+  {
+   "id": 121,
+   "grade": 10,
+   "level": 2,
+   "topic": "Vật lý 10 - Định luật Newton II",
+   "q": "Một lực F = 15 N tác dụng vào một vật khối lượng m = 3 kg đang đứng yên. Gia tốc vật thu được là:",
+   "options": {
+    "A": "45 m/s²",
+    "B": "5 m/s²",
+    "C": "0.2 m/s²",
+    "D": "12 m/s²"
+   },
+   "answer": "B",
+   "explain": "Theo định luật II Newton: a = F / m = 15 / 3 = 5 m/s².",
+   "hint": "Gia tốc bằng lực chia cho khối lượng: 15 chia cho 3 ra 5 m/s²."
+  },
+  {
+   "id": 122,
+   "grade": 10,
+   "level": 2,
+   "topic": "Vật lý 10 - Quá trình đẳng áp",
+   "q": "Trong quá trình biến đổi đẳng áp của một lượng khí lí tưởng xác định, thể tích V và nhiệt độ tuyệt đối T liên hệ theo:",
+   "options": {
+    "A": "V tỉ lệ thuận với T (V/T = hằng số)",
+    "B": "V tỉ lệ nghịch với T",
+    "C": "V·T = hằng số",
+    "D": "V tỉ lệ với T²"
+   },
+   "answer": "A",
+   "explain": "Định luật Charles (Sác-lơ): Ở áp suất không đổi, V1/T1 = V2/T2.",
+   "hint": "Khi nung nóng một quả bóng bay đẳng áp thì thể tích quả bóng sẽ nở phồng to tỉ lệ thuận với nhiệt độ K."
+  },
+  {
+   "id": 124,
+   "grade": 10,
+   "level": 3,
+   "topic": "Vật lý 10 - Nguyên lý nhiệt động lực học",
+   "q": "Một khối khí nhận nhiệt lượng Q = 100 J và nở ra sinh công cơ học đẩy pit-tông A' = 60 J. Độ biến thiên nội năng ΔU là:",
+   "options": {
+    "A": "+160 J",
+    "B": "+40 J",
+    "C": "-40 J",
+    "D": "+60 J"
+   },
+   "answer": "B",
+   "explain": "Nguyên lý I: ΔU = Q + A = 100 + (-60) = +40 J (hệ nhận nhiệt Q > 0, sinh công thì A = -A' < 0).",
+   "hint": "Hấp thụ vào 100 J nhưng đã giải phóng đi 60 J dưới dạng công cơ học thì còn lại 40 J."
+  },
+  {
+   "id": 125,
+   "grade": 10,
+   "level": 3,
+   "topic": "Vật lý 10 - Áp lực đỉnh cầu cong",
+   "q": "Một ô tô khối lượng m đi qua đỉnh một cầu vồng lên có bán kính cong R với tốc độ v. Áp lực của ô tô lên đỉnh cầu là:",
+   "options": {
+    "A": "N = m(g + v²/R)",
+    "B": "N = m(g - v²/R)",
+    "C": "N = m·g",
+    "D": "N = m·v²/R"
+   },
+   "answer": "B",
+   "explain": "Tại đỉnh cầu: P - N = Fht = m·v²/R => N = m(g - v²/R). Áp lực nhỏ hơn trọng lượng.",
+   "hint": "Khi xe bay qua gờ cầu vồng lên bạn thấy người mình nhẹ bẫng đi do trừ bớt lực hướng tâm."
+  },
+  {
+   "id": 126,
+   "grade": 10,
+   "level": 3,
+   "topic": "Vật lý 10 - Va chạm mềm",
+   "q": "Một viên đạn khối lượng m bay ngang với tốc độ v cắm chặt vào một bao cát khối lượng M đang treo yên. Tốc độ của hệ ngay sau va chạm là:",
+   "options": {
+    "A": "V = m·v / (M + m)",
+    "B": "V = M·v / (M + m)",
+    "C": "V = v / 2",
+    "D": "V = (M + m)·v / m"
+   },
+   "answer": "A",
+   "explain": "Bảo toàn động lượng va chạm mềm: m·v = (M + m)·V => V = m·v / (M + m).",
+   "hint": "Tổng khối lượng sau va chạm là (M + m), động lượng ban đầu dồn hết vào khối dính liền này."
+  },
+  {
+   "id": 129,
+   "grade": 10,
+   "level": 3,
+   "topic": "Vật lý 10 - Định luật vạn vật hấp dẫn",
+   "q": "Ở độ cao h bằng đúng bán kính Trái Đất (h = R), gia tốc trọng trường g' so với gia tốc tại mặt đất g₀ bằng:",
+   "options": {
+    "A": "g' = g₀ / 2",
+    "B": "g' = g₀ / 4",
+    "C": "g' = g₀ / √2",
+    "D": "g' = 2·g₀"
+   },
+   "answer": "B",
+   "explain": "Gia tốc g = G·M / (R + h)². Khi h = R thì khoảng cách tới tâm Trái Đất tăng gấp 2 lần => gia tốc giảm 2² = 4 lần.",
+   "hint": "Khoảng cách tới tâm tăng gấp đôi thì lực hút giảm 4 lần theo nghịch đảo bình phương khoảng cách!"
+  },
+  {
+   "id": 130,
+   "grade": 10,
+   "level": 3,
+   "topic": "Vật lý 10 - Công suất ô tô lên dốc",
+   "q": "Một ô tô khối lượng m chuyển động thẳng đều lên dốc nghiêng góc α với vận tốc v không đổi. Bỏ qua ma sát, công suất động cơ ô tô là:",
+   "options": {
+    "A": "P = m·g·v·cosα",
+    "B": "P = m·g·v·sinα",
+    "C": "P = m·g·v",
+    "D": "P = 0.5·m·g·v·sinα"
+   },
+   "answer": "B",
+   "explain": "Lực kéo cân bằng thành phần trọng lực dọc dốc Fk = P1 = mg·sinα. Công suất P = Fk·v = mg·v·sinα.",
+   "hint": "Thành phần kéo xe lên dốc tỉ lệ với sin góc nghiêng, nhân với vận tốc xe chạy."
+  },
+  {
+   "id": 131,
+   "grade": 10,
+   "level": 3,
+   "topic": "Vật lý 10 - Phương trình trạng thái khí",
+   "q": "Một khối khí lí tưởng có áp suất 1 atm ở nhiệt độ 27°C. Nếu nén đẳng tích khối khí này để áp suất tăng lên 2 atm thì nhiệt độ của khí là:",
+   "options": {
+    "A": "54°C",
+    "B": "327°C",
+    "C": "600°C",
+    "D": "127°C"
+   },
+   "answer": "B",
+   "explain": "Đẳng tích: p1/T1 = p2/T2. Với T1 = 27 + 273 = 300 K => T2 = (p2/p1)·T1 = 2 · 300 = 600 K. Đổi ra độ C: t2 = 600 - 273 = 327°C.",
+   "hint": "Cần đổi sang nhiệt độ Kelvin trước khi tính: 300 K nhân đôi lên 600 K rồi trừ lại 273 ra 327°C."
+  },
+  {
+   "id": 132,
+   "grade": 10,
+   "level": 3,
+   "topic": "Vật lý 10 - Tốc độ vũ trụ cấp 1",
+   "q": "Tốc độ vũ trụ cấp 1 (để vệ tinh nhân tạo bay theo quỹ đạo tròn sát mặt Trái Đất) có giá trị xấp xỉ:",
+   "options": {
+    "A": "7.9 km/s",
+    "B": "11.2 km/s",
+    "C": "16.7 km/s",
+    "D": "3.1 km/s"
+   },
+   "answer": "A",
+   "explain": "Tốc độ vũ trụ cấp I: v1 = √(g·R) = √(9.8 · 6400000) ≈ 7.9 km/s. (11.2 km/s là cấp II thoát khỏi Trái Đất).",
+   "hint": "Vận tốc xấp xỉ 7.9 km mỗi giây, nếu đạt 11.2 km/s nó sẽ bay thẳng vào hệ mặt trời."
+  },
+  {
+   "id": 201,
+   "grade": 11,
+   "level": 1,
+   "topic": "Vật lý 11 - Định luật Ôm",
+   "q": "Đơn vị đo điện trở của vật dẫn trong hệ SI là gì?",
+   "options": {
+    "A": "Ampe (A)",
+    "B": "Vôn (V)",
+    "C": "Ôm (Ω)",
+    "D": "Fara (F)"
+   },
+   "answer": "C",
+   "explain": "Điện trở đặc trưng cho mức độ cản trở dòng điện của vật dẫn, có đơn vị là Ôm (Ω), đặt theo tên Georg Ohm.",
+   "hint": "Định luật I = U/R nổi tiếng mang họ nhà vật lý Georg Ohm."
+  },
+  {
+   "id": 204,
+   "grade": 11,
+   "level": 1,
+   "topic": "Vật lý 11 - Khúc xạ ánh sáng",
+   "q": "Hiện tượng tia sáng bị đổi hướng đột ngột khi truyền xiên góc qua mặt phân cách giữa hai môi trường trong suốt gọi là:",
+   "options": {
+    "A": "Tán sắc ánh sáng",
+    "B": "Phản xạ toàn phần",
+    "C": "Khúc xạ ánh sáng",
+    "D": "Nhiễu xạ ánh sáng"
+   },
+   "answer": "C",
+   "explain": "Khúc xạ ánh sáng là hiện tượng chùm tia sáng bị gãy khúc khi truyền xiên qua mặt phân cách hai môi trường có chiết suất khác nhau.",
+   "hint": "Khi cắm ống hút vào cốc nước, bạn thấy ống hút như bị gãy gập tại mặt nước."
+  },
+  {
+   "id": 205,
+   "grade": 11,
+   "level": 1,
+   "topic": "Vật lý 11 - Cảm ứng điện từ",
+   "q": "Dòng điện cảm ứng xuất hiện trong một mạch kín khi nào?",
+   "options": {
+    "A": "Khi mạch luôn đứng yên trong từ trường đều",
+    "B": "Khi từ thông qua diện tích mạch kín biến thiên",
+    "C": "Khi có pin điện hóa",
+    "D": "Khi từ trường xung quanh không đổi"
+   },
+   "answer": "B",
+   "explain": "Hiện tượng cảm ứng điện từ: Dòng điện cảm ứng chỉ sinh ra khi từ thông gửi qua mạch biến thiên theo thời gian.",
+   "hint": "Sự biến thiên tăng hoặc giảm của từ thông chính là chìa khóa sinh ra dòng điện."
+  },
+  {
+   "id": 206,
+   "grade": 11,
+   "level": 1,
+   "topic": "Vật lý 11 - Thấu kính hội tụ",
+   "q": "Một chùm tia sáng song song với trục chính đi qua thấu kính hội tụ mỏng sẽ hội tụ tại:",
+   "options": {
+    "A": "Quang tâm O",
+    "B": "Tiêu điểm ảnh chính F'",
+    "C": "Điểm vô cực",
+    "D": "Phản xạ ngược lại"
+   },
+   "answer": "B",
+   "explain": "Theo tính chất quang học: Chùm tia tới song song trục chính qua thấu kính hội tụ cho chùm tia ló đi qua tiêu điểm ảnh chính F'.",
+   "hint": "Kính lúp dưới ánh mặt trời làm hội tụ chùm tia sáng đốt cháy tờ giấy tại tiêu điểm ảnh."
+  },
+  {
+   "id": 207,
+   "grade": 11,
+   "level": 1,
+   "topic": "Vật lý 11 - Tụ điện",
+   "q": "Đơn vị đo điện dung của tụ điện trong hệ SI là gì?",
+   "options": {
+    "A": "Fara (F)",
+    "B": "Cu-lông (C)",
+    "C": "Vôn (V)",
+    "D": "Henry (H)"
+   },
+   "answer": "A",
+   "explain": "Điện dung C = Q / U của tụ điện có đơn vị là Fara (F), đặt theo tên Michael Faraday.",
+   "hint": "Đơn vị mang tên nhà bác học Michael Faraday, viết tắt là chữ F in hoa."
+  },
+  {
+   "id": 208,
+   "grade": 11,
+   "level": 1,
+   "topic": "Vật lý 11 - Cường độ điện trường",
+   "q": "Đơn vị đo cường độ điện trường E trong hệ SI là:",
+   "options": {
+    "A": "Vôn trên mét (V/m)",
+    "B": "Niu-tơn trên mét (N/m)",
+    "C": "Vôn nhân mét (V·m)",
+    "D": "Ampe trên mét (A/m)"
+   },
+   "answer": "A",
+   "explain": "Cường độ điện trường E = U / d có đơn vị đo chuẩn là Vôn trên mét (V/m).",
+   "hint": "Điện áp Vôn chia cho khoảng cách mét ra cường độ điện trường V/m."
+  },
+  {
+   "id": 209,
+   "grade": 11,
+   "level": 1,
+   "topic": "Vật lý 11 - Lực từ tác dụng lên dòng điện",
+   "q": "Quy tắc nào sau đây dùng để xác định chiều của lực từ tác dụng lên đoạn dây dẫn mang dòng điện?",
+   "options": {
+    "A": "Quy tắc nắm tay phải",
+    "B": "Quy tắc bàn tay trái",
+    "C": "Quy tắc vặn đinh ốc",
+    "D": "Quy tắc bàn tay phải"
+   },
+   "answer": "B",
+   "explain": "Quy tắc bàn tay trái: Đặt bàn tay trái hứng đường sức từ, ngón giữa chỉ chiều dòng điện, ngón cái choãi 90° chỉ chiều lực từ.",
+   "hint": "Bàn tay trái đón từ trường, ngón cái choãi ra chỉ hướng lực tác dụng."
+  },
+  {
+   "id": 210,
+   "grade": 11,
+   "level": 1,
+   "topic": "Vật lý 11 - Suất điện động",
+   "q": "Đại lượng đặc trưng cho khả năng thực hiện công của nguồn điện khi dịch chuyển điện tích gọi là:",
+   "options": {
+    "A": "Điện thế",
+    "B": "Suất điện động của nguồn",
+    "C": "Điện trở trong",
+    "D": "Cường độ dòng điện"
+   },
+   "answer": "B",
+   "explain": "Suất điện động E = A / q đặc trưng cho khả năng sinh công của nguồn điện, có đơn vị là Vôn (V).",
+   "hint": "Kí hiệu là chữ E hoặc chữ E hoa nghệ thuật, ghi trên thân pin như 1.5V hay 9V."
+  },
+  {
+   "id": 211,
+   "grade": 11,
+   "level": 1,
+   "topic": "Vật lý 11 - Lăng kính",
+   "q": "Khi chiếu chùm ánh sáng trắng qua một lăng kính thủy tinh, hiện tượng xảy ra là:",
+   "options": {
+    "A": "Ánh sáng bị phản xạ toàn phần",
+    "B": "Ánh sáng bị tán sắc thành nhiều chùm màu đơn sắc",
+    "C": "Ánh sáng đổi thành màu tím",
+    "D": "Ánh sáng không bị lệch hướng"
+   },
+   "answer": "B",
+   "explain": "Lăng kính làm tán sắc ánh sáng trắng thành một dải màu liên tục từ đỏ đến tím do chiết suất của thủy tinh phụ thuộc màu sắc.",
+   "hint": "Thí nghiệm nổi tiếng năm 1666 của tôi với lăng kính thủy tinh đã khám phá ra hiện tượng này."
+  },
+  {
+   "id": 212,
+   "grade": 11,
+   "level": 2,
+   "topic": "Vật lý 11 - Định luật Len-xơ",
+   "q": "Định luật Len-xơ khẳng định chiều dòng điện cảm ứng luôn có xu hướng:",
+   "options": {
+    "A": "Làm tăng từ thông qua mạch",
+    "B": "Chống lại nguyên nhân sinh ra nó",
+    "C": "Cùng chiều với từ trường ngoài",
+    "D": "Làm triệt tiêu điện trở mạch"
+   },
+   "answer": "B",
+   "explain": "Dòng điện cảm ứng xuất hiện có chiều sao cho từ trường do nó sinh ra chống lại sự biến thiên của từ thông ban đầu.",
+   "hint": "Tự nhiên luôn có xu hướng phản kháng lại sự thay đổi từ thông gửi qua mạch."
+  },
+  {
+   "id": 213,
+   "grade": 11,
+   "level": 2,
+   "topic": "Vật lý 11 - Lực Lorenxơ",
+   "q": "Một hạt điện tích bay vuông góc vào từ trường đều thì quỹ đạo chuyển động của hạt là:",
+   "options": {
+    "A": "Đường thẳng nhanh dần đều",
+    "B": "Đường tròn chuyển động đều",
+    "C": "Đường parabol",
+    "D": "Đường xoắn ốc"
+   },
+   "answer": "B",
+   "explain": "Lực Lorenxơ f = |q|·v·B luôn vuông góc vận tốc đóng vai trò lực hướng tâm không sinh công, uốn hạt thành vòng tròn đều.",
+   "hint": "Lực từ luôn vuông góc với vận tốc nên không làm đổi độ lớn tốc độ mà chỉ bẻ cong quỹ đạo."
+  },
+  {
+   "id": 214,
+   "grade": 11,
+   "level": 2,
+   "topic": "Vật lý 11 - Toàn mạch",
+   "q": "Nguồn điện có E = 12 V, r = 1 Ω mắc với điện trở mạch ngoài R = 5 Ω thành mạch kín. Cường độ dòng điện là:",
+   "options": {
+    "A": "2.4 A",
+    "B": "2.0 A",
+    "C": "1.2 A",
+    "D": "3.0 A"
+   },
+   "answer": "B",
+   "explain": "Định luật Ôm cho toàn mạch: I = E / (R + r) = 12 / (5 + 1) = 2.0 A.",
+   "hint": "Lấy suất điện động 12 V chia cho tổng trở ngoài và trong (5 + 1 = 6 Ω)."
+  },
+  {
+   "id": 216,
+   "grade": 11,
+   "level": 2,
+   "topic": "Vật lý 11 - Hiện tượng tự cảm",
+   "q": "Đơn vị đo độ tự cảm L của cuộn cảm trong hệ SI là:",
+   "options": {
+    "A": "Tesla (T)",
+    "B": "Henry (H)",
+    "C": "Vê-be (Wb)",
+    "D": "Fara (F)"
+   },
+   "answer": "B",
+   "explain": "Độ tự cảm L trong từ thông riêng Φ = L·i có đơn vị là Henry (H), đặt theo Joseph Henry.",
+   "hint": "Đơn vị mang tên nhà bác học Joseph Henry, kí hiệu là chữ H."
+  },
+  {
+   "id": 217,
+   "grade": 11,
+   "level": 2,
+   "topic": "Vật lý 11 - Mắc song song",
+   "q": "Ba điện trở giống nhau R1 = R2 = R3 = 6 Ω được mắc song song. Điện trở tương đương là:",
+   "options": {
+    "A": "18 Ω",
+    "B": "2 Ω",
+    "C": "3 Ω",
+    "D": "6 Ω"
+   },
+   "answer": "B",
+   "explain": "Mắc song song: 1/Rtd = 1/R1 + 1/R2 + 1/R3 = 3/6 => Rtd = 6/3 = 2 Ω.",
+   "hint": "Khi n điện trở giống nhau mắc song song, lấy giá trị 1 điện trở chia cho số nhánh (6 chia 3)."
+  },
+  {
+   "id": 218,
+   "grade": 11,
+   "level": 2,
+   "topic": "Vật lý 11 - Định luật Jun - Len-xơ",
+   "q": "Nhiệt lượng Q tỏa ra trên một vật dẫn có điện trở R khi có dòng điện I chạy qua trong thời gian t là:",
+   "options": {
+    "A": "Q = I·R·t",
+    "B": "Q = I²·R·t",
+    "C": "Q = I·R²·t",
+    "D": "Q = 0.5·I²·R·t"
+   },
+   "answer": "B",
+   "explain": "Định luật Jun - Len-xơ: Q = I²·R·t (Joule), nhiệt lượng tỉ lệ thuận với bình phương cường độ dòng điện.",
+   "hint": "Nhiệt lượng phụ thuộc vào bình phương cường độ dòng điện I² nhân điện trở R và thời gian t."
+  },
+  {
+   "id": 219,
+   "grade": 11,
+   "level": 2,
+   "topic": "Vật lý 11 - Năng lượng từ trường",
+   "q": "Năng lượng từ trường W tích lũy trong một ống dây có độ tự cảm L mang dòng điện I được tính bằng:",
+   "options": {
+    "A": "W = L·I",
+    "B": "W = 0.5·L·I²",
+    "C": "W = 0.5·L²·I",
+    "D": "W = L·I²"
+   },
+   "answer": "B",
+   "explain": "Năng lượng từ trường trong cuộn cảm: W = 0.5·L·I² (đơn vị Joule).",
+   "hint": "Có dạng cấu trúc tương tự động năng cơ học: một nửa L nhân I bình phương."
+  },
+  {
+   "id": 220,
+   "grade": 11,
+   "level": 2,
+   "topic": "Vật lý 11 - Từ trường dòng điện tròn",
+   "q": "Cảm ứng từ B tại tâm của một khung dây tròn gồm N vòng bán kính R mang dòng điện I là:",
+   "options": {
+    "A": "B = 2π·10⁻⁷ · N·I / R",
+    "B": "B = 4π·10⁻⁷ · N·I / R",
+    "C": "B = 2·10⁻⁷ · I / R",
+    "D": "B = 2π·10⁻⁷ · I·R"
+   },
+   "answer": "A",
+   "explain": "Công thức cảm ứng từ tại tâm khung dây tròn: B = 2π·10⁻⁷ · (N·I / R).",
+   "hint": "Nhớ hệ số 2 pi nhân 10 mũ trừ 7, nhân số vòng N và dòng điện I chia bán kính R."
+  },
+  {
+   "id": 221,
+   "grade": 11,
+   "level": 2,
+   "topic": "Vật lý 11 - Thấu kính phân kì",
+   "q": "Một thấu kính phân kì trong không khí luôn có tính chất tạo ảnh đối với vật thật là:",
+   "options": {
+    "A": "Ảnh thật, ngược chiều và nhỏ hơn vật",
+    "B": "Ảnh ảo, cùng chiều và nhỏ hơn vật",
+    "C": "Ảnh ảo, cùng chiều và lớn hơn vật",
+    "D": "Ảnh thật, cùng chiều và lớn hơn vật"
+   },
+   "answer": "B",
+   "explain": "Thấu kính phân kì luôn cho ảnh ảo, cùng chiều và nhỏ hơn vật thật (d' < 0 và |k| < 1).",
+   "hint": "Kính mắt của người cận thị chính là thấu kính phân kì, nhìn qua vật luôn thấy nhỏ lại."
+  },
+  {
+   "id": 222,
+   "grade": 11,
+   "level": 2,
+   "topic": "Vật lý 11 - Hiệu điện thế tĩnh điện",
+   "q": "Khi dịch chuyển điện tích q = 2·10⁻⁶ C giữa hai điểm trong điện trường, lực điện trường sinh công A = 4·10⁻⁴ J. Hiệu điện thế giữa hai điểm là:",
+   "options": {
+    "A": "200 V",
+    "B": "800 V",
+    "C": "0.5 V",
+    "D": "80 V"
+   },
+   "answer": "A",
+   "explain": "Hiệu điện thế U = A / q = (4·10⁻⁴) / (2·10⁻⁶) = 200 V.",
+   "hint": "Lấy công sinh ra chia cho điện tích dịch chuyển: 4 chia 2 được 200 V."
+  },
+  {
+   "id": 223,
+   "grade": 11,
+   "level": 3,
+   "topic": "Vật lý 11 - Suất điện động chuyển động",
+   "q": "Thanh kim loại dài l = 0.5 m chuyển động vuông góc với từ trường B = 0.4 T với vận tốc v = 10 m/s. Suất điện động cảm ứng trong thanh là:",
+   "options": {
+    "A": "2.0 V",
+    "B": "0.2 V",
+    "C": "4.0 V",
+    "D": "1.0 V"
+   },
+   "answer": "A",
+   "explain": "Suất điện động cảm ứng: ec = B·v·l·sin(90°) = 0.4 · 10 · 0.5 = 2.0 V.",
+   "hint": "Tích của 3 đại lượng: B = 0.4 nhân v = 10 rồi nhân l = 0.5 ra 2 V."
+  },
+  {
+   "id": 224,
+   "grade": 11,
+   "level": 3,
+   "topic": "Vật lý 11 - Công suất nguồn cực đại",
+   "q": "Nguồn điện (E, r) cung cấp điện cho mạch ngoài có điện trở R biến thiên. Công suất tiêu thụ trên R cực đại khi:",
+   "options": {
+    "A": "R tiến tới vô cùng",
+    "B": "R = 0",
+    "C": "R = r",
+    "D": "R = 2r"
+   },
+   "answer": "C",
+   "explain": "Công suất P = E²·R / (R + r)². Áp dụng bất đẳng thức Cô-si ở mẫu số, P max khi R = r.",
+   "hint": "Định lý phối hợp trở kháng: điện trở ngoài cân bằng đúng bằng điện trở trong."
+  },
+  {
+   "id": 225,
+   "grade": 11,
+   "level": 3,
+   "topic": "Vật lý 11 - Thấu kính tạo ảnh",
+   "q": "Vật sáng đặt trước thấu kính hội tụ f = 20 cm, cách thấu kính d = 30 cm. Ảnh tạo bởi thấu kính có tính chất:",
+   "options": {
+    "A": "Ảnh ảo, cùng chiều, nhỏ hơn vật",
+    "B": "Ảnh thật, ngược chiều, cao gấp 2 lần vật",
+    "C": "Ảnh thật, bằng vật",
+    "D": "Ảnh ảo phóng to 3 lần"
+   },
+   "answer": "B",
+   "explain": "Vị trí ảnh d' = df/(d - f) = 30·20/(30 - 20) = 60 cm > 0 (ảnh thật). Độ phóng đại |k| = d'/d = 60/30 = 2.",
+   "hint": "Vật nằm trong khoảng f và 2f luôn cho ảnh thật, ngược chiều và phóng to gấp đôi."
+  },
+  {
+   "id": 226,
+   "grade": 11,
+   "level": 3,
+   "topic": "Vật lý 11 - Lực tương tác hai dây song song",
+   "q": "Hai dây dẫn thẳng dài song song cách nhau r = 10 cm mang hai dòng điện cùng chiều I1 = 5 A, I2 = 10 A. Lực tác dụng lên mỗi mét chiều dài dây là:",
+   "options": {
+    "A": "10⁻⁴ N",
+    "B": "2·10⁻⁵ N",
+    "C": "10⁻⁵ N",
+    "D": "2·10⁻⁴ N"
+   },
+   "answer": "A",
+   "explain": "Lực tương tác: F/l = 2·10⁻⁷ · (I1·I2 / r) = 2·10⁻⁷ · (5 · 10 / 0.1) = 10⁻⁴ N (lực hút).",
+   "hint": "Hai dòng điện cùng chiều thì hút nhau với lực tỉ lệ tích dòng điện chia khoảng cách."
+  },
+  {
+   "id": 228,
+   "grade": 11,
+   "level": 3,
+   "topic": "Vật lý 11 - Năng lượng tụ điện",
+   "q": "Một tụ điện C = 10 µF được nạp đến hiệu điện thế U = 200 V. Năng lượng điện trường tích lũy trong tụ là:",
+   "options": {
+    "A": "0.2 J",
+    "B": "0.4 J",
+    "C": "2 J",
+    "D": "0.02 J"
+   },
+   "answer": "A",
+   "explain": "Năng lượng điện trường: W = 0.5·C·U² = 0.5 · (10·10⁻⁶) · 200² = 5·10⁻⁶ · 40000 = 0.2 J.",
+   "hint": "Một nửa C nhân bình phương hiệu điện thế U²: 5 nhân 10 mũ trừ 6 nhân 40000 = 0.2 Joule."
+  },
+  {
+   "id": 229,
+   "grade": 11,
+   "level": 3,
+   "topic": "Vật lý 11 - Chùm sáng phản xạ toàn phần",
+   "q": "Tia sáng truyền từ nước (n = 4/3) sang không khí (n = 1). Góc giới hạn phản xạ toàn phần igh có giá trị:",
+   "options": {
+    "A": "48.6°",
+    "B": "60°",
+    "C": "41.8°",
+    "D": "30°"
+   },
+   "answer": "A",
+   "explain": "Sin(igh) = n2 / n1 = 1 / (4/3) = 3/4 = 0.75 => igh = arcsin(0.75) ≈ 48.6°.",
+   "hint": "Sin góc giới hạn bằng 3/4 = 0.75, bấm máy tính nghịch đảo sin ra xấp xỉ 48.6 độ."
+  },
+  {
+   "id": 230,
+   "grade": 11,
+   "level": 3,
+   "topic": "Vật lý 11 - Hiệu suất nguồn điện",
+   "q": "Nguồn điện E = 6 V, r = 1 Ω nối với biến trở R. Khi dòng điện trong mạch là I = 2 A thì hiệu suất của nguồn điện là:",
+   "options": {
+    "A": "66.7%",
+    "B": "33.3%",
+    "C": "50%",
+    "D": "80%"
+   },
+   "answer": "A",
+   "explain": "Hiệu điện thế mạch ngoài U = E - I·r = 6 - 2·1 = 4 V. Hiệu suất H = U / E = 4 / 6 = 2/3 ≈ 66.7%.",
+   "hint": "Nguồn 6 V bị tiêu hao bên trong 2 V nên chỉ cấp ra ngoài 4 V, hiệu suất đạt 4/6 = 66.7%."
+  },
+  {
+   "id": 231,
+   "grade": 11,
+   "level": 3,
+   "topic": "Vật lý 11 - Kính thiên văn",
+   "q": "Kính thiên văn khúc xạ ngắm chừng ở vô cực có tiêu cự vật kính f1 = 1.2 m và tiêu cự thị kính f2 = 4 cm. Số bội giác G∞ là:",
+   "options": {
+    "A": "30",
+    "B": "48",
+    "C": "300",
+    "D": "4.8"
+   },
+   "answer": "A",
+   "explain": "Số bội giác kính thiên văn ngắm chừng ở vô cực: G∞ = f1 / f2 = 120 cm / 4 cm = 30.",
+   "hint": "Lấy tiêu cự vật kính đổi ra cm (120 cm) chia cho tiêu cự thị kính (4 cm) ra 30 lần."
+  },
+  {
+   "id": 233,
+   "grade": 11,
+   "level": 3,
+   "topic": "Vật lý 11 - Định luật Faraday điện phân",
+   "q": "Điện phân dung dịch CuSO4 với cực dương bằng đồng (A = 64, n = 2). Khối lượng Cu bám vào catot sau khi cho dòng điện I = 5 A chạy qua trong t = 965 s là:",
+   "options": {
+    "A": "1.6 g",
+    "B": "3.2 g",
+    "C": "0.8 g",
+    "D": "6.4 g"
+   },
+   "answer": "A",
+   "explain": "Định luật Faraday: m = (1/F) · (A/n) · I·t = (1/96500) · (64/2) · 5 · 965 = 32 · 5 / 100 = 1.6 g.",
+   "hint": "Rút gọn 965 với 96500 còn 100 ở mẫu số, 32 nhân 5 chia 100 ra đúng 1.6 gam."
+  },
+  {
+   "id": 301,
+   "grade": 12,
+   "level": 1,
+   "topic": "Vật lý 12 - Dao động điều hòa",
+   "q": "Trong phương trình dao động điều hòa x = A·cos(ωt + φ), đại lượng ω gọi là:",
+   "options": {
+    "A": "Tần số dao động",
+    "B": "Tần số góc",
+    "C": "Pha dao động",
+    "D": "Biên độ dao động"
+   },
+   "answer": "B",
+   "explain": "Đại lượng ω (đơn vị rad/s) là tần số góc, liên hệ với chu kì qua ω = 2π / T.",
+   "hint": "Kí hiệu chữ cái omega (ω) và có đơn vị radian trên giây."
+  },
+  {
+   "id": 302,
+   "grade": 12,
+   "level": 1,
+   "topic": "Vật lý 12 - Sóng cơ",
+   "q": "Bước sóng λ được định nghĩa là:",
+   "options": {
+    "A": "Khoảng cách 2 điểm ngược pha gần nhất",
+    "B": "Quãng đường sóng truyền được trong 1 chu kì",
+    "C": "Khoảng cách 2 nút sóng liên tiếp",
+    "D": "Thời gian sóng truyền qua 1 mét"
+   },
+   "answer": "B",
+   "explain": "Bước sóng λ = v·T là quãng đường sóng truyền đi được trong một chu kì dao động.",
+   "hint": "Bước sóng là khoảng cách mà sóng sải chân bước đi trong trọn vẹn một chu kì T."
+  },
+  {
+   "id": 303,
+   "grade": 12,
+   "level": 1,
+   "topic": "Vật lý 12 - Tán sắc ánh sáng",
+   "q": "Hiện tượng cầu vồng sau cơn mưa rào xuất hiện là kết quả của hiện tượng:",
+   "options": {
+    "A": "Giao thoa ánh sáng",
+    "B": "Tán sắc ánh sáng",
+    "C": "Nhiễu xạ ánh sáng",
+    "D": "Quang điện"
+   },
+   "answer": "B",
+   "explain": "Các giọt nước mưa li ti đóng vai trò lăng kính tán sắc ánh sáng mặt trời thành dải màu từ đỏ đến tím.",
+   "hint": "Tôi từng dùng lăng kính để chứng minh ánh sáng trắng mặt trời bị tách thành nhiều sắc màu."
+  },
+  {
+   "id": 304,
+   "grade": 12,
+   "level": 1,
+   "topic": "Vật lý 12 - Điện xoay chiều",
+   "q": "Mối liên hệ giữa cường độ dòng điện hiệu dụng I và cực đại I₀ là:",
+   "options": {
+    "A": "I = I₀ · √2",
+    "B": "I = I₀ / √2",
+    "C": "I = 2·I₀",
+    "D": "I = I₀ / 2"
+   },
+   "answer": "B",
+   "explain": "Giá trị hiệu dụng bằng giá trị cực đại chia căn bậc hai của 2: I = I₀ / √2.",
+   "hint": "Dòng hiệu dụng sinh nhiệt tương đương dòng một chiều và nhỏ hơn biên độ cực đại căn 2 lần."
+  },
+  {
+   "id": 307,
+   "grade": 12,
+   "level": 1,
+   "topic": "Vật lý 12 - Sóng điện từ",
+   "q": "Sóng điện từ có tốc độ lan truyền trong chân không bằng:",
+   "options": {
+    "A": "3·10⁸ m/s",
+    "B": "340 m/s",
+    "C": "1.5·10⁸ m/s",
+    "D": "Vô hạn"
+   },
+   "answer": "A",
+   "explain": "Sóng điện từ lan truyền trong chân không với tốc độ ánh sáng c ≈ 3·10⁸ m/s.",
+   "hint": "Tốc độ tối thượng trong vũ trụ, bằng tốc độ ánh sáng 300.000 km mỗi giây."
+  },
+  {
+   "id": 308,
+   "grade": 12,
+   "level": 1,
+   "topic": "Vật lý 12 - Quang phổ vạch",
+   "q": "Quang phổ vạch phát xạ do chất nào sau đây phát ra khi bị kích thích?",
+   "options": {
+    "A": "Chất rắn nung nóng",
+    "B": "Chất lỏng nung nóng",
+    "C": "Chất khí ở áp suất thấp",
+    "D": "Chất khí ở áp suất cao"
+   },
+   "answer": "C",
+   "explain": "Quang phổ vạch phát xạ do các chất khí hay hơi ở áp suất thấp bị nung nóng hoặc kích thích bằng điện phát ra.",
+   "hint": "Chất khí loãng áp suất thấp mới sinh ra các vạch màu riêng lẻ đặc trưng cho nguyên tố."
+  },
+  {
+   "id": 309,
+   "grade": 12,
+   "level": 1,
+   "topic": "Vật lý 12 - Hạt nhân nguyên tử",
+   "q": "Hạt nhân nguyên tử cấu tạo từ các hạt nào?",
+   "options": {
+    "A": "Proton và electron",
+    "B": "Proton và neutron (gọi chung là nucleon)",
+    "C": "Neutron và electron",
+    "D": "Chỉ có proton"
+   },
+   "answer": "B",
+   "explain": "Hạt nhân gồm Z proton mang điện dương và (A - Z) neutron trung hòa điện, gọi chung là các nucleon.",
+   "hint": "Proton mang điện dương cùng với neutron trung hòa tạo nên khối nhân trung tâm."
+  },
+  {
+   "id": 310,
+   "grade": 12,
+   "level": 1,
+   "topic": "Vật lý 12 - Giao thoa ánh sáng",
+   "q": "Hiện tượng giao thoa ánh sáng là bằng chứng thực nghiệm khẳng định ánh sáng:",
+   "options": {
+    "A": "Có tính chất hạt",
+    "B": "Có tính chất sóng",
+    "C": "Là dòng điện từ trường",
+    "D": "Có khối lượng tĩnh"
+   },
+   "answer": "B",
+   "explain": "Hiện tượng giao thoa ánh sáng (vân sáng, vân tối) chứng minh ánh sáng có tính chất sóng.",
+   "hint": "Chỉ có sóng mới có hiện tượng triệt tiêu và tăng cường tạo vân giao thoa."
+  },
+  {
+   "id": 311,
+   "grade": 12,
+   "level": 1,
+   "topic": "Vật lý 12 - Tia hồng ngoại",
+   "q": "Tác dụng nổi bật nhất của tia hồng ngoại là:",
+   "options": {
+    "A": "Tác dụng nhiệt",
+    "B": "Gây hiện tượng quang điện",
+    "C": "Làm ion hóa không khí mạnh",
+    "D": "Hủy diệt tế bào"
+   },
+   "answer": "A",
+   "explain": "Tia hồng ngoại có tác dụng nổi bật nhất là tác dụng nhiệt, được dùng sưởi ấm, sấy khô sản phẩm.",
+   "hint": "Bếp hồng ngoại hay đèn sưởi ấm mùa đông tận dụng tối đa tác dụng nhiệt này."
+  },
+  {
+   "id": 313,
+   "grade": 12,
+   "level": 2,
+   "topic": "Vật lý 12 - Giao thoa Y-âng",
+   "q": "Trong thí nghiệm Y-âng với ánh sáng bước sóng λ, khoảng cách 2 khe a, khoảng cách đến màn D, khoảng vân i tính bằng:",
+   "options": {
+    "A": "i = λ·D / a",
+    "B": "i = λ·a / D",
+    "C": "i = a·D / λ",
+    "D": "i = λ / (a·D)"
+   },
+   "answer": "A",
+   "explain": "Khoảng vân giao thoa giữa hai vân sáng liên tiếp: i = λ·D / a.",
+   "hint": "Bước sóng λ nhân khoảng cách đến màn D rồi chia cho khoảng cách hai khe a."
+  },
+  {
+   "id": 314,
+   "grade": 12,
+   "level": 2,
+   "topic": "Vật lý 12 - Hiện tượng quang điện",
+   "q": "Hiện tượng quang điện ngoài xảy ra khi chiếu ánh sáng thích hợp vào kim loại được giải thích thành công nhờ:",
+   "options": {
+    "A": "Thuyết sóng điện từ",
+    "B": "Thuyết lượng tử ánh sáng của Einstein",
+    "C": "Thuyết tương đối",
+    "D": "Định luật Newton"
+   },
+   "answer": "B",
+   "explain": "Albert Einstein đề xuất thuyết lượng tử photon giải thích quang điện ngoài và nhận giải Nobel 1921.",
+   "hint": "Einstein được trao giải Nobel Vật lý chính nhờ công trình giải thích định luật quang điện."
+  },
+  {
+   "id": 315,
+   "grade": 12,
+   "level": 2,
+   "topic": "Vật lý 12 - Mạch RLC cộng hưởng",
+   "q": "Trong mạch RLC nối tiếp có cộng hưởng điện (ZL = ZC), đại lượng nào đạt giá trị cực đại?",
+   "options": {
+    "A": "Tổng trở Z",
+    "B": "Cường độ dòng điện hiệu dụng I",
+    "C": "Độ lệch pha φ",
+    "D": "Điện áp hai đầu tụ điện"
+   },
+   "answer": "B",
+   "explain": "Khi cộng hưởng Z = R nhỏ nhất nên dòng điện I = U/R đạt cực đại và hệ số công suất cosφ = 1.",
+   "hint": "Cảm kháng và dung kháng triệt tiêu nhau, mạch đạt dòng điện lớn nhất."
+  },
+  {
+   "id": 316,
+   "grade": 12,
+   "level": 2,
+   "topic": "Vật lý 12 - Độ hụt khối",
+   "q": "Độ hụt khối Δm của hạt nhân nguyên tử Z_A_X cấu tạo từ Z proton và (A - Z) neutron là:",
+   "options": {
+    "A": "Δm = Z·mp + (A - Z)·mn - mhn",
+    "B": "Δm = mhn - Z·mp",
+    "C": "Δm = Z·mp + A·mn",
+    "D": "Δm = (A + Z)·mp - mhn"
+   },
+   "answer": "A",
+   "explain": "Độ hụt khối: Δm = [Z·mp + (A - Z)·mn] - mhn > 0, chuyển hóa thành năng lượng liên kết hạt nhân.",
+   "hint": "Tổng khối lượng các hạt tự do trừ đi khối lượng thực tế khi chúng dính thành hạt nhân."
+  },
+  {
+   "id": 318,
+   "grade": 12,
+   "level": 2,
+   "topic": "Vật lý 12 - Mạch dao động LC",
+   "q": "Chu kì dao động điện từ riêng trong mạch dao động LC lí tưởng tính theo công thức Tom-xơn:",
+   "options": {
+    "A": "T = 2π / √(LC)",
+    "B": "T = 2π·√(LC)",
+    "C": "T = 1 / (2π√(LC))",
+    "D": "T = 2π·LC"
+   },
+   "answer": "B",
+   "explain": "Công thức Tom-xơn: T = 2π·√(L·C).",
+   "hint": "Hai pi nhân căn bậc hai của tích độ tự cảm L và điện dung C."
+  },
+  {
+   "id": 319,
+   "grade": 12,
+   "level": 2,
+   "topic": "Vật lý 12 - Mạch xoay chiều chỉ có tụ điện",
+   "q": "Đặt điện áp xoay chiều u = U₀·cos(ωt) vào hai đầu tụ điện C. Cường độ dòng điện qua tụ có pha như thế nào?",
+   "options": {
+    "A": "Trễ pha π/2 so với điện áp",
+    "B": "Sớm pha π/2 so với điện áp",
+    "C": "Cùng pha với điện áp",
+    "D": "Ngược pha với điện áp"
+   },
+   "answer": "B",
+   "explain": "Dòng điện qua tụ điện sớm pha π/2 so với điện áp hai đầu tụ: i = I₀·cos(ωt + π/2).",
+   "hint": "Tụ điện nạp điện tích trước nên dòng điện luôn chạy sớm pha 90 độ so với điện áp."
+  },
+  {
+   "id": 320,
+   "grade": 12,
+   "level": 2,
+   "topic": "Vật lý 12 - Năng lượng con lắc lò xo",
+   "q": "Khi con lắc lò xo dao động điều hòa thì cơ năng của nó biến thiên như thế nào?",
+   "options": {
+    "A": "Biến thiên tuần hoàn chu kì T",
+    "B": "Biến thiên tuần hoàn chu kì T/2",
+    "C": "Bảo toàn không đổi theo thời gian",
+    "D": "Tỉ lệ bậc nhất với biên độ"
+   },
+   "answer": "C",
+   "explain": "Cơ năng W = 0.5·k·A² là đại lượng bảo toàn không đổi theo thời gian (khi bỏ qua ma sát).",
+   "hint": "Động năng và thế năng chuyển hóa qua lại cho nhau nhưng tổng cơ năng luôn không đổi."
+  },
+  {
+   "id": 321,
+   "grade": 12,
+   "level": 2,
+   "topic": "Vật lý 12 - Phản ứng phân hạch",
+   "q": "Phản ứng phân hạch hạt nhân Uranium (U²³⁵) thường được kích hoạt bằng cách bắn phá hạt nào?",
+   "options": {
+    "A": "Proton",
+    "B": "Neutron chậm",
+    "C": "Hạt alpha",
+    "D": "Electron"
+   },
+   "answer": "B",
+   "explain": "Hạt nhân U²³⁵ hấp thụ một neutron nhiệt (neutron chậm) trở nên kích thích và vỡ đôi thành 2 mảnh nhẹ hơn kèm 2-3 neutron mới.",
+   "hint": "Neutron không mang điện nên dễ dàng chui lọt vào bên trong hạt nhân mà không bị lực đẩy tĩnh điện."
+  },
+  {
+   "id": 322,
+   "grade": 12,
+   "level": 2,
+   "topic": "Vật lý 12 - Sóng âm",
+   "q": "Độ cao của âm là một đặc trưng sinh lý gắn liền với đặc trưng vật lý nào của âm?",
+   "options": {
+    "A": "Mức cường độ âm",
+    "B": "Tần số của âm",
+    "C": "Đồ thị dao động âm",
+    "D": "Vận tốc truyền âm"
+   },
+   "answer": "B",
+   "explain": "Độ cao của âm gắn liền với tần số âm (tần số càng lớn âm càng bổng/cao, tần số nhỏ âm trầm).",
+   "hint": "Nốt nhạc cao hay thấp phụ thuộc vào dây đàn rung nhanh hay chậm (tần số dao động)."
+  },
+  {
+   "id": 323,
+   "grade": 12,
+   "level": 2,
+   "topic": "Vật lý 12 - Máy biến áp",
+   "q": "Một máy biến áp lí tưởng có số vòng dây cuộn sơ cấp N1 = 1000 và thứ cấp N2 = 2000. Nếu đặt vào sơ cấp U1 = 110 V thì điện áp thứ cấp U2 là:",
+   "options": {
+    "A": "55 V",
+    "B": "220 V",
+    "C": "440 V",
+    "D": "110 V"
+   },
+   "answer": "B",
+   "explain": "Công thức máy biến áp lí tưởng: U2 / U1 = N2 / N1 => U2 = 110 · (2000 / 1000) = 220 V.",
+   "hint": "Số vòng dây tăng gấp đôi thì điện áp sinh ra ở cuộn thứ cấp cũng tăng gấp đôi lên 220 V."
+  },
+  {
+   "id": 326,
+   "grade": 12,
+   "level": 3,
+   "topic": "Vật lý 12 - Năng lượng dao động điện từ",
+   "q": "Trong mạch dao động LC lí tưởng, năng lượng điện trường và năng lượng từ trường biến thiên với tần số góc ω' bằng:",
+   "options": {
+    "A": "ω' = ω",
+    "B": "ω' = 2ω",
+    "C": "ω' = 0.5ω",
+    "D": "Không biến thiên"
+   },
+   "answer": "B",
+   "explain": "Năng lượng điện trường và từ trường biến thiên tuần hoàn với tần số góc gấp đôi: ω' = 2ω (chu kì T' = T/2).",
+   "hint": "Tương tự động năng và thế năng cơ học biến thiên với tần số gấp đôi li độ."
+  },
+  {
+   "id": 328,
+   "grade": 12,
+   "level": 3,
+   "topic": "Vật lý 12 - Năng lượng liên kết riêng",
+   "q": "Đại lượng nào sau đây đặc trưng cho mức độ bền vững của một hạt nhân nguyên tử?",
+   "options": {
+    "A": "Năng lượng liên kết toàn phần",
+    "B": "Năng lượng liên kết riêng (trên mỗi nucleon)",
+    "C": "Độ hụt khối Δm",
+    "D": "Số khối A"
+   },
+   "answer": "B",
+   "explain": "Năng lượng liên kết riêng ε = Wlk / A (năng lượng liên kết tính trên một nucleon) đặc trưng cho độ bền vững của hạt nhân.",
+   "hint": "Hạt nhân có năng lượng liên kết riêng càng lớn thì càng bền vững, bền nhất là các hạt nhân ở giữa bảng tuần hoàn."
+  },
+  {
+   "id": 329,
+   "grade": 12,
+   "level": 3,
+   "topic": "Vật lý 12 - Giao thoa ánh sáng trắng",
+   "q": "Trong thí nghiệm Y-âng với ánh sáng trắng (0.38 µm đến 0.76 µm), tại chính giữa màn quan sát ta thu được:",
+   "options": {
+    "A": "Một vạch sáng trắng duy nhất",
+    "B": "Dải cầu vồng màu tím ở trong màu đỏ ở ngoài",
+    "C": "Một vạch tối",
+    "D": "Ánh sáng đơn sắc vàng"
+   },
+   "answer": "A",
+   "explain": "Tại vân trung tâm x = 0, hiệu đường đi d2 - d1 = 0 với mọi bước sóng nên tất cả ánh sáng đơn sắc đều cho vân sáng trùng nhau tạo thành vạch màu trắng.",
+   "hint": "Tất cả các màu ánh sáng đều hội tụ cực đại tại tâm tạo lại ánh sáng trắng ban đầu."
+  },
+  {
+   "id": 330,
+   "grade": 12,
+   "level": 3,
+   "topic": "Vật lý 12 - Truyền tải điện năng",
+   "q": "Để giảm hao phí do tỏa nhiệt trên đường dây truyền tải điện đi 100 lần, ta cần tăng điện áp ở đầu đường dây truyền tải lên:",
+   "options": {
+    "A": "100 lần",
+    "B": "10 lần",
+    "C": "50 lần",
+    "D": "1000 lần"
+   },
+   "answer": "B",
+   "explain": "Công suất hao phí ΔP = P²·R / (U²·cos²φ) tỉ lệ nghịch với bình phương điện áp U². Muốn giảm ΔP đi 100 lần thì tăng U lên √100 = 10 lần.",
+   "hint": "Vì hiệu điện thế nằm ở mẫu số có bình phương nên chỉ cần tăng 10 lần điện áp là hao phí giảm 100 lần!"
+  },
+  {
+   "id": 331,
+   "grade": 12,
+   "level": 3,
+   "topic": "Vật lý 12 - Con lắc lò xo treo thẳng đứng",
+   "q": "Một con lắc lò xo treo thẳng đứng dao động điều hòa với biên độ A < Δl₀ (độ dãn ở VTCB). Lực đàn hồi cực tiểu của lò xo bằng:",
+   "options": {
+    "A": "Fmin = 0",
+    "B": "Fmin = k·(Δl₀ - A)",
+    "C": "Fmin = k·A",
+    "D": "Fmin = k·Δl₀"
+   },
+   "answer": "B",
+   "explain": "Vì A < Δl₀ nên lò xo luôn bị dãn trong suốt quá trình dao động, lực đàn hồi nhỏ nhất tại vị trí biên trên: Fmin = k·(Δl₀ - A) > 0.",
+   "hint": "Do lò xo không bao giờ bị nén nên lực đàn hồi nhỏ nhất xảy ra tại vị trí cao nhất."
+  },
+  {
+   "id": 332,
+   "grade": 12,
+   "level": 3,
+   "topic": "Vật lý 12 - Phương trình Einstein",
+   "q": "Theo thuyết tương đối hẹp của Einstein, một vật có khối lượng m đang chuyển động với vận tốc v mang năng lượng toàn phần là:",
+   "options": {
+    "A": "E = m·c²",
+    "B": "E = 0.5·m·v²",
+    "C": "E = m·v·c",
+    "D": "E = m·c"
+   },
+   "answer": "A",
+   "explain": "Hệ thức Anh-xtanh nổi tiếng nhất thế kỉ 20: E = m·c², trong đó m là khối lượng tương đối tính.",
+   "hint": "Phương trình vĩ đại nhất lịch sử vật lý học hiện đại: Năng lượng bằng khối lượng nhân bình phương tốc độ ánh sáng!"
+  },
+  {
+   "id": 333,
+   "grade": 12,
+   "level": 3,
+   "topic": "Vật lý 12 - Đoạn mạch RLC có L thay đổi",
+   "q": "Mạch RLC mắc nối tiếp có cuộn cảm thuần L thay đổi được. Điện áp hiệu dụng trên cuộn cảm UL đạt giá trị cực đại khi:",
+   "options": {
+    "A": "ZL = ZC (cộng hưởng)",
+    "B": "ZL = (R² + ZC²) / ZC",
+    "C": "ZL = R",
+    "D": "ZL = 2·ZC"
+   },
+   "answer": "B",
+   "explain": "Khảo sát hàm số UL theo ZL ta tìm được cực trị khi ZL = (R² + ZC²) / ZC (khi đó U vuông pha với URL).",
+   "hint": "Biểu thức kinh điển trong bài toán cực trị điện xoay chiều: ZL bằng bình phương tổng trở nhánh RC chia ZC."
+  }
+ ]
+}

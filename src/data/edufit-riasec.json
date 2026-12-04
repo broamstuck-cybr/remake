@@ -1,0 +1,1198 @@
+{
+  "traits": [
+    {
+      "code": "R",
+      "name": "Thực tế (Realistic)",
+      "summary": "Thao tác thiết bị cơ khí, điện tử, công cụ kỹ thuật và thực địa."
+    },
+    {
+      "code": "I",
+      "name": "Nghiên cứu (Investigative)",
+      "summary": "Tư duy logic, phân tích dữ liệu, thí nghiệm khoa học và lập trình."
+    },
+    {
+      "code": "A",
+      "name": "Nghệ thuật (Artistic)",
+      "summary": "Sáng tạo thiết kế, viết lách, âm thanh, hình ảnh và bố cục trực quan."
+    },
+    {
+      "code": "S",
+      "name": "Xã hội (Social)",
+      "summary": "Giảng dạy, cố vấn, hỗ trợ cộng đồng và làm việc nhóm."
+    },
+    {
+      "code": "E",
+      "name": "Quản lý (Enterprising)",
+      "summary": "Điều phối dự án, thuyết phục, khởi nghiệp và ra quyết định."
+    },
+    {
+      "code": "C",
+      "name": "Nghiệp vụ (Conventional)",
+      "summary": "Tổ chức dữ liệu, quy trình chuẩn, tài chính và kiểm soát chất lượng."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "trait": "R",
+      "tag": "Kỹ năng sửa chữa đồ gia dụng",
+      "text": "Câu 1 Kỹ năng sửa chữa đồ gia dụng Tự tay tháo lắp, thay thế bóng đèn, quạt điện hoặc nối dây dẫn điện trong gia đình."
+    },
+    {
+      "id": "q2",
+      "trait": "R",
+      "tag": "Lắp ráp cơ điện tử",
+      "text": "Câu 2 Lắp ráp cơ điện tử Lắp ráp mô hình robot, thiết bị cơ khí hoặc linh kiện thùng máy vi tính (PC)."
+    },
+    {
+      "id": "q3",
+      "trait": "R",
+      "tag": "Hoạt động nông nghiệp sinh học",
+      "text": "Câu 3 Hoạt động nông nghiệp sinh học Chăm sóc cây cảnh, gieo hạt, tỉa cành hoặc thử nghiệm phương pháp trồng thủy canh."
+    },
+    {
+      "id": "q4",
+      "trait": "R",
+      "tag": "Thao tác công cụ cơ học",
+      "text": "Câu 4 Thao tác công cụ cơ học Sử dụng các dụng cụ cầm tay như búa, tua-vít, kìm, cưa để làm hoặc sửa đồ gỗ/nhựa."
+    },
+    {
+      "id": "q5",
+      "trait": "R",
+      "tag": "Bảo dưỡng phương tiện",
+      "text": "Câu 5 Bảo dưỡng phương tiện Tự sửa các lỗi hỏng hóc đơn giản của xe đạp, xe máy (như vá săm, tăng xích, chỉnh phanh)."
+    },
+    {
+      "id": "q6",
+      "trait": "R",
+      "tag": "Làm việc trong môi trường mở",
+      "text": "Câu 6 Làm việc trong môi trường mở Thích các hoạt động vận động ngoài trời, cắm trại, khảo sát địa hình thực tế."
+    },
+    {
+      "id": "q7",
+      "trait": "R",
+      "tag": "Điều khiển công cụ hiện đại",
+      "text": "Câu 7 Điều khiển công cụ hiện đại Vận hành máy in 3D, máy cắt laser hoặc máy khắc điều khiển tự động."
+    },
+    {
+      "id": "q8",
+      "trait": "R",
+      "tag": "Đọc bản vẽ kỹ thuật trực quan",
+      "text": "Câu 8 Đọc bản vẽ kỹ thuật trực quan Xem các bản vẽ phác thảo sơ đồ mặt bằng, đường đi hoặc bản vẽ lắp ráp chi tiết."
+    },
+    {
+      "id": "q9",
+      "trait": "R",
+      "tag": "Xây dựng và thi công thực tế",
+      "text": "Câu 9 Xây dựng và thi công thực tế Tham gia công việc đóng bàn ghế, sơn tường, dựng lều trại trong các đợt sinh hoạt trường."
+    },
+    {
+      "id": "q10",
+      "trait": "R",
+      "tag": "Đo lường kiểm định vật liệu",
+      "text": "Câu 10 Đo lường kiểm định vật liệu Kiểm tra chất lượng bề mặt vật liệu hoặc thử nghiệm độ bền chịu tải của vật thể."
+    },
+    {
+      "id": "q11",
+      "trait": "I",
+      "tag": "Tư duy toán học và suy luận",
+      "text": "Câu 11 Tư duy toán học và suy luận Tìm tòi nhiều cách giải khác nhau cho một bài toán khó hoặc bài tập logic trừu tượng."
+    },
+    {
+      "id": "q12",
+      "trait": "I",
+      "tag": "Khám phá bản chất khoa học",
+      "text": "Câu 12 Khám phá bản chất khoa học Tò mò tìm hiểu cặn kẽ nguyên lý vật lý, hóa học đằng sau các hiện tượng tự nhiên."
+    },
+    {
+      "id": "q13",
+      "trait": "I",
+      "tag": "Thực nghiệm sinh học",
+      "text": "Câu 13 Thực nghiệm sinh học Quan sát tế bào, vi sinh vật hoặc tiêu bản qua kính hiển vi trong phòng thí nghiệm."
+    },
+    {
+      "id": "q14",
+      "trait": "I",
+      "tag": "Tự học tri thức học thuật",
+      "text": "Câu 14 Tự học tri thức học thuật Đọc các bài viết khoa học chuyên sâu hoặc xem video phân tích công nghệ mới."
+    },
+    {
+      "id": "q15",
+      "trait": "I",
+      "tag": "Tư duy khoa học máy tính",
+      "text": "Câu 15 Tư duy khoa học máy tính Tự viết mã lệnh (code) để giải quyết một bài toán thuật toán hoặc tự động hóa công việc."
+    },
+    {
+      "id": "q16",
+      "trait": "I",
+      "tag": "Phân tích thống kê dữ liệu",
+      "text": "Câu 16 Phân tích thống kê dữ liệu Phân tích số liệu, lập biểu đồ để tìm ra xu hướng và quy luật biến động của dữ liệu."
+    },
+    {
+      "id": "q17",
+      "trait": "I",
+      "tag": "Hóa dược và y sinh",
+      "text": "Câu 17 Hóa dược và y sinh Nghiên cứu tác dụng và thành phần hoạt chất của các loại dược phẩm, hóa chất."
+    },
+    {
+      "id": "q18",
+      "trait": "I",
+      "tag": "Phương pháp luận khoa học",
+      "text": "Câu 18 Phương pháp luận khoa học Thực hiện thí nghiệm kiểm chứng một giả thuyết khoa học tự đặt ra."
+    },
+    {
+      "id": "q19",
+      "trait": "I",
+      "tag": "Khoa học lý thuyết cơ bản",
+      "text": "Câu 19 Khoa học lý thuyết cơ bản Tìm hiểu về nguồn gốc vũ trụ, các hạt cơ bản hoặc các định lý toán học kinh điển."
+    },
+    {
+      "id": "q20",
+      "trait": "I",
+      "tag": "Phân tích nguyên nhân - kết quả",
+      "text": "Câu 20 Phân tích nguyên nhân - kết quả Chẩn đoán nguyên nhân gốc rễ dẫn đến lỗi sai trong một hệ thống hoặc bài toán phức tạp."
+    },
+    {
+      "id": "q21",
+      "trait": "A",
+      "tag": "Đồ họa và thẩm mỹ số",
+      "text": "Câu 21 Đồ họa và thẩm mỹ số Thiết kế poster, banner, ảnh đại diện hoặc bài thuyết trình PowerPoint/Canva cho lớp."
+    },
+    {
+      "id": "q22",
+      "trait": "A",
+      "tag": "Sáng tạo ngôn ngữ viết",
+      "text": "Câu 22 Sáng tạo ngôn ngữ viết Sáng tác thơ văn, viết truyện ngắn, nhật ký hoặc viết bài cảm nhận sâu sắc."
+    },
+    {
+      "id": "q23",
+      "trait": "A",
+      "tag": "Cảm thụ và sáng tạo âm nhạc",
+      "text": "Câu 23 Cảm thụ và sáng tạo âm nhạc Chơi một nhạc cụ (guitar, piano, sáo...) hoặc tham gia dàn hợp xướng, ban nhạc."
+    },
+    {
+      "id": "q24",
+      "trait": "A",
+      "tag": "Nhiếp ảnh và xử lý hình ảnh",
+      "text": "Câu 24 Nhiếp ảnh và xử lý hình ảnh Chụp ảnh phong cảnh/chân dung và tự chỉnh màu, biên tập theo phong cách riêng."
+    },
+    {
+      "id": "q25",
+      "trait": "A",
+      "tag": "Sản xuất video đa phương tiện",
+      "text": "Câu 25 Sản xuất video đa phương tiện Quay và dựng các video ngắn sáng tạo (TikTok/Reels/Shorts) có kịch bản chỉn chu."
+    },
+    {
+      "id": "q26",
+      "trait": "A",
+      "tag": "Hội họa và tạo hình mỹ thuật",
+      "text": "Câu 26 Hội họa và tạo hình mỹ thuật Vẽ tranh minh họa, phác thảo nhân vật hoạt hình hoặc tạo hình đồ họa 2D/3D."
+    },
+    {
+      "id": "q27",
+      "trait": "A",
+      "tag": "Nghệ thuật biểu diễn sân khấu",
+      "text": "Câu 27 Nghệ thuật biểu diễn sân khấu Đóng kịch, diễn xuất hoặc tham gia đạo diễn dàn dựng một tiểu phẩm sân khấu học đường."
+    },
+    {
+      "id": "q28",
+      "trait": "A",
+      "tag": "Thiết kế không gian nội thất",
+      "text": "Câu 28 Thiết kế không gian nội thất Thiết kế cách bài trí không gian góc học tập, phòng ở hoặc trang trí sự kiện lớp học."
+    },
+    {
+      "id": "q29",
+      "trait": "A",
+      "tag": "Thẩm mỹ thời trang tạo mẫu",
+      "text": "Câu 29 Thẩm mỹ thời trang tạo mẫu Phối đồ trang phục, chọn phong cách thời trang mang đậm dấu ấn cá nhân tự do."
+    },
+    {
+      "id": "q30",
+      "trait": "A",
+      "tag": "Xu hướng tư duy phi khuôn mẫu",
+      "text": "Câu 30 Xu hướng tư duy phi khuôn mẫu Cảm thấy khó chịu khi phải làm việc lặp đi lặp lại theo những quy định quá cứng nhắc."
+    },
+    {
+      "id": "q31",
+      "trait": "S",
+      "tag": "Tư vấn và thấu cảm tâm lý",
+      "text": "Câu 31 Tư vấn và thấu cảm tâm lý Kiên nhẫn lắng nghe bạn bè tâm sự và đưa ra những lời khuyên chân thành khi họ buồn."
+    },
+    {
+      "id": "q32",
+      "trait": "S",
+      "tag": "Giảng dạy và chuyển giao tri thức",
+      "text": "Câu 32 Giảng dạy và chuyển giao tri thức Giảng lại bài, hướng dẫn phương pháp học tập dễ hiểu cho các bạn học yếu hơn trong lớp."
+    },
+    {
+      "id": "q33",
+      "trait": "S",
+      "tag": "Hoạt động công tác xã hội",
+      "text": "Câu 33 Hoạt động công tác xã hội Tình nguyện tham gia chăm sóc người già neo đơn, trẻ em có hoàn cảnh khó khăn."
+    },
+    {
+      "id": "q34",
+      "trait": "S",
+      "tag": "Giải quyết mâu thuẫn giao tiếp",
+      "text": "Câu 34 Giải quyết mâu thuẫn giao tiếp Đứng ra hòa giải bất đồng, giúp hai người bạn đang giận nhau tìm được tiếng nói chung."
+    },
+    {
+      "id": "q35",
+      "trait": "S",
+      "tag": "Kỹ năng làm việc nhóm",
+      "text": "Câu 35 Kỹ năng làm việc nhóm Học tập và làm việc hiệu quả nhất khi được thảo luận, tương tác trực tiếp trong nhóm."
+    },
+    {
+      "id": "q36",
+      "trait": "S",
+      "tag": "Chăm sóc sức khỏe y tế",
+      "text": "Câu 36 Chăm sóc sức khỏe y tế Tham gia các hoạt động sơ cứu vết thương cơ bản hoặc chăm sóc người ốm tại gia đình."
+    },
+    {
+      "id": "q37",
+      "trait": "S",
+      "tag": "Điều phối sinh hoạt tập thể",
+      "text": "Câu 37 Điều phối sinh hoạt tập thể Tổ chức các trò chơi gắn kết, khuấy động không khí tập thể trong các chuyến dã ngoại."
+    },
+    {
+      "id": "q38",
+      "trait": "S",
+      "tag": "Trí tuệ cảm xúc (EQ)",
+      "text": "Câu 38 Trí tuệ cảm xúc (EQ) Quan tâm đến cảm xúc của người khác và dễ nhận ra khi ai đó đang giấu nỗi buồn."
+    },
+    {
+      "id": "q39",
+      "trait": "S",
+      "tag": "Giao lưu kết nối con người",
+      "text": "Câu 39 Giao lưu kết nối con người Thích gặp gỡ, trò chuyện và tìm hiểu về cuộc sống của những người đến từ nền văn hóa khác."
+    },
+    {
+      "id": "q40",
+      "trait": "S",
+      "tag": "Giá trị vị tha cộng đồng",
+      "text": "Câu 40 Giá trị vị tha cộng đồng Cảm thấy vui sướng và hạnh phúc khi sự giúp đỡ của mình làm cuộc sống người khác tốt hơn."
+    },
+    {
+      "id": "q41",
+      "trait": "E",
+      "tag": "Năng lực lãnh đạo quản lý",
+      "text": "Câu 41 Năng lực lãnh đạo quản lý Đảm nhận vai trò lớp trưởng, nhóm trưởng hoặc ban tổ chức trong các hoạt động của trường."
+    },
+    {
+      "id": "q42",
+      "trait": "E",
+      "tag": "Năng lực thuyết phục đàm phán",
+      "text": "Câu 42 Năng lực thuyết phục đàm phán Thuyết phục người khác ủng hộ quan điểm hoặc ý tưởng của mình trong các cuộc tranh luận."
+    },
+    {
+      "id": "q43",
+      "trait": "E",
+      "tag": "Kỹ năng diễn thuyết công chúng",
+      "text": "Câu 43 Kỹ năng diễn thuyết công chúng Tự tin phát biểu, thuyết trình trôi chảy trước đám đông hoặc toàn trường dưới cờ."
+    },
+    {
+      "id": "q44",
+      "trait": "E",
+      "tag": "Tư duy kinh doanh khởi nghiệp",
+      "text": "Câu 44 Tư duy kinh doanh khởi nghiệp Thử sức kinh doanh nhỏ (bán đồ ăn vặt, đồ handmade, đồ lưu niệm) để gây quỹ cho lớp."
+    },
+    {
+      "id": "q45",
+      "trait": "E",
+      "tag": "Tổ chức và điều hành dự án",
+      "text": "Câu 45 Tổ chức và điều hành dự án Lên kế hoạch phân công công việc cụ thể cho từng thành viên và đôn đốc tiến độ."
+    },
+    {
+      "id": "q46",
+      "trait": "E",
+      "tag": "Tinh thần cạnh tranh thành tích",
+      "text": "Câu 46 Tinh thần cạnh tranh thành tích Thích cạnh tranh lành mạnh để giành vị trí dẫn đầu trong các cuộc thi đua, phong trào."
+    },
+    {
+      "id": "q47",
+      "trait": "E",
+      "tag": "Ra quyết định và chấp nhận rủi ro",
+      "text": "Câu 47 Ra quyết định và chấp nhận rủi ro Dám đưa ra quyết định nhanh chóng trong những tình huống bất ngờ và chấp nhận rủi ro."
+    },
+    {
+      "id": "q48",
+      "trait": "E",
+      "tag": "Vận động tài trợ và tài chính",
+      "text": "Câu 48 Vận động tài trợ và tài chính Tìm kiếm nguồn tài trợ, đàm phán xin kinh phí cho các chương trình văn nghệ của trường."
+    },
+    {
+      "id": "q49",
+      "trait": "E",
+      "tag": "Tham vọng và định hướng mục tiêu",
+      "text": "Câu 49 Tham vọng và định hướng mục tiêu Đặt ra các mục tiêu rõ ràng về tương lai (vị trí công việc, tài chính) và kiên quyết đạt được."
+    },
+    {
+      "id": "q50",
+      "trait": "E",
+      "tag": "Thích ứng môi trường thương mại",
+      "text": "Câu 50 Thích ứng môi trường thương mại Thích môi trường năng động, đổi mới liên tục hơn là công việc ngồi một chỗ bàn giấy."
+    },
+    {
+      "id": "q51",
+      "trait": "C",
+      "tag": "Tổ chức và quản lý thông tin",
+      "text": "Câu 51 Tổ chức và quản lý thông tin Sắp xếp tài liệu, góc học tập và các tệp trong máy tính một cách ngăn nắp, khoa học."
+    },
+    {
+      "id": "q52",
+      "trait": "C",
+      "tag": "Kế toán và kiểm toán số liệu",
+      "text": "Câu 52 Kế toán và kiểm toán số liệu Ghi chép chi tiết các khoản thu chi tiền quỹ của lớp hoặc tài chính cá nhân không để sót."
+    },
+    {
+      "id": "q53",
+      "trait": "C",
+      "tag": "Kỷ luật kế hoạch hóa",
+      "text": "Câu 53 Kỷ luật kế hoạch hóa Lập thời gian biểu học tập chi tiết theo từng ngày/tuần và kiên trì tuân thủ theo lịch."
+    },
+    {
+      "id": "q54",
+      "trait": "C",
+      "tag": "Tỉ mỉ và độ chính xác cao",
+      "text": "Câu 54 Tỉ mỉ và độ chính xác cao Kiểm tra kỹ lưỡng lỗi chính tả, câu chữ hoặc dấu câu trước khi nộp bài luận, bài kiểm tra."
+    },
+    {
+      "id": "q55",
+      "trait": "C",
+      "tag": "Quản trị dữ liệu số liệu",
+      "text": "Câu 55 Quản trị dữ liệu số liệu Thích sử dụng bảng tính Excel/Google Sheets để quản lý danh sách, số liệu và lập công thức."
+    },
+    {
+      "id": "q56",
+      "trait": "C",
+      "tag": "Tuân thủ quy trình chuẩn hóa",
+      "text": "Câu 56 Tuân thủ quy trình chuẩn hóa Cảm thấy yên tâm và làm việc tốt nhất khi có hướng dẫn quy trình từng bước rõ ràng."
+    },
+    {
+      "id": "q57",
+      "trait": "C",
+      "tag": "Lưu trữ và văn thư",
+      "text": "Câu 57 Lưu trữ và văn thư Lưu trữ cẩn thận các giấy tờ, văn bằng, hóa đơn để khi cần là có thể tìm thấy ngay lập tức."
+    },
+    {
+      "id": "q58",
+      "trait": "C",
+      "tag": "Độ tin cậy trong thao tác",
+      "text": "Câu 58 Độ tin cậy trong thao tác Thích thực hiện các công việc đòi hỏi sự cẩn trọng, chính xác tuyệt đối hơn là phán đoán."
+    },
+    {
+      "id": "q59",
+      "trait": "C",
+      "tag": "Ý thức tôn trọng quy định",
+      "text": "Câu 59 Ý thức tôn trọng quy định Duy trì thói quen hoàn thành bài tập đúng hạn chót và không thích sự chậm trễ giờ giấc."
+    },
+    {
+      "id": "q60",
+      "trait": "C",
+      "tag": "Ưa chuộng môi trường ổn định",
+      "text": "Câu 60 Ưa chuộng môi trường ổn định Thích sự ổn định, rõ ràng và có thể dự đoán trước được trong cuộc sống và công việc."
+    }
+  ],
+  "fieldGroups": [
+    {
+      "group": "Mã 714 - Khoa học giáo dục và đào tạo giáo viên",
+      "majors": [
+        {
+          "code": "Giáo dục học",
+          "name": "Giáo dục học (Mã 7140101)"
+        },
+        {
+          "code": "Quản lý giáo dục",
+          "name": "Quản lý giáo dục (Mã 7140114)"
+        },
+        {
+          "code": "Giáo dục Mầm non",
+          "name": "Giáo dục Mầm non (Mã 7140201)"
+        },
+        {
+          "code": "Giáo dục Tiểu học",
+          "name": "Giáo dục Tiểu học (Mã 7140202)"
+        },
+        {
+          "code": "Giáo dục Đặc biệt",
+          "name": "Giáo dục Đặc biệt (Mã 7140203)"
+        },
+        {
+          "code": "Giáo dục Công dân",
+          "name": "Giáo dục Công dân (Mã 7140204)"
+        },
+        {
+          "code": "Giáo dục Thể chất",
+          "name": "Giáo dục Thể chất (Mã 7140205)"
+        },
+        {
+          "code": "Giáo dục Quốc phòng - An ninh",
+          "name": "Giáo dục Quốc phòng - An ninh (Mã 7140206)"
+        },
+        {
+          "code": "Sư phạm Toán học",
+          "name": "Sư phạm Toán học (Mã 7140209)"
+        },
+        {
+          "code": "Sư phạm Tin học",
+          "name": "Sư phạm Tin học (Mã 7140210)"
+        },
+        {
+          "code": "Sư phạm Vật lý",
+          "name": "Sư phạm Vật lý (Mã 7140211)"
+        },
+        {
+          "code": "Sư phạm Hóa học",
+          "name": "Sư phạm Hóa học (Mã 7140212)"
+        },
+        {
+          "code": "Sư phạm Sinh học",
+          "name": "Sư phạm Sinh học (Mã 7140213)"
+        },
+        {
+          "code": "Sư phạm Ngữ văn",
+          "name": "Sư phạm Ngữ văn (Mã 7140217)"
+        },
+        {
+          "code": "Sư phạm Lịch sử",
+          "name": "Sư phạm Lịch sử (Mã 7140218)"
+        },
+        {
+          "code": "Sư phạm Địa lý",
+          "name": "Sư phạm Địa lý (Mã 7140219)"
+        },
+        {
+          "code": "Sư phạm Âm nhạc",
+          "name": "Sư phạm Âm nhạc (Mã 7140221)"
+        },
+        {
+          "code": "Sư phạm Mỹ thuật",
+          "name": "Sư phạm Mỹ thuật (Mã 7140222)"
+        },
+        {
+          "code": "Sư phạm Tiếng Anh",
+          "name": "Sư phạm Tiếng Anh (Mã 7140231)"
+        },
+        {
+          "code": "Sư phạm Tiếng Pháp",
+          "name": "Sư phạm Tiếng Pháp (Mã 7140233)"
+        },
+        {
+          "code": "Sư phạm Tiếng Trung Quốc",
+          "name": "Sư phạm Tiếng Trung Quốc (Mã 7140234)"
+        },
+        {
+          "code": "Sư phạm Khoa học Tự nhiên",
+          "name": "Sư phạm Khoa học Tự nhiên (Mã 7140247)"
+        },
+        {
+          "code": "Sư phạm Lịch sử - Địa lý",
+          "name": "Sư phạm Lịch sử - Địa lý (Mã 7140249)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 721 - Nghệ thuật",
+      "majors": [
+        {
+          "code": "Lý luận, lịch sử và phê bình mỹ thuật",
+          "name": "Lý luận, lịch sử và phê bình mỹ thuật (Mã 7210101)"
+        },
+        {
+          "code": "Hội họa",
+          "name": "Hội họa (Mã 7210103)"
+        },
+        {
+          "code": "Điêu khắc",
+          "name": "Điêu khắc (Mã 7210105)"
+        },
+        {
+          "code": "Biểu diễn Âm nhạc &amp; Sản xuất Âm thanh",
+          "name": "Biểu diễn Âm nhạc & Sản xuất Âm thanh (Mã 7210201)"
+        },
+        {
+          "code": "Thanh nhạc",
+          "name": "Thanh nhạc (Mã 7210204)"
+        },
+        {
+          "code": "Nhạc cụ phương Tây / Truyền thống",
+          "name": "Nhạc cụ phương Tây / Truyền thống (Mã 7210205)"
+        },
+        {
+          "code": "Diễn viên Kịch, Điện ảnh - Truyền hình",
+          "name": "Diễn viên Kịch, Điện ảnh - Truyền hình (Mã 7210234)"
+        },
+        {
+          "code": "Đạo diễn Điện ảnh, Truyền hình",
+          "name": "Đạo diễn Điện ảnh, Truyền hình (Mã 7210235)"
+        },
+        {
+          "code": "Nhiếp ảnh",
+          "name": "Nhiếp ảnh (Mã 7210301)"
+        },
+        {
+          "code": "Thiết kế Công nghiệp",
+          "name": "Thiết kế Công nghiệp (Mã 7210401)"
+        },
+        {
+          "code": "Thiết kế Nội thất",
+          "name": "Thiết kế Nội thất (Mã 7210402)"
+        },
+        {
+          "code": "Thiết kế Đồ họa &amp; Nghệ thuật Số",
+          "name": "Thiết kế Đồ họa & Nghệ thuật Số (Mã 7210403)"
+        },
+        {
+          "code": "Thiết kế Thời trang",
+          "name": "Thiết kế Thời trang (Mã 7210404)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 722 - Nhân văn",
+      "majors": [
+        {
+          "code": "Văn học / Ngữ văn",
+          "name": "Văn học / Ngữ văn (Mã 7220101)"
+        },
+        {
+          "code": "Triết học",
+          "name": "Triết học (Mã 7220102)"
+        },
+        {
+          "code": "Lịch sử",
+          "name": "Lịch sử (Mã 7220110)"
+        },
+        {
+          "code": "Văn hóa học",
+          "name": "Văn hóa học (Mã 7220140)"
+        },
+        {
+          "code": "Ngôn ngữ Anh &amp; Truyền thông Quốc tế",
+          "name": "Ngôn ngữ Anh & Truyền thông Quốc tế (Mã 7220201)"
+        },
+        {
+          "code": "Ngôn ngữ Nga",
+          "name": "Ngôn ngữ Nga (Mã 7220202)"
+        },
+        {
+          "code": "Ngôn ngữ Pháp",
+          "name": "Ngôn ngữ Pháp (Mã 7220203)"
+        },
+        {
+          "code": "Ngôn ngữ Trung Quốc",
+          "name": "Ngôn ngữ Trung Quốc (Mã 7220204)"
+        },
+        {
+          "code": "Ngôn ngữ Đức",
+          "name": "Ngôn ngữ Đức (Mã 7220209)"
+        },
+        {
+          "code": "Ngôn ngữ Nhật",
+          "name": "Ngôn ngữ Nhật (Mã 7220210)"
+        },
+        {
+          "code": "Ngôn ngữ Hàn Quốc",
+          "name": "Ngôn ngữ Hàn Quốc (Mã 7220211)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 731 - Khoa học xã hội và hành vi",
+      "majors": [
+        {
+          "code": "Kinh tế học &amp; Phân tích Dữ liệu Kinh tế",
+          "name": "Kinh tế học & Phân tích Dữ liệu Kinh tế (Mã 7310101)"
+        },
+        {
+          "code": "Kinh tế Đầu tư",
+          "name": "Kinh tế Đầu tư (Mã 7310104)"
+        },
+        {
+          "code": "Kinh tế Phát triển",
+          "name": "Kinh tế Phát triển (Mã 7310105)"
+        },
+        {
+          "code": "Kinh tế Quốc tế",
+          "name": "Kinh tế Quốc tế (Mã 7310106)"
+        },
+        {
+          "code": "Chính trị học",
+          "name": "Chính trị học (Mã 7310201)"
+        },
+        {
+          "code": "Quan hệ Quốc tế",
+          "name": "Quan hệ Quốc tế (Mã 7310206)"
+        },
+        {
+          "code": "Xã hội học",
+          "name": "Xã hội học (Mã 7310301)"
+        },
+        {
+          "code": "Tâm lý học",
+          "name": "Tâm lý học (Mã 7310401)"
+        },
+        {
+          "code": "Tâm lý học Giáo dục",
+          "name": "Tâm lý học Giáo dục (Mã 7310403)"
+        },
+        {
+          "code": "Quốc tế học",
+          "name": "Quốc tế học (Mã 7310601)"
+        },
+        {
+          "code": "Đông phương học",
+          "name": "Đông phương học (Mã 7310608)"
+        },
+        {
+          "code": "Việt Nam học",
+          "name": "Việt Nam học (Mã 7310630)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 732 - Báo chí và thông tin",
+      "majors": [
+        {
+          "code": "Báo chí",
+          "name": "Báo chí (Mã 7320101)"
+        },
+        {
+          "code": "Truyền thông Đa phương tiện",
+          "name": "Truyền thông Đa phương tiện (Mã 7320104)"
+        },
+        {
+          "code": "Truyền thông Đại chúng",
+          "name": "Truyền thông Đại chúng (Mã 7320105)"
+        },
+        {
+          "code": "Quan hệ Công chúng (PR) &amp; Quản trị Truyền thông",
+          "name": "Quan hệ Công chúng (PR) & Quản trị Truyền thông (Mã 7320108)"
+        },
+        {
+          "code": "Thông tin - Thư viện",
+          "name": "Thông tin - Thư viện (Mã 7320201)"
+        },
+        {
+          "code": "Quản lý Thông tin",
+          "name": "Quản lý Thông tin (Mã 7320202)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 734 - Kinh doanh và quản lý",
+      "majors": [
+        {
+          "code": "Quản trị Kinh doanh",
+          "name": "Quản trị Kinh doanh (Mã 7340101)"
+        },
+        {
+          "code": "Quản trị Nhân lực",
+          "name": "Quản trị Nhân lực (Mã 7340104)"
+        },
+        {
+          "code": "Marketing &amp; Marketing Số (Digital Marketing)",
+          "name": "Marketing & Marketing Số (Digital Marketing) (Mã 7340115)"
+        },
+        {
+          "code": "Logistics &amp; Quản lý Chuỗi Cung ứng",
+          "name": "Logistics & Quản lý Chuỗi Cung ứng (Mã 7340116)"
+        },
+        {
+          "code": "Kinh doanh Quốc tế",
+          "name": "Kinh doanh Quốc tế (Mã 7340120)"
+        },
+        {
+          "code": "Kinh doanh Thương mại",
+          "name": "Kinh doanh Thương mại (Mã 7340121)"
+        },
+        {
+          "code": "Thương mại Điện tử &amp; Kinh doanh Số",
+          "name": "Thương mại Điện tử & Kinh doanh Số (Mã 7340122)"
+        },
+        {
+          "code": "Tài chính - Ngân hàng",
+          "name": "Tài chính - Ngân hàng (Mã 7340201)"
+        },
+        {
+          "code": "Công nghệ Tài chính (Fintech)",
+          "name": "Công nghệ Tài chính (Fintech) (Mã 7340205)"
+        },
+        {
+          "code": "Kế toán",
+          "name": "Kế toán (Mã 7340301)"
+        },
+        {
+          "code": "Kiểm toán",
+          "name": "Kiểm toán (Mã 7340302)"
+        },
+        {
+          "code": "Quản trị Văn phòng",
+          "name": "Quản trị Văn phòng (Mã 7340406)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 738 - Pháp luật",
+      "majors": [
+        {
+          "code": "Luật",
+          "name": "Luật (Mã 7380101)"
+        },
+        {
+          "code": "Luật Kinh tế",
+          "name": "Luật Kinh tế (Mã 7380107)"
+        },
+        {
+          "code": "Luật Quốc tế",
+          "name": "Luật Quốc tế (Mã 7380108)"
+        },
+        {
+          "code": "Luật Thương mại Quốc tế",
+          "name": "Luật Thương mại Quốc tế (Mã 7380109)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 742 - Khoa học sự sống",
+      "majors": [
+        {
+          "code": "Sinh học",
+          "name": "Sinh học (Mã 7420101)"
+        },
+        {
+          "code": "Sinh học Ứng dụng",
+          "name": "Sinh học Ứng dụng (Mã 7420102)"
+        },
+        {
+          "code": "Công nghệ Sinh học Y Dược &amp; Nông nghiệp",
+          "name": "Công nghệ Sinh học Y Dược & Nông nghiệp (Mã 7420201)"
+        },
+        {
+          "code": "Vi sinh vật học",
+          "name": "Vi sinh vật học (Mã 7420107)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 744 - Khoa học tự nhiên",
+      "majors": [
+        {
+          "code": "Hóa học &amp; Khoa học Vật liệu",
+          "name": "Hóa học & Khoa học Vật liệu (Mã 7440101)"
+        },
+        {
+          "code": "Vật lý học",
+          "name": "Vật lý học (Mã 7440102)"
+        },
+        {
+          "code": "Địa lý Tự nhiên",
+          "name": "Địa lý Tự nhiên (Mã 7440201)"
+        },
+        {
+          "code": "Khí tượng &amp; Khí hậu học",
+          "name": "Khí tượng & Khí hậu học (Mã 7440221)"
+        },
+        {
+          "code": "Hải dương học",
+          "name": "Hải dương học (Mã 7440228)"
+        },
+        {
+          "code": "Khoa học Môi trường",
+          "name": "Khoa học Môi trường (Mã 7440301)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 746 - Toán và thống kê",
+      "majors": [
+        {
+          "code": "Toán học",
+          "name": "Toán học (Mã 7460101)"
+        },
+        {
+          "code": "Khoa học Dữ liệu &amp; Trí tuệ Nhân tạo",
+          "name": "Khoa học Dữ liệu & Trí tuệ Nhân tạo (Mã 7460108)"
+        },
+        {
+          "code": "Toán Ứng dụng &amp; Thống kê",
+          "name": "Toán Ứng dụng & Thống kê (Mã 7460112)"
+        },
+        {
+          "code": "Thống kê",
+          "name": "Thống kê (Mã 7460201)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 748 - Máy tính và công nghệ thông tin",
+      "majors": [
+        {
+          "code": "Khoa học Máy tính",
+          "name": "Khoa học Máy tính (Mã 7480101)"
+        },
+        {
+          "code": "Mạng Máy tính &amp; Truyền thông Dữ liệu",
+          "name": "Mạng Máy tính & Truyền thông Dữ liệu (Mã 7480102)"
+        },
+        {
+          "code": "Kỹ thuật Phần mềm",
+          "name": "Kỹ thuật Phần mềm (Mã 7480103)"
+        },
+        {
+          "code": "Hệ thống Thông tin",
+          "name": "Hệ thống Thông tin (Mã 7480104)"
+        },
+        {
+          "code": "Kỹ thuật Máy tính",
+          "name": "Kỹ thuật Máy tính (Mã 7480106)"
+        },
+        {
+          "code": "Trí tuệ Nhân tạo (AI)",
+          "name": "Trí tuệ Nhân tạo (AI) (Mã 7480107)"
+        },
+        {
+          "code": "Công nghệ Vi mạch Bán dẫn",
+          "name": "Công nghệ Vi mạch Bán dẫn (Mã 7480108)"
+        },
+        {
+          "code": "Công nghệ Thông tin",
+          "name": "Công nghệ Thông tin (Mã 7480201)"
+        },
+        {
+          "code": "An toàn Thông tin / Bảo mật Mạng",
+          "name": "An toàn Thông tin / Bảo mật Mạng (Mã 7480202)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 751 - Công nghệ kỹ thuật",
+      "majors": [
+        {
+          "code": "Công nghệ Kỹ thuật Xây dựng",
+          "name": "Công nghệ Kỹ thuật Xây dựng (Mã 7510102)"
+        },
+        {
+          "code": "Công nghệ Kỹ thuật Cơ khí",
+          "name": "Công nghệ Kỹ thuật Cơ khí (Mã 7510201)"
+        },
+        {
+          "code": "Công nghệ Kỹ thuật Ô tô &amp; Xe Điện",
+          "name": "Công nghệ Kỹ thuật Ô tô & Xe Điện (Mã 7510205)"
+        },
+        {
+          "code": "Công nghệ Kỹ thuật Điện, Điện tử",
+          "name": "Công nghệ Kỹ thuật Điện, Điện tử (Mã 7510301)"
+        },
+        {
+          "code": "Công nghệ Kỹ thuật Điều khiển &amp; Tự động hóa",
+          "name": "Công nghệ Kỹ thuật Điều khiển & Tự động hóa (Mã 7510303)"
+        },
+        {
+          "code": "Công nghệ Kỹ thuật Hóa học",
+          "name": "Công nghệ Kỹ thuật Hóa học (Mã 7510401)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 752 - Kỹ thuật",
+      "majors": [
+        {
+          "code": "Kỹ thuật Cơ khí",
+          "name": "Kỹ thuật Cơ khí (Mã 7520101)"
+        },
+        {
+          "code": "Kỹ thuật Hàng không",
+          "name": "Kỹ thuật Hàng không (Mã 7520120)"
+        },
+        {
+          "code": "Kỹ thuật Ô tô",
+          "name": "Kỹ thuật Ô tô (Mã 7520130)"
+        },
+        {
+          "code": "Kỹ thuật Điện",
+          "name": "Kỹ thuật Điện (Mã 7520201)"
+        },
+        {
+          "code": "Kỹ thuật Điện tử - Viễn thông &amp; Bán dẫn",
+          "name": "Kỹ thuật Điện tử - Viễn thông & Bán dẫn (Mã 7520207)"
+        },
+        {
+          "code": "Kỹ thuật Y sinh (Biomedical Engineering)",
+          "name": "Kỹ thuật Y sinh (Biomedical Engineering) (Mã 7520212)"
+        },
+        {
+          "code": "Kỹ thuật Điều khiển &amp; Tự động hóa",
+          "name": "Kỹ thuật Điều khiển & Tự động hóa (Mã 7520216)"
+        },
+        {
+          "code": "Kỹ thuật Môi trường",
+          "name": "Kỹ thuật Môi trường (Mã 7520501)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 754 - Sản xuất và chế biến",
+      "majors": [
+        {
+          "code": "Công nghệ Thực phẩm",
+          "name": "Công nghệ Thực phẩm (Mã 7540101)"
+        },
+        {
+          "code": "Công nghệ Chế biến Thủy sản",
+          "name": "Công nghệ Chế biến Thủy sản (Mã 7540105)"
+        },
+        {
+          "code": "Công nghệ Dệt",
+          "name": "Công nghệ Dệt (Mã 7540203)"
+        },
+        {
+          "code": "Công nghệ May",
+          "name": "Công nghệ May (Mã 7540204)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 758 - Kiến trúc và xây dựng",
+      "majors": [
+        {
+          "code": "Kiến trúc &amp; Thiết kế Không gian",
+          "name": "Kiến trúc & Thiết kế Không gian (Mã 7580101)"
+        },
+        {
+          "code": "Kiến trúc Cảnh quan",
+          "name": "Kiến trúc Cảnh quan (Mã 7580102)"
+        },
+        {
+          "code": "Quy hoạch Vùng &amp; Đô thị",
+          "name": "Quy hoạch Vùng & Đô thị (Mã 7580104)"
+        },
+        {
+          "code": "Kỹ thuật Xây dựng",
+          "name": "Kỹ thuật Xây dựng (Mã 7580201)"
+        },
+        {
+          "code": "Kỹ thuật Xây dựng Công trình Giao thông",
+          "name": "Kỹ thuật Xây dựng Công trình Giao thông (Mã 7580205)"
+        },
+        {
+          "code": "Quản lý Xây dựng",
+          "name": "Quản lý Xây dựng (Mã 7580301)"
+        },
+        {
+          "code": "Kinh tế Xây dựng",
+          "name": "Kinh tế Xây dựng (Mã 7580302)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 762 - Nông, lâm nghiệp và thủy sản",
+      "majors": [
+        {
+          "code": "Chăn nuôi",
+          "name": "Chăn nuôi (Mã 7620105)"
+        },
+        {
+          "code": "Nông học Công nghệ Cao",
+          "name": "Nông học Công nghệ Cao (Mã 7620109)"
+        },
+        {
+          "code": "Khoa học Cây trồng",
+          "name": "Khoa học Cây trồng (Mã 7620110)"
+        },
+        {
+          "code": "Bảo vệ Thực vật",
+          "name": "Bảo vệ Thực vật (Mã 7620112)"
+        },
+        {
+          "code": "Lâm học",
+          "name": "Lâm học (Mã 7620201)"
+        },
+        {
+          "code": "Nuôi trồng Thủy sản",
+          "name": "Nuôi trồng Thủy sản (Mã 7620301)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 764 - Thú y",
+      "majors": [
+        {
+          "code": "Bác sĩ Thú y &amp; Chẩn đoán Bệnh Thú cưng / Gia súc",
+          "name": "Bác sĩ Thú y & Chẩn đoán Bệnh Thú cưng / Gia súc (Mã 7640101)"
+        },
+        {
+          "code": "Kỹ thuật viên Thú y &amp; Quản lý Bệnh viện Thú cưng",
+          "name": "Kỹ thuật viên Thú y & Quản lý Bệnh viện Thú cưng (Mã 7640102)"
+        },
+        {
+          "code": "Chuyên viên Kiểm dịch Động vật &amp; An toàn Thực phẩm Thú y",
+          "name": "Chuyên viên Kiểm dịch Động vật & An toàn Thực phẩm Thú y (Mã 7640103)"
+        },
+        {
+          "code": "Kỹ thuật Chăn nuôi &amp; Quản lý An toàn Sinh học Trang trại",
+          "name": "Kỹ thuật Chăn nuôi & Quản lý An toàn Sinh học Trang trại (Mã 7640104)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 772 - Sức khỏe",
+      "majors": [
+        {
+          "code": "Y khoa (Bác sĩ Đa khoa)",
+          "name": "Y khoa (Bác sĩ Đa khoa) (Mã 7720101)"
+        },
+        {
+          "code": "Y học Dự phòng",
+          "name": "Y học Dự phòng (Mã 7720110)"
+        },
+        {
+          "code": "Y học Cổ truyền",
+          "name": "Y học Cổ truyền (Mã 7720115)"
+        },
+        {
+          "code": "Răng - Hàm - Mặt",
+          "name": "Răng - Hàm - Mặt (Mã 7720121)"
+        },
+        {
+          "code": "Dược học (Dược sĩ Đại học)",
+          "name": "Dược học (Dược sĩ Đại học) (Mã 7720201)"
+        },
+        {
+          "code": "Điều dưỡng",
+          "name": "Điều dưỡng (Mã 7720301)"
+        },
+        {
+          "code": "Hộ sinh",
+          "name": "Hộ sinh (Mã 7720302)"
+        },
+        {
+          "code": "Kỹ thuật Xét nghiệm Y học",
+          "name": "Kỹ thuật Xét nghiệm Y học (Mã 7720601)"
+        },
+        {
+          "code": "Kỹ thuật Hình ảnh Y học",
+          "name": "Kỹ thuật Hình ảnh Y học (Mã 7720602)"
+        },
+        {
+          "code": "Kỹ thuật Phục hồi Chức năng",
+          "name": "Kỹ thuật Phục hồi Chức năng (Mã 7720603)"
+        },
+        {
+          "code": "Y tế Công cộng",
+          "name": "Y tế Công cộng (Mã 7720701)"
+        },
+        {
+          "code": "Quản lý Bệnh viện",
+          "name": "Quản lý Bệnh viện (Mã 7720702)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 776 - Dịch vụ xã hội",
+      "majors": [
+        {
+          "code": "Công tác Xã hội &amp; Quản lý Phát triển Cộng đồng",
+          "name": "Công tác Xã hội & Quản lý Phát triển Cộng đồng (Mã 7760101)"
+        },
+        {
+          "code": "Dịch vụ Xã hội",
+          "name": "Dịch vụ Xã hội (Mã 7760102)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 781 - Du lịch, khách sạn, thể thao và dịch vụ cá nhân",
+      "majors": [
+        {
+          "code": "Quản trị Dịch vụ Du lịch &amp; Lữ hành",
+          "name": "Quản trị Dịch vụ Du lịch & Lữ hành (Mã 7810101)"
+        },
+        {
+          "code": "Quản trị Khách sạn &amp; Resort Quốc tế",
+          "name": "Quản trị Khách sạn & Resort Quốc tế (Mã 7810201)"
+        },
+        {
+          "code": "Quản trị Nhà hàng &amp; Dịch vụ Ăn uống",
+          "name": "Quản trị Nhà hàng & Dịch vụ Ăn uống (Mã 7810202)"
+        },
+        {
+          "code": "Thể dục Thể thao",
+          "name": "Thể dục Thể thao (Mã 7810301)"
+        },
+        {
+          "code": "Quản lý Thể dục Thể thao",
+          "name": "Quản lý Thể dục Thể thao (Mã 7810303)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 784 - Dịch vụ vận tải",
+      "majors": [
+        {
+          "code": "Khai thác Vận tải &amp; Hàng không",
+          "name": "Khai thác Vận tải & Hàng không (Mã 7840101)"
+        },
+        {
+          "code": "Quản lý Hoạt động Bay",
+          "name": "Quản lý Hoạt động Bay (Mã 7840102)"
+        },
+        {
+          "code": "Khoa học Hàng hải &amp; Điều khiển Tàu biển",
+          "name": "Khoa học Hàng hải & Điều khiển Tàu biển (Mã 7840106)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 785 - Môi trường và bảo vệ môi trường",
+      "majors": [
+        {
+          "code": "Quản lý Tài nguyên &amp; Môi trường",
+          "name": "Quản lý Tài nguyên & Môi trường (Mã 7850101)"
+        },
+        {
+          "code": "Quản lý Đất đai",
+          "name": "Quản lý Đất đai (Mã 7850103)"
+        },
+        {
+          "code": "Bảo hộ Lao động &amp; An toàn Môi trường",
+          "name": "Bảo hộ Lao động & An toàn Môi trường (Mã 7850201)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 786 - An ninh, quốc phòng",
+      "majors": [
+        {
+          "code": "Trinh sát Cảnh sát &amp; An ninh Mạng Quốc gia",
+          "name": "Trinh sát Cảnh sát & An ninh Mạng Quốc gia (Mã 7860101)"
+        },
+        {
+          "code": "Điều tra Hình sự",
+          "name": "Điều tra Hình sự (Mã 7860102)"
+        },
+        {
+          "code": "Biên phòng",
+          "name": "Biên phòng (Mã 7860107)"
+        },
+        {
+          "code": "Phòng cháy Chữa cháy &amp; Cứu nạn Cứu hộ",
+          "name": "Phòng cháy Chữa cháy & Cứu nạn Cứu hộ (Mã 7860113)"
+        },
+        {
+          "code": "Quân sự Cơ sở",
+          "name": "Quân sự Cơ sở (Mã 7860201)"
+        }
+      ]
+    },
+    {
+      "group": "Mã 790 - Các khối ngành khác",
+      "majors": [
+        {
+          "code": "Quản trị Công &amp; Phát triển Bền vững Interdisciplinary",
+          "name": "Quản trị Công & Phát triển Bền vững Interdisciplinary (Mã 7900101)"
+        }
+      ]
+    }
+  ]
+}

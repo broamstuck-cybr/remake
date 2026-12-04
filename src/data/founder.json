@@ -1,0 +1,46 @@
+{
+  "name": "Thầy Nguyễn Văn Kiểm",
+  "role": "Nhà sáng lập & Kiến trúc sư EduFit AI",
+  "summary": "Giáo viên Vật lý và Tin học THPT trực tiếp xây dựng hệ thống thí nghiệm mô phỏng, khóa học lập trình Python và mô hình hướng nghiệp EduFit.",
+  "stats": [
+    {
+      "label": "Kinh nghiệm giảng dạy",
+      "value": "20+ năm"
+    },
+    {
+      "label": "Học sinh đã hướng dẫn",
+      "value": "10,000+"
+    },
+    {
+      "label": "Tỷ lệ đỗ đúng nguyện vọng",
+      "value": "94.2%"
+    },
+    {
+      "label": "Trường đại học đối chiếu",
+      "value": "61+ trường"
+    }
+  ],
+  "milestones": [
+    {
+      "year": "2006–2018",
+      "title": "Giảng dạy Vật lý thực nghiệm & Bồi dưỡng học sinh giỏi",
+      "detail": "Xây dựng giáo án trực quan hóa các hiện tượng cơ, sóng, điện từ bằng mô phỏng tương tác."
+    },
+    {
+      "year": "2019–2023",
+      "title": "Chuyển đổi số theo chương trình GDPT 2018",
+      "detail": "Biên soạn giáo trình Python, Scratch, Toán mục tiêu 8+ và kho đề khảo thí phân tầng."
+    },
+    {
+      "year": "2024–2026",
+      "title": "Kiến trúc EduFit AI & Phòng Lab WebAssembly",
+      "detail": "Tích hợp trình chạy Python 3 trên trình duyệt, 28 phòng thí nghiệm ảo và thuật toán dự phóng tuyển sinh 3 vùng."
+    }
+  ],
+  "contact": {
+    "phone": "0905 89 39 59",
+    "email": "contact@teenschools.edu.vn",
+    "facebookMain": "https://www.facebook.com/teenschoolsvn/",
+    "facebookPhysics": "https://www.facebook.com/thaykiem.vatlyvadoisong"
+  }
+}

@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./liquid-glass.css";
+
+@layer base {
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+/* Custom thin scrollbars inside code/modal drawers */
+.glass-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.glass-scroll::-webkit-scrollbar-thumb {
+  background: var(--border-glass);
+  border-radius: 9999px;
+}
+.glass-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}

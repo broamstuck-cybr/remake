@@ -1,0 +1,3358 @@
+[
+  {
+    "code": "VKU",
+    "name": "Trường Đại học Công nghệ Thông tin và Truyền thông Việt - Hàn (VKU) – Đại học Đà Nẵng",
+    "short_name": "Việt - Hàn (VKU)",
+    "address": "470 Đường Trần Đại Nghĩa, Khu Đô thị Đại học Đà Nẵng, P. Hòa Quý, Q. Ngũ Hành Sơn, TP. Đà Nẵng",
+    "region": "Miền Trung",
+    "location": "da_nang",
+    "logo": "./assets/unis/vku.png",
+    "icon": "./assets/unis/vku.png",
+    "badge": "Top 1 CNTT & Kinh tế số Miền Trung",
+    "color": "orange",
+    "website": "https://vku.udn.vn",
+    "hotline": "0236.3.667.117",
+    "keywords": [
+      "vku",
+      "việt hàn",
+      "viet han",
+      "viethan",
+      "việt-hàn",
+      "cntt việt hàn",
+      "đại học việt hàn",
+      "công nghệ thông tin việt hàn",
+      "công nghệ thông tin và truyền thông việt hàn",
+      "vku đà nẵng",
+      "vku danang",
+      "đh việt hàn"
+    ],
+    "majors": [
+      {
+        "name": "Khoa học Máy tính & AI",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 26.8,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Phần mềm",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.6,
+        "riasec": "ICR"
+      },
+      {
+        "name": "An toàn Thông tin",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.1,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Điều khiển & Tự động hóa",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.9,
+        "riasec": "RIC"
+      }
+    ]
+  },
+  {
+    "code": "HUST",
+    "name": "Đại học Bách Khoa Hà Nội",
+    "short_name": "Bách Khoa Hà Nội",
+    "address": "Số 1 Đại Cồ Việt, P. Bách Khoa, Q. Hai Bà Trưng, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/hust.svg",
+    "icon": "./assets/unis/hust.svg",
+    "badge": "Top 1 Kỹ thuật & Công nghệ",
+    "color": "rose",
+    "website": "https://hust.edu.vn",
+    "hotline": "024.3869.4242",
+    "keywords": [
+      "hust",
+      "bách khoa hà nội",
+      "bk hà nội",
+      "it1",
+      "bkhn",
+      "bach khoa ha noi",
+      "đh bách khoa hà nội",
+      "đại học bách khoa hà nội"
+    ],
+    "majors": [
+      {
+        "name": "Khoa học Máy tính & AI",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 26.8,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Phần mềm",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.6,
+        "riasec": "ICR"
+      },
+      {
+        "name": "An toàn Thông tin",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.1,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Điều khiển & Tự động hóa",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.9,
+        "riasec": "RIC"
+      }
+    ]
+  },
+  {
+    "code": "NEU",
+    "name": "Trường Đại học Kinh tế Quốc dân (NEU)",
+    "short_name": "Kinh tế Quốc dân (NEU)",
+    "address": "207 Giải Phóng, P. Đồng Tâm, Q. Hai Bà Trưng, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/neu.png",
+    "icon": "./assets/unis/neu.png",
+    "badge": "Top 1 Kinh tế & Quản trị",
+    "color": "blue",
+    "website": "https://neu.edu.vn",
+    "hotline": "024.3628.0280",
+    "keywords": [
+      "kinh tế quốc dân",
+      "neu",
+      "neu hà nội",
+      "ktqd",
+      "kinh te quoc dan",
+      "ktqd hà nội",
+      "đh kinh tế quốc dân"
+    ],
+    "majors": [
+      {
+        "name": "Kinh tế Quốc tế",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 27.1,
+        "riasec": "ECI"
+      },
+      {
+        "name": "Tài chính - Ngân hàng",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.8,
+        "riasec": "CEI"
+      },
+      {
+        "name": "Marketing Số",
+        "blocks": [
+          "A01",
+          "D01"
+        ],
+        "cutoff": 26.2,
+        "riasec": "EAS"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.4,
+        "riasec": "ESC"
+      }
+    ]
+  },
+  {
+    "code": "FTU",
+    "name": "Trường Đại học Ngoại thương (FTU)",
+    "short_name": "Ngoại thương (FTU)",
+    "address": "91 Phố Chùa Láng, P. Láng Thượng, Q. Đống Đa, TP. Hà Nội",
+    "region": "Toàn Quốc",
+    "location": "toan_quoc",
+    "logo": "./assets/unis/ftu.svg",
+    "icon": "./assets/unis/ftu.svg",
+    "badge": "Top 1 Kinh tế Đối ngoại",
+    "color": "amber",
+    "website": "https://ftu.edu.vn",
+    "hotline": "024.3259.5158",
+    "keywords": [
+      "ngoại thương",
+      "ftu",
+      "kinh tế đối ngoại",
+      "ngoai thuong",
+      "ftu hà nội",
+      "ftu tphcm",
+      "đh ngoại thương"
+    ],
+    "majors": [
+      {
+        "name": "Kinh tế Quốc tế",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 27.1,
+        "riasec": "ECI"
+      },
+      {
+        "name": "Tài chính - Ngân hàng",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.8,
+        "riasec": "CEI"
+      },
+      {
+        "name": "Marketing Số",
+        "blocks": [
+          "A01",
+          "D01"
+        ],
+        "cutoff": 26.2,
+        "riasec": "EAS"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.4,
+        "riasec": "ESC"
+      }
+    ]
+  },
+  {
+    "code": "HMU",
+    "name": "Trường Đại học Y Hà Nội (HMU)",
+    "short_name": "ĐH Y Hà Nội",
+    "address": "Số 1 Tôn Thất Tùng, P. Trung Tự, Q. Đống Đa, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/hmu.png",
+    "icon": "./assets/unis/hmu.png",
+    "badge": "Top 1 Y Dược Phía Bắc",
+    "color": "emerald",
+    "website": "https://hmu.edu.vn",
+    "hotline": "024.3852.3798",
+    "keywords": [
+      "y hà nội",
+      "hmu",
+      "y ha noi",
+      "đại học y hà nội",
+      "dh y ha noi",
+      "đh y hà nội"
+    ],
+    "majors": [
+      {
+        "name": "Y khoa",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 27.8,
+        "riasec": "ISR"
+      },
+      {
+        "name": "Dược học",
+        "blocks": [
+          "A00",
+          "B00"
+        ],
+        "cutoff": 25.5,
+        "riasec": "ICR"
+      },
+      {
+        "name": "Kỹ thuật Xét nghiệm Y học",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 24.1,
+        "riasec": "IRC"
+      }
+    ]
+  },
+  {
+    "code": "UET",
+    "name": "Trường ĐH Công nghệ – ĐHQG Hà Nội (UET)",
+    "short_name": "ĐH Công nghệ (UET - VNU)",
+    "address": "Nhà E3, 144 Xuân Thủy, P. Dịch Vọng Hậu, Q. Cầu Giấy, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/uet.svg",
+    "icon": "./assets/unis/uet.svg",
+    "badge": "CNTT & AI ĐHQGHN",
+    "color": "indigo",
+    "website": "https://uet.vnu.edu.vn",
+    "hotline": "024.3754.7461",
+    "keywords": [
+      "uet",
+      "công nghệ hà nội",
+      "đhqghn",
+      "đh công nghệ hà nội",
+      "vnu uet"
+    ],
+    "majors": [
+      {
+        "name": "Khoa học Máy tính & AI",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 26.8,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Phần mềm",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.6,
+        "riasec": "ICR"
+      },
+      {
+        "name": "An toàn Thông tin",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.1,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Điều khiển & Tự động hóa",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.9,
+        "riasec": "RIC"
+      }
+    ]
+  },
+  {
+    "code": "HCMUT",
+    "name": "Trường Đại học Bách Khoa – ĐHQG TP.HCM (HCMUT)",
+    "short_name": "Bách Khoa TP.HCM",
+    "address": "268 Lý Thường Kiệt, Phường 14, Quận 10, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/hcmut.svg",
+    "icon": "./assets/unis/hcmut.svg",
+    "badge": "Top 1 Kỹ thuật Phía Nam",
+    "color": "sky",
+    "website": "https://hcmut.edu.vn",
+    "hotline": "028.3865.1670",
+    "keywords": [
+      "bách khoa tphcm",
+      "hcmut",
+      "bách khoa nam",
+      "bách khoa sài gòn",
+      "bk tphcm",
+      "bách khoa hồ chí minh",
+      "đh bách khoa tphcm"
+    ],
+    "majors": [
+      {
+        "name": "Khoa học Máy tính & AI",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 26.8,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Phần mềm",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.6,
+        "riasec": "ICR"
+      },
+      {
+        "name": "An toàn Thông tin",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.1,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Điều khiển & Tự động hóa",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.9,
+        "riasec": "RIC"
+      }
+    ]
+  },
+  {
+    "code": "UEH",
+    "name": "Đại học Kinh tế TP.HCM (UEH)",
+    "short_name": "ĐH Kinh tế TP.HCM (UEH)",
+    "address": "59C Nguyễn Đình Chiểu, Phường Võ Thị Sáu, Quận 3, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/ueh.png",
+    "icon": "./assets/unis/ueh.png",
+    "badge": "Top 1 Kinh tế Phía Nam",
+    "color": "yellow",
+    "website": "https://ueh.edu.vn",
+    "hotline": "028.3829.5299",
+    "keywords": [
+      "ueh",
+      "kinh tế tphcm",
+      "đh kinh tế tp.hcm",
+      "kinh te tphcm",
+      "đại học kinh tế tphcm",
+      "kinh tế sài gòn"
+    ],
+    "majors": [
+      {
+        "name": "Kinh tế Quốc tế",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 27.1,
+        "riasec": "ECI"
+      },
+      {
+        "name": "Tài chính - Ngân hàng",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.8,
+        "riasec": "CEI"
+      },
+      {
+        "name": "Marketing Số",
+        "blocks": [
+          "A01",
+          "D01"
+        ],
+        "cutoff": 26.2,
+        "riasec": "EAS"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.4,
+        "riasec": "ESC"
+      }
+    ]
+  },
+  {
+    "code": "UMP",
+    "name": "Trường Đại học Y Dược TP.HCM (UMP)",
+    "short_name": "ĐH Y Dược TP.HCM",
+    "address": "217 Hồng Bàng, Phường 11, Quận 5, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/ump.svg",
+    "icon": "./assets/unis/ump.svg",
+    "badge": "Top 1 Y Dược Phía Nam",
+    "color": "teal",
+    "website": "https://ump.edu.vn",
+    "hotline": "028.3855.8411",
+    "keywords": [
+      "y dược tphcm",
+      "ump",
+      "y duoc tphcm",
+      "đại học y dược tphcm",
+      "y dược sài gòn",
+      "đh y dược tphcm"
+    ],
+    "majors": [
+      {
+        "name": "Y khoa",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 27.8,
+        "riasec": "ISR"
+      },
+      {
+        "name": "Dược học",
+        "blocks": [
+          "A00",
+          "B00"
+        ],
+        "cutoff": 25.5,
+        "riasec": "ICR"
+      },
+      {
+        "name": "Kỹ thuật Xét nghiệm Y học",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 24.1,
+        "riasec": "IRC"
+      }
+    ]
+  },
+  {
+    "code": "UIT",
+    "name": "Trường ĐH Công nghệ Thông tin – ĐHQG TP.HCM (UIT)",
+    "short_name": "ĐH CNTT TP.HCM (UIT)",
+    "address": "Khu phố 6, P. Linh Trung, TP. Thủ Đức, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/uit.svg",
+    "icon": "./assets/unis/uit.svg",
+    "badge": "Chuyên sâu CNTT & An toàn TT",
+    "color": "violet",
+    "website": "https://uit.edu.vn",
+    "hotline": "028.3725.2002",
+    "keywords": [
+      "uit",
+      "cntt tphcm",
+      "công nghệ thông tin tphcm",
+      "vnu uit",
+      "đh cntt tphcm"
+    ],
+    "majors": [
+      {
+        "name": "Khoa học Máy tính & AI",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 26.8,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Phần mềm",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.6,
+        "riasec": "ICR"
+      },
+      {
+        "name": "An toàn Thông tin",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.1,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Điều khiển & Tự động hóa",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.9,
+        "riasec": "RIC"
+      }
+    ]
+  },
+  {
+    "code": "PTIT",
+    "name": "Học viện Công nghệ Bưu chính Viễn thông (PTIT)",
+    "short_name": "HV Bưu chính Viễn thông (PTIT)",
+    "address": "122 Hoàng Quốc Việt, Q. Cầu Giấy, TP. Hà Nội (CS Hà Nội) & Đường Man Thiện, TP. Thủ Đức, TP.HCM",
+    "region": "Toàn Quốc",
+    "location": "toan_quoc",
+    "logo": "./assets/unis/ptit.png",
+    "icon": "./assets/unis/ptit.png",
+    "badge": "Bưu chính Viễn thông & CNTT",
+    "color": "pink",
+    "website": "https://ptit.edu.vn",
+    "hotline": "024.3352.8122",
+    "keywords": [
+      "ptit",
+      "bưu chính viễn thông",
+      "buu chinh vien thong",
+      "học viện bưu chính",
+      "hv bưu chính viễn thông"
+    ],
+    "majors": [
+      {
+        "name": "Khoa học Máy tính & AI",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 26.8,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Phần mềm",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.6,
+        "riasec": "ICR"
+      },
+      {
+        "name": "An toàn Thông tin",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.1,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Điều khiển & Tự động hóa",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.9,
+        "riasec": "RIC"
+      }
+    ]
+  },
+  {
+    "code": "HNUE",
+    "name": "Trường Đại học Sư phạm Hà Nội (HNUE)",
+    "short_name": "ĐH Sư phạm Hà Nội",
+    "address": "136 Xuân Thủy, P. Dịch Vọng Hậu, Q. Cầu Giấy, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/hnue.png",
+    "icon": "./assets/unis/hnue.png",
+    "badge": "Top 1 Giáo dục & Sư phạm",
+    "color": "purple",
+    "website": "https://hnue.edu.vn",
+    "hotline": "024.3754.7823",
+    "keywords": [
+      "sư phạm hà nội",
+      "hnue",
+      "su pham ha noi",
+      "đh sư phạm hà nội",
+      "sp hà nội",
+      "đại học sư phạm hà nội"
+    ],
+    "majors": [
+      {
+        "name": "Sư phạm Toán học",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 26.9,
+        "riasec": "SIC"
+      },
+      {
+        "name": "Sư phạm Vật lý",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.7,
+        "riasec": "SIR"
+      },
+      {
+        "name": "Sư phạm Tin học",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.2,
+        "riasec": "ISC"
+      }
+    ]
+  },
+  {
+    "code": "DUT",
+    "name": "Trường Đại học Bách Khoa – ĐH Đà Nẵng (DUT)",
+    "short_name": "Bách Khoa Đà Nẵng",
+    "address": "54 Nguyễn Lương Bằng, P. Hòa Khánh Bắc, Q. Liên Chiểu, TP. Đà Nẵng",
+    "region": "Miền Trung",
+    "location": "da_nang",
+    "logo": "./assets/unis/dut.svg",
+    "icon": "./assets/unis/dut.svg",
+    "badge": "Top 1 Kỹ thuật Miền Trung",
+    "color": "orange",
+    "website": "https://dut.udn.vn",
+    "hotline": "0236.3.842.308",
+    "keywords": [
+      "bách khoa đà nẵng",
+      "dut",
+      "bkdn",
+      "bach khoa da nang",
+      "bách khoa miền trung",
+      "đh bách khoa đà nẵng"
+    ],
+    "majors": [
+      {
+        "name": "Khoa học Máy tính & AI",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 26.8,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Phần mềm",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.6,
+        "riasec": "ICR"
+      },
+      {
+        "name": "An toàn Thông tin",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.1,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Điều khiển & Tự động hóa",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.9,
+        "riasec": "RIC"
+      }
+    ]
+  },
+  {
+    "code": "DUE",
+    "name": "Trường Đại học Kinh tế – ĐH Đà Nẵng (DUE)",
+    "short_name": "Kinh tế Đà Nẵng (DUE)",
+    "address": "71 Ngũ Hành Sơn, P. Mỹ An, Q. Ngũ Hành Sơn, TP. Đà Nẵng",
+    "region": "Miền Trung",
+    "location": "da_nang",
+    "logo": "./assets/unis/due.png",
+    "icon": "./assets/unis/due.png",
+    "badge": "Top 1 Kinh tế Miền Trung",
+    "color": "rose",
+    "website": "https://due.udn.vn",
+    "hotline": "0236.3.836.169",
+    "keywords": [
+      "kinh tế đà nẵng",
+      "due",
+      "kinh te da nang",
+      "đh kinh tế đà nẵng",
+      "đại học kinh tế đà nẵng"
+    ],
+    "majors": [
+      {
+        "name": "Kinh tế Quốc tế",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 27.1,
+        "riasec": "ECI"
+      },
+      {
+        "name": "Tài chính - Ngân hàng",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.8,
+        "riasec": "CEI"
+      },
+      {
+        "name": "Marketing Số",
+        "blocks": [
+          "A01",
+          "D01"
+        ],
+        "cutoff": 26.2,
+        "riasec": "EAS"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.4,
+        "riasec": "ESC"
+      }
+    ]
+  },
+  {
+    "code": "CTU",
+    "name": "Trường Đại học Cần Thơ (CTU)",
+    "short_name": "Đại học Cần Thơ (CTU)",
+    "address": "Khu II, Đường 3/2, P. Xuân Khánh, Q. Ninh Kiều, TP. Cần Thơ",
+    "region": "Miền Tây",
+    "location": "can_tho",
+    "logo": "./assets/unis/ctu.svg",
+    "icon": "./assets/unis/ctu.svg",
+    "badge": "Trọng điểm ĐBSCL",
+    "color": "emerald",
+    "website": "https://ctu.edu.vn",
+    "hotline": "0292.3832.663",
+    "keywords": [
+      "cần thơ",
+      "ctu",
+      "đại học cần thơ",
+      "can tho",
+      "đh cần thơ"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "FPT",
+    "name": "Trường Đại học FPT",
+    "short_name": "Đại học FPT",
+    "address": "Khu CNC Hòa Lạc, Km29 Đại lộ Thăng Long, Hà Nội & ĐT FPT City, Q. Ngũ Hành Sơn, Đà Nẵng",
+    "region": "Toàn Quốc",
+    "location": "toan_quoc",
+    "logo": "./assets/unis/fpt.svg",
+    "icon": "./assets/unis/fpt.svg",
+    "badge": "Công nghệ & Khởi nghiệp",
+    "color": "amber",
+    "website": "https://fpt.edu.vn",
+    "hotline": "024.7300.5588",
+    "keywords": [
+      "fpt",
+      "fptu",
+      "đại học fpt",
+      "fpt university"
+    ],
+    "majors": [
+      {
+        "name": "Khoa học Máy tính & AI",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 26.8,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Phần mềm",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.6,
+        "riasec": "ICR"
+      },
+      {
+        "name": "An toàn Thông tin",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.1,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Điều khiển & Tự động hóa",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.9,
+        "riasec": "RIC"
+      }
+    ]
+  },
+  {
+    "code": "TDTU",
+    "name": "Trường Đại học Tôn Đức Thắng (TDTU)",
+    "short_name": "ĐH Tôn Đức Thắng (TDTU)",
+    "address": "19 Nguyễn Hữu Thọ, P. Tân Phong, Quận 7, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/tdtu.png",
+    "icon": "./assets/unis/tdtu.png",
+    "badge": "Đa ngành Quốc tế",
+    "color": "cyan",
+    "website": "https://tdtu.edu.vn",
+    "hotline": "028.3775.5035",
+    "keywords": [
+      "tôn đức thắng",
+      "tdtu",
+      "ton duc thang",
+      "đh tôn đức thắng",
+      "đại học tôn đức thắng"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "HAU",
+    "name": "Trường Đại học Kiến trúc Hà Nội (HAU)",
+    "short_name": "ĐH Kiến trúc Hà Nội",
+    "address": "Km 10, Đường Nguyễn Trãi, Q. Thanh Xuân, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/hau.png",
+    "icon": "./assets/unis/hau.png",
+    "badge": "Top 1 Kiến trúc & Xây dựng",
+    "color": "amber",
+    "website": "https://hau.edu.vn",
+    "hotline": "024.3854.4077",
+    "keywords": [
+      "kiến trúc hà nội",
+      "hau",
+      "kien truc ha noi",
+      "đh kiến trúc hà nội",
+      "đại học kiến trúc hà nội"
+    ],
+    "majors": [
+      {
+        "name": "Y khoa",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 27.8,
+        "riasec": "ISR"
+      },
+      {
+        "name": "Dược học",
+        "blocks": [
+          "A00",
+          "B00"
+        ],
+        "cutoff": 25.5,
+        "riasec": "ICR"
+      },
+      {
+        "name": "Kỹ thuật Xét nghiệm Y học",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 24.1,
+        "riasec": "IRC"
+      }
+    ]
+  },
+  {
+    "code": "HLU",
+    "name": "Trường Đại học Luật Hà Nội (HLU)",
+    "short_name": "ĐH Luật Hà Nội",
+    "address": "87 Nguyễn Chí Thanh, P. Láng Thượng, Q. Đống Đa, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/hlu.png",
+    "icon": "./assets/unis/hlu.png",
+    "badge": "Top 1 Đào tạo Luật & Pháp lý",
+    "color": "indigo",
+    "website": "https://hlu.edu.vn",
+    "hotline": "024.3835.2630",
+    "keywords": [
+      "luật hà nội",
+      "hlu",
+      "luat ha noi",
+      "đh luật hà nội",
+      "đại học luật hà nội"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "DHS",
+    "name": "Trường Đại học Sư phạm Huế – Đại học Huế (DHS)",
+    "short_name": "Đại học Sư phạm Huế",
+    "address": "34 Lê Lợi, Phường Phú Nhuận, TP. Huế, Tỉnh Thừa Thiên Huế",
+    "region": "Miền Trung",
+    "location": "hue",
+    "logo": "./assets/unis/dhs.svg",
+    "icon": "./assets/unis/dhs.svg",
+    "badge": "Top 1 Đào tạo Sư phạm Miền Trung & Tây Nguyên",
+    "color": "blue",
+    "website": "https://dhs.hueuni.edu.vn",
+    "hotline": "0234.3822.132",
+    "keywords": [
+      "đại học sư phạm huế",
+      "sư phạm huế",
+      "dhs",
+      "sp huế",
+      "sp hue",
+      "dhsp hue",
+      "đhsp huế",
+      "su pham hue",
+      "dai hoc su pham hue",
+      "trường đại học sư phạm huế",
+      "đh sư phạm huế",
+      "truong dai hoc su pham hue",
+      "su pham dai hoc hue",
+      "sư phạm đại học huế",
+      "đhsp huế",
+      "đhsp - đh huế"
+    ],
+    "majors": [
+      {
+        "name": "Y khoa",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 27.8,
+        "riasec": "ISR"
+      },
+      {
+        "name": "Dược học",
+        "blocks": [
+          "A00",
+          "B00"
+        ],
+        "cutoff": 25.5,
+        "riasec": "ICR"
+      },
+      {
+        "name": "Kỹ thuật Xét nghiệm Y học",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 24.1,
+        "riasec": "IRC"
+      }
+    ]
+  },
+  {
+    "code": "DHH",
+    "name": "Đại học Huế (HUE) – Đại học Vùng Trọng điểm Quốc gia",
+    "short_name": "Đại học Huế (HUE)",
+    "address": "03 Lê Lợi, Phường Vĩnh Ninh, TP. Huế, Tỉnh Thừa Thiên Huế",
+    "region": "Miền Trung",
+    "location": "hue",
+    "logo": "./assets/unis/hue.png",
+    "icon": "./assets/unis/hue.png",
+    "badge": "Đại học Trọng điểm Miền Trung",
+    "color": "blue",
+    "website": "https://hueuni.edu.vn",
+    "hotline": "0234.3825.866",
+    "keywords": [
+      "đại học huế",
+      "hue",
+      "dhh",
+      "dai hoc hue",
+      "đh huế",
+      "y dược huế",
+      "kinh tế huế",
+      "khoa học huế",
+      "ngoại ngữ huế",
+      "du lịch huế",
+      "nông lâm huế"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "UED",
+    "name": "Trường Đại học Sư phạm – Đại học Đà Nẵng (UED)",
+    "short_name": "ĐH Sư phạm Đà Nẵng",
+    "address": "459 Tôn Đức Thắng, P. Hòa Khánh Nam, Q. Liên Chiểu, TP. Đà Nẵng",
+    "region": "Miền Trung",
+    "location": "da_nang",
+    "logo": "./assets/unis/ued.svg",
+    "icon": "./assets/unis/ued.svg",
+    "badge": "Top 1 Sư phạm & KHCB Miền Trung",
+    "color": "blue",
+    "website": "https://ued.udn.vn",
+    "hotline": "0236.3841.323",
+    "keywords": [
+      "sư phạm đà nẵng",
+      "ued",
+      "sp đà nẵng",
+      "đh sư phạm đà nẵng",
+      "đại học sư phạm đà nẵng",
+      "sư phạm dn",
+      "spdn",
+      "su pham da nang",
+      "su pham dn",
+      "sư phạm đn",
+      "đhsp đà nẵng"
+    ],
+    "majors": [
+      {
+        "name": "Sư phạm Toán học",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 26.9,
+        "riasec": "SIC"
+      },
+      {
+        "name": "Sư phạm Vật lý",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.7,
+        "riasec": "SIR"
+      },
+      {
+        "name": "Sư phạm Tin học",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.2,
+        "riasec": "ISC"
+      }
+    ]
+  },
+  {
+    "code": "UFL",
+    "name": "Trường Đại học Ngoại ngữ – Đại học Đà Nẵng (UFL)",
+    "short_name": "ĐH Ngoại ngữ Đà Nẵng",
+    "address": "131 Lương Nhữ Hộc, P. Khuê Trung, Q. Cẩm Lệ, TP. Đà Nẵng",
+    "region": "Miền Trung",
+    "location": "da_nang",
+    "logo": "./assets/unis/ufl.svg",
+    "icon": "./assets/unis/ufl.svg",
+    "badge": "Top 1 Ngoại ngữ & Quốc tế học Miền Trung",
+    "color": "emerald",
+    "website": "https://ufl.udn.vn",
+    "hotline": "0236.3699.324",
+    "keywords": [
+      "ngoại ngữ đà nẵng",
+      "ufl",
+      "đh ngoại ngữ đà nẵng",
+      "đại học ngoại ngữ đà nẵng",
+      "ngoai ngu da nang",
+      "nn đà nẵng"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "UTE",
+    "name": "Trường Đại học Sư phạm Kỹ thuật – Đại học Đà Nẵng (UTE)",
+    "short_name": "ĐH SP Kỹ thuật Đà Nẵng",
+    "address": "48 Cao Thắng, P. Thanh Bình, Q. Hải Châu, TP. Đà Nẵng",
+    "region": "Miền Trung",
+    "location": "da_nang",
+    "logo": "./assets/unis/ute_dn.svg",
+    "icon": "./assets/unis/ute_dn.svg",
+    "badge": "Sư phạm Kỹ thuật & Công nghệ Ứng dụng",
+    "color": "indigo",
+    "website": "https://ute.udn.vn",
+    "hotline": "0236.3822.571",
+    "keywords": [
+      "sư phạm kỹ thuật đà nẵng",
+      "ute",
+      "spkt đà nẵng",
+      "đh sư phạm kỹ thuật đà nẵng",
+      "đại học sư phạm kỹ thuật đà nẵng",
+      "spkt dn",
+      "su pham ky thuat da nang"
+    ],
+    "majors": [
+      {
+        "name": "Khoa học Máy tính & AI",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 26.8,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Phần mềm",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.6,
+        "riasec": "ICR"
+      },
+      {
+        "name": "An toàn Thông tin",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.1,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Điều khiển & Tự động hóa",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.9,
+        "riasec": "RIC"
+      }
+    ]
+  },
+  {
+    "code": "SMP",
+    "name": "Trường Y Dược – Đại học Đà Nẵng (SMP)",
+    "short_name": "Y Dược Đà Nẵng (SMP)",
+    "address": "Khu Đô thị Đại học Đà Nẵng, P. Hòa Quý, Q. Ngũ Hành Sơn, TP. Đà Nẵng",
+    "region": "Miền Trung",
+    "location": "da_nang",
+    "logo": "./assets/unis/smp.jpg",
+    "icon": "./assets/unis/smp.jpg",
+    "badge": "Đào tạo Y Dược & Khoa học Sức khỏe",
+    "color": "teal",
+    "website": "https://smp.udn.vn",
+    "hotline": "0236.3990.466",
+    "keywords": [
+      "y dược đà nẵng",
+      "smp",
+      "y đà nẵng",
+      "khoa y dược đà nẵng",
+      "đại học y dược đà nẵng",
+      "y duoc da nang"
+    ],
+    "majors": [
+      {
+        "name": "Y khoa",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 27.8,
+        "riasec": "ISR"
+      },
+      {
+        "name": "Dược học",
+        "blocks": [
+          "A00",
+          "B00"
+        ],
+        "cutoff": 25.5,
+        "riasec": "ICR"
+      },
+      {
+        "name": "Kỹ thuật Xét nghiệm Y học",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 24.1,
+        "riasec": "IRC"
+      }
+    ]
+  },
+  {
+    "code": "HCMUE",
+    "name": "Trường Đại học Sư phạm TP.HCM (HCMUE)",
+    "short_name": "ĐH Sư phạm TP.HCM",
+    "address": "280 An Dương Vương, Phường 4, Quận 5, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/hcmue.svg",
+    "icon": "./assets/unis/hcmue.svg",
+    "badge": "Top 1 Sư phạm Phía Nam",
+    "color": "purple",
+    "website": "https://hcmue.edu.vn",
+    "hotline": "028.3835.2020",
+    "keywords": [
+      "sư phạm tphcm",
+      "hcmue",
+      "sps",
+      "đh sư phạm tphcm",
+      "đại học sư phạm tphcm",
+      "sư phạm sài gòn",
+      "su pham tphcm"
+    ],
+    "majors": [
+      {
+        "name": "Sư phạm Toán học",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 26.9,
+        "riasec": "SIC"
+      },
+      {
+        "name": "Sư phạm Vật lý",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.7,
+        "riasec": "SIR"
+      },
+      {
+        "name": "Sư phạm Tin học",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.2,
+        "riasec": "ISC"
+      }
+    ]
+  },
+  {
+    "code": "TMU",
+    "name": "Trường Đại học Thương mại (TMU)",
+    "short_name": "ĐH Thương mại (TMU)",
+    "address": "79 Hồ Tùng Mậu, P. Mai Dịch, Q. Cầu Giấy, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/tmu.jpg",
+    "icon": "./assets/unis/tmu.jpg",
+    "badge": "Top Thương mại, Marketing & E-Commerce",
+    "color": "amber",
+    "website": "https://tmu.edu.vn",
+    "hotline": "024.3764.3219",
+    "keywords": [
+      "thương mại",
+      "tmu",
+      "đh thương mại",
+      "đại học thương mại",
+      "thuong mai"
+    ],
+    "majors": [
+      {
+        "name": "Kinh tế Quốc tế",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 27.1,
+        "riasec": "ECI"
+      },
+      {
+        "name": "Tài chính - Ngân hàng",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.8,
+        "riasec": "CEI"
+      },
+      {
+        "name": "Marketing Số",
+        "blocks": [
+          "A01",
+          "D01"
+        ],
+        "cutoff": 26.2,
+        "riasec": "EAS"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.4,
+        "riasec": "ESC"
+      }
+    ]
+  },
+  {
+    "code": "AOF",
+    "name": "Học viện Tài chính (AOF)",
+    "short_name": "Học viện Tài chính",
+    "address": "Số 58 Lê Văn Hiến, P. Đức Thắng, Q. Bắc Từ Liêm, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/aof.png",
+    "icon": "./assets/unis/aof.png",
+    "badge": "Top 1 Tài chính, Ngân hàng & Kiểm toán",
+    "color": "blue",
+    "website": "https://hvtc.edu.vn",
+    "hotline": "024.3838.5507",
+    "keywords": [
+      "học viện tài chính",
+      "aof",
+      "hvtc",
+      "tài chính",
+      "hv tài chính",
+      "tai chinh"
+    ],
+    "majors": [
+      {
+        "name": "Kinh tế Quốc tế",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 27.1,
+        "riasec": "ECI"
+      },
+      {
+        "name": "Tài chính - Ngân hàng",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.8,
+        "riasec": "CEI"
+      },
+      {
+        "name": "Marketing Số",
+        "blocks": [
+          "A01",
+          "D01"
+        ],
+        "cutoff": 26.2,
+        "riasec": "EAS"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.4,
+        "riasec": "ESC"
+      }
+    ]
+  },
+  {
+    "code": "BAV",
+    "name": "Học viện Ngân hàng (BAV)",
+    "short_name": "Học viện Ngân hàng",
+    "address": "12 Chùa Bộc, P. Quang Trung, Q. Đống Đa, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/bav.png",
+    "icon": "./assets/unis/bav.png",
+    "badge": "Top 1 Ngân hàng & Tài chính Đầu tư",
+    "color": "sky",
+    "website": "https://hvnh.edu.vn",
+    "hotline": "024.3852.1805",
+    "keywords": [
+      "học viện ngân hàng",
+      "bav",
+      "hvnh",
+      "ngân hàng",
+      "hv ngân hàng",
+      "ngan hang"
+    ],
+    "majors": [
+      {
+        "name": "Kinh tế Quốc tế",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 27.1,
+        "riasec": "ECI"
+      },
+      {
+        "name": "Tài chính - Ngân hàng",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.8,
+        "riasec": "CEI"
+      },
+      {
+        "name": "Marketing Số",
+        "blocks": [
+          "A01",
+          "D01"
+        ],
+        "cutoff": 26.2,
+        "riasec": "EAS"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.4,
+        "riasec": "ESC"
+      }
+    ]
+  },
+  {
+    "code": "UTC",
+    "name": "Trường Đại học Giao thông Vận tải (UTC)",
+    "short_name": "ĐH Giao thông Vận tải",
+    "address": "Số 3 Cầu Giấy, P. Láng Thượng, Q. Đống Đa, TP. Hà Nội & TP. Thủ Đức, TP.HCM",
+    "region": "Toàn Quốc",
+    "location": "toan_quoc",
+    "logo": "./assets/unis/utc.png",
+    "icon": "./assets/unis/utc.png",
+    "badge": "Top 1 Giao thông, Hạ tầng & Logistics",
+    "color": "indigo",
+    "website": "https://utc.edu.vn",
+    "hotline": "024.3766.3311",
+    "keywords": [
+      "giao thông vận tải",
+      "utc",
+      "đh gtvt",
+      "đại học giao thông vận tải",
+      "giao thong van tai"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "HUCE",
+    "name": "Trường Đại học Xây dựng Hà Nội (HUCE)",
+    "short_name": "ĐH Xây dựng Hà Nội",
+    "address": "55 Giải Phóng, P. Đồng Tâm, Q. Hai Bà Trưng, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/huce.png",
+    "icon": "./assets/unis/huce.png",
+    "badge": "Top 1 Kỹ thuật Xây dựng & Công trình",
+    "color": "orange",
+    "website": "https://huce.edu.vn",
+    "hotline": "024.3869.6397",
+    "keywords": [
+      "xây dựng hà nội",
+      "huce",
+      "nuce",
+      "đh xây dựng",
+      "đại học xây dựng hà nội",
+      "xay dung ha noi"
+    ],
+    "majors": [
+      {
+        "name": "Y khoa",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 27.8,
+        "riasec": "ISR"
+      },
+      {
+        "name": "Dược học",
+        "blocks": [
+          "A00",
+          "B00"
+        ],
+        "cutoff": 25.5,
+        "riasec": "ICR"
+      },
+      {
+        "name": "Kỹ thuật Xét nghiệm Y học",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 24.1,
+        "riasec": "IRC"
+      }
+    ]
+  },
+  {
+    "code": "HCMUTE",
+    "name": "Trường Đại học Sư phạm Kỹ thuật TP.HCM (HCMUTE)",
+    "short_name": "ĐH SP Kỹ thuật TP.HCM",
+    "address": "01 Võ Văn Ngân, P. Linh Chiểu, TP. Thủ Đức, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/hcmute.png",
+    "icon": "./assets/unis/hcmute.png",
+    "badge": "Top Kỹ thuật & Tự động hóa Phía Nam",
+    "color": "rose",
+    "website": "https://hcmute.edu.vn",
+    "hotline": "028.3896.8641",
+    "keywords": [
+      "sư phạm kỹ thuật tphcm",
+      "hcmute",
+      "spkt tphcm",
+      "spkt sài gòn",
+      "đh sư phạm kỹ thuật tphcm",
+      "su pham ky thuat tphcm"
+    ],
+    "majors": [
+      {
+        "name": "Sư phạm Toán học",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 26.9,
+        "riasec": "SIC"
+      },
+      {
+        "name": "Sư phạm Vật lý",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.7,
+        "riasec": "SIR"
+      },
+      {
+        "name": "Sư phạm Tin học",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.2,
+        "riasec": "ISC"
+      }
+    ]
+  },
+  {
+    "code": "DTU",
+    "name": "Trường Đại học Duy Tân (DTU)",
+    "short_name": "Đại học Duy Tân",
+    "address": "254 Nguyễn Văn Linh, P. Thạc Gián, Q. Thanh Khê, TP. Đà Nẵng",
+    "region": "Miền Trung",
+    "location": "da_nang",
+    "logo": "./assets/unis/dtu.png",
+    "icon": "./assets/unis/dtu.png",
+    "badge": "Đại học Tư thục Top Quốc tế (Đà Nẵng)",
+    "color": "red",
+    "website": "https://duytan.edu.vn",
+    "hotline": "0236.3650.403",
+    "keywords": [
+      "duy tân",
+      "đại học duy tân",
+      "dtu",
+      "duy tan",
+      "dai hoc duy tan"
+    ],
+    "majors": [
+      {
+        "name": "Y khoa",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 27.8,
+        "riasec": "ISR"
+      },
+      {
+        "name": "Dược học",
+        "blocks": [
+          "A00",
+          "B00"
+        ],
+        "cutoff": 25.5,
+        "riasec": "ICR"
+      },
+      {
+        "name": "Kỹ thuật Xét nghiệm Y học",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 24.1,
+        "riasec": "IRC"
+      }
+    ]
+  },
+  {
+    "code": "HHK",
+    "name": "Học viện Hàng không Việt Nam (VAA)",
+    "short_name": "Học viện Hàng không",
+    "address": "104 Nguyễn Văn Trỗi, Phường 8, Q. Phú Nhuận, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/hhk.png",
+    "icon": "./assets/unis/hhk.png",
+    "badge": "Cơ sở đào tạo Hàng không Quốc gia",
+    "color": "sky",
+    "website": "https://vaa.edu.vn",
+    "hotline": "028.3842.4762",
+    "keywords": [
+      "học viện hàng không",
+      "hàng không",
+      "vaa",
+      "hhk",
+      "hoc vien hang khong",
+      "hv hàng không",
+      "học viện hàng không việt nam",
+      "hang khong",
+      "học viện hàng không vn"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "USSH_HN",
+    "name": "Trường Đại học Khoa học Xã hội và Nhân văn – ĐHQGHN (USSH)",
+    "short_name": "ĐH KHXH&NV Hà Nội",
+    "address": "336 Nguyễn Trãi, Thanh Xuân Trung, Q. Thanh Xuân, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/ussh_hn.svg",
+    "icon": "./assets/unis/ussh_hn.svg",
+    "badge": "Top 1 KHXH & Nhân văn Phía Bắc",
+    "color": "amber",
+    "website": "https://ussh.vnu.edu.vn",
+    "hotline": "024.3858.3799",
+    "keywords": [
+      "nhân văn hà nội",
+      "ussh",
+      "khxh&nv hà nội",
+      "khoa học xã hội và nhân văn hà nội",
+      "nhan van ha noi"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "HUS",
+    "name": "Trường Đại học Khoa học Tự nhiên – ĐHQGHN (HUS)",
+    "short_name": "ĐH KHTN Hà Nội",
+    "address": "334 Nguyễn Trãi, Thanh Xuân Trung, Q. Thanh Xuân, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/hus.svg",
+    "icon": "./assets/unis/hus.svg",
+    "badge": "Top 1 Khoa học Cơ bản Phía Bắc",
+    "color": "cyan",
+    "website": "https://hus.vnu.edu.vn",
+    "hotline": "024.3858.4615",
+    "keywords": [
+      "khoa học tự nhiên hà nội",
+      "hus",
+      "khtn hà nội",
+      "đh khoa học tự nhiên hà nội",
+      "khoa hoc tu nhien ha noi"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "ULIS",
+    "name": "Trường Đại học Ngoại ngữ – ĐHQGHN (ULIS)",
+    "short_name": "ĐH Ngoại ngữ Hà Nội",
+    "address": "Số 2 Phạm Văn Đồng, P. Dịch Vọng Hậu, Q. Cầu Giấy, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/ulis.svg",
+    "icon": "./assets/unis/ulis.svg",
+    "badge": "Top 1 Đào tạo & Sư phạm Ngoại ngữ",
+    "color": "emerald",
+    "website": "https://ulis.vnu.edu.vn",
+    "hotline": "024.3754.7269",
+    "keywords": [
+      "ngoại ngữ hà nội",
+      "ulis",
+      "đh ngoại ngữ đhqghn",
+      "đại học ngoại ngữ hà nội",
+      "ngoai ngu ha noi"
+    ],
+    "majors": [
+      {
+        "name": "Sư phạm Toán học",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 26.9,
+        "riasec": "SIC"
+      },
+      {
+        "name": "Sư phạm Vật lý",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.7,
+        "riasec": "SIR"
+      },
+      {
+        "name": "Sư phạm Tin học",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.2,
+        "riasec": "ISC"
+      }
+    ]
+  },
+  {
+    "code": "USSH_HCM",
+    "name": "Trường Đại học Khoa học Xã hội và Nhân văn – ĐHQG TP.HCM (USSH)",
+    "short_name": "ĐH KHXH&NV TP.HCM",
+    "address": "10-12 Đinh Tiên Hoàng, P. Bến Nghé, Quận 1, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/ussh_hcm.svg",
+    "icon": "./assets/unis/ussh_hcm.svg",
+    "badge": "Top 1 KHXH & Nhân văn Phía Nam",
+    "color": "rose",
+    "website": "https://hcmussh.edu.vn",
+    "hotline": "028.3829.3828",
+    "keywords": [
+      "nhân văn tphcm",
+      "ussh hcm",
+      "khxh&nv tphcm",
+      "nhân văn sài gòn",
+      "nhan van tphcm"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "HCMUS",
+    "name": "Trường Đại học Khoa học Tự nhiên – ĐHQG TP.HCM (HCMUS)",
+    "short_name": "ĐH KHTN TP.HCM",
+    "address": "227 Nguyễn Văn Cừ, Phường 4, Quận 5, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/hcmus.svg",
+    "icon": "./assets/unis/hcmus.svg",
+    "badge": "Top 1 Khoa học Tự nhiên Phía Nam",
+    "color": "blue",
+    "website": "https://hcmus.edu.vn",
+    "hotline": "028.6288.4499",
+    "keywords": [
+      "khoa học tự nhiên tphcm",
+      "hcmus",
+      "khtn tphcm",
+      "tự nhiên sài gòn",
+      "khoa hoc tu nhien tphcm"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "UEL",
+    "name": "Trường Đại học Kinh tế - Luật – ĐHQG TP.HCM (UEL)",
+    "short_name": "Kinh tế - Luật (UEL)",
+    "address": "669 Quốc lộ 1, Khu phố 3, P. Linh Xuân, TP. Thủ Đức, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/uel.png",
+    "icon": "./assets/unis/uel.png",
+    "badge": "Top Kinh tế, Tài chính & Luật Phía Nam",
+    "color": "indigo",
+    "website": "https://uel.edu.vn",
+    "hotline": "028.3724.4555",
+    "keywords": [
+      "kinh tế luật",
+      "uel",
+      "kinh tế luật tphcm",
+      "đh kinh tế luật",
+      "kinh te luat"
+    ],
+    "majors": [
+      {
+        "name": "Kinh tế Quốc tế",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 27.1,
+        "riasec": "ECI"
+      },
+      {
+        "name": "Tài chính - Ngân hàng",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.8,
+        "riasec": "CEI"
+      },
+      {
+        "name": "Marketing Số",
+        "blocks": [
+          "A01",
+          "D01"
+        ],
+        "cutoff": 26.2,
+        "riasec": "EAS"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.4,
+        "riasec": "ESC"
+      }
+    ]
+  },
+  {
+    "code": "IU",
+    "name": "Trường Đại học Quốc tế – ĐHQG TP.HCM (HCMIU)",
+    "short_name": "ĐH Quốc tế (IU)",
+    "address": "Khu phố 6, P. Linh Trung, TP. Thủ Đức, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/iu.svg",
+    "icon": "./assets/unis/iu.svg",
+    "badge": "Đại học Công lập Giảng dạy 100% Tiếng Anh",
+    "color": "teal",
+    "website": "https://hcmiu.edu.vn",
+    "hotline": "028.3724.4270",
+    "keywords": [
+      "đại học quốc tế",
+      "iu",
+      "hcmiu",
+      "quốc tế đhqg tphcm",
+      "dai hoc quoc te"
+    ],
+    "majors": [
+      {
+        "name": "Y khoa",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 27.8,
+        "riasec": "ISR"
+      },
+      {
+        "name": "Dược học",
+        "blocks": [
+          "A00",
+          "B00"
+        ],
+        "cutoff": 25.5,
+        "riasec": "ICR"
+      },
+      {
+        "name": "Kỹ thuật Xét nghiệm Y học",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 24.1,
+        "riasec": "IRC"
+      }
+    ]
+  },
+  {
+    "code": "AJC",
+    "name": "Học viện Báo chí và Tuyên truyền (AJC)",
+    "short_name": "HV Báo chí & Tuyên truyền",
+    "address": "36 Xuân Thủy, P. Dịch Vọng Hậu, Q. Cầu Giấy, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/ajc.gif",
+    "icon": "./assets/unis/ajc.gif",
+    "badge": "Top 1 Báo chí, Truyền thông & Báo ảnh",
+    "color": "red",
+    "website": "https://ajc.hcma.vn",
+    "hotline": "024.3754.6963",
+    "keywords": [
+      "báo chí tuyên truyền",
+      "ajc",
+      "học viện báo chí",
+      "báo chí",
+      "bao chi tuyen truyen"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "DAV",
+    "name": "Học viện Ngoại giao Việt Nam (DAV)",
+    "short_name": "Học viện Ngoại giao",
+    "address": "69 Chùa Láng, P. Láng Thượng, Q. Đống Đa, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/dav.png",
+    "icon": "./assets/unis/dav.png",
+    "badge": "Top 1 Ngoại giao & Quan hệ Quốc tế",
+    "color": "blue",
+    "website": "https://dav.edu.vn",
+    "hotline": "024.3834.4540",
+    "keywords": [
+      "học viện ngoại giao",
+      "dav",
+      "ngoại giao",
+      "hoc vien ngoai giao",
+      "ngoai giao viet nam"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "HAUI",
+    "name": "Trường Đại học Công nghiệp Hà Nội (HaUI)",
+    "short_name": "ĐH Công nghiệp Hà Nội",
+    "address": "298 Cầu Diễn, P. Minh Khai, Q. Bắc Từ Liêm, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/haui.png",
+    "icon": "./assets/unis/haui.png",
+    "badge": "Kỹ thuật, Cơ khí & Công nghệ Ứng dụng",
+    "color": "orange",
+    "website": "https://haui.edu.vn",
+    "hotline": "024.3765.5121",
+    "keywords": [
+      "công nghiệp hà nội",
+      "haui",
+      "đh công nghiệp hà nội",
+      "cong nghiep ha noi"
+    ],
+    "majors": [
+      {
+        "name": "Khoa học Máy tính & AI",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 26.8,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Phần mềm",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.6,
+        "riasec": "ICR"
+      },
+      {
+        "name": "An toàn Thông tin",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.1,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Điều khiển & Tự động hóa",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.9,
+        "riasec": "RIC"
+      }
+    ]
+  },
+  {
+    "code": "IUH",
+    "name": "Trường Đại học Công nghiệp TP.HCM (IUH)",
+    "short_name": "ĐH Công nghiệp TP.HCM",
+    "address": "12 Nguyễn Văn Bảo, Phường 4, Q. Gò Vấp, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/iuh.png",
+    "icon": "./assets/unis/iuh.png",
+    "badge": "Top Kỹ thuật & Thực hành Ứng dụng Phía Nam",
+    "color": "amber",
+    "website": "https://iuh.edu.vn",
+    "hotline": "028.3894.0390",
+    "keywords": [
+      "công nghiệp tphcm",
+      "iuh",
+      "đh công nghiệp tphcm",
+      "cong nghiep tphcm"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "HUTECH",
+    "name": "Trường Đại học Công nghệ TP.HCM (HUTECH)",
+    "short_name": "Đại học HUTECH",
+    "address": "475A Điện Biên Phủ, Phường 25, Q. Bình Thạnh, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/hutech.png",
+    "icon": "./assets/unis/hutech.png",
+    "badge": "Đại học Đa ngành Ứng dụng & Năng động",
+    "color": "yellow",
+    "website": "https://hutech.edu.vn",
+    "hotline": "028.5445.7777",
+    "keywords": [
+      "hutech",
+      "công nghệ tphcm",
+      "đại học hutech",
+      "hutech sài gòn"
+    ],
+    "majors": [
+      {
+        "name": "Khoa học Máy tính & AI",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 26.8,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Phần mềm",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.6,
+        "riasec": "ICR"
+      },
+      {
+        "name": "An toàn Thông tin",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.1,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Điều khiển & Tự động hóa",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.9,
+        "riasec": "RIC"
+      }
+    ]
+  },
+  {
+    "code": "VLU",
+    "name": "Trường Đại học Văn Lang (VLU)",
+    "short_name": "Đại học Văn Lang",
+    "address": "69/68 Đặng Thùy Trâm, Phường 13, Q. Bình Thạnh, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/vlu.png",
+    "icon": "./assets/unis/vlu.png",
+    "badge": "Đa ngành, Thiết kế & Mỹ thuật Sáng tạo",
+    "color": "red",
+    "website": "https://vanlanguni.edu.vn",
+    "hotline": "028.7105.9999",
+    "keywords": [
+      "văn lang",
+      "vlu",
+      "đại học văn lang",
+      "van lang"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "OU",
+    "name": "Trường Đại học Mở TP.HCM (HCMCOU)",
+    "short_name": "Đại học Mở TP.HCM",
+    "address": "97 Võ Văn Tần, Phường 6, Quận 3, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/ou.png",
+    "icon": "./assets/unis/ou.png",
+    "badge": "Kinh tế & Xã hội Đa phương thức",
+    "color": "blue",
+    "website": "https://ou.edu.vn",
+    "hotline": "028.3930.0072",
+    "keywords": [
+      "đại học mở",
+      "ou",
+      "mở tphcm",
+      "hcmcou",
+      "dai hoc mo"
+    ],
+    "majors": [
+      {
+        "name": "Kinh tế Quốc tế",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 27.1,
+        "riasec": "ECI"
+      },
+      {
+        "name": "Tài chính - Ngân hàng",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.8,
+        "riasec": "CEI"
+      },
+      {
+        "name": "Marketing Số",
+        "blocks": [
+          "A01",
+          "D01"
+        ],
+        "cutoff": 26.2,
+        "riasec": "EAS"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.4,
+        "riasec": "ESC"
+      }
+    ]
+  },
+  {
+    "code": "VNUA",
+    "name": "Học viện Nông nghiệp Việt Nam (VNUA)",
+    "short_name": "HV Nông nghiệp VN",
+    "address": "Thị trấn Trâu Quỳ, Huyện Gia Lâm, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/vnua.png",
+    "icon": "./assets/unis/vnua.png",
+    "badge": "Top 1 Nông nghiệp Công nghệ cao & Thú y",
+    "color": "emerald",
+    "website": "https://vnua.edu.vn",
+    "hotline": "024.6261.7586",
+    "keywords": [
+      "học viện nông nghiệp",
+      "vnua",
+      "nông nghiệp hà nội",
+      "nông nghiệp 1",
+      "hoc vien nong nghiep"
+    ],
+    "majors": [
+      {
+        "name": "Khoa học Máy tính & AI",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 26.8,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Phần mềm",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 25.6,
+        "riasec": "ICR"
+      },
+      {
+        "name": "An toàn Thông tin",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.1,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Kỹ thuật Điều khiển & Tự động hóa",
+        "blocks": [
+          "A00",
+          "A01"
+        ],
+        "cutoff": 25.9,
+        "riasec": "RIC"
+      }
+    ]
+  },
+  {
+    "code": "TNU",
+    "name": "Đại học Thái Nguyên (TNU) – Đại học Vùng Trọng điểm",
+    "short_name": "Đại học Thái Nguyên",
+    "address": "Phường Tân Thịnh, TP. Thái Nguyên, Tỉnh Thái Nguyên",
+    "region": "Miền Bắc",
+    "location": "thai_nguyen",
+    "logo": "./assets/unis/tnu.svg",
+    "icon": "./assets/unis/tnu.svg",
+    "badge": "Đại học Trọng điểm Trung du & Miền núi Bắc Bộ",
+    "color": "teal",
+    "website": "https://tnu.edu.vn",
+    "hotline": "0208.3855.657",
+    "keywords": [
+      "đại học thái nguyên",
+      "tnu",
+      "đh thái nguyên",
+      "thai nguyen"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "HAC",
+    "name": "Học viện Âm nhạc Huế",
+    "short_name": "HV Âm nhạc Huế",
+    "address": "Số 1 Lê Lợi, P. Vĩnh Ninh, TP. Huế, Tỉnh Thừa Thiên Huế",
+    "region": "Miền Trung",
+    "location": "hue",
+    "logo": "./assets/unis/uni_music.svg",
+    "icon": "./assets/unis/uni_music.svg",
+    "badge": "Cái nôi Đào tạo Âm nhạc & Di sản Miền Trung",
+    "color": "rose",
+    "website": "http://hocvienamnhachue.edu.vn",
+    "hotline": "0234.3822.404",
+    "keywords": [
+      "học viện âm nhạc huế",
+      "nhạc viện huế",
+      "hac",
+      "am nhac hue",
+      "hoc vien am nhac hue",
+      "vhac"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "MTA",
+    "name": "Học viện Kỹ thuật Quân sự (MTA) – Bộ Quốc Phòng",
+    "short_name": "HV Kỹ thuật Quân sự",
+    "address": "236 Hoàng Quốc Việt, P. Cổ Nhuế 1, Q. Bắc Từ Liêm, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/uni_military.svg",
+    "icon": "./assets/unis/uni_military.svg",
+    "badge": "Top 1 Đại học Kỹ thuật Trọng điểm Quân sự",
+    "color": "red",
+    "website": "https://mta.edu.vn",
+    "hotline": "069.515.200",
+    "keywords": [
+      "học viện kỹ thuật quân sự",
+      "mta",
+      "kỹ thuật quân sự",
+      "hoc vien ky thuat quan su",
+      "đại học quân sự",
+      "quan su"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "YQH",
+    "name": "Học viện Quân Y – Bộ Quốc Phòng",
+    "short_name": "Học viện Quân Y",
+    "address": "Số 160 Phùng Hưng, P. Phúc La, Q. Hà Đông, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/uni_military.svg",
+    "icon": "./assets/unis/uni_military.svg",
+    "badge": "Trung tâm Y học Quân sự & Bác sĩ Hàng đầu",
+    "color": "red",
+    "website": "http://hocvienquany.vn",
+    "hotline": "069.566.200",
+    "keywords": [
+      "học viện quân y",
+      "hvqy",
+      "yqh",
+      "y quân đội",
+      "quân y",
+      "quan y",
+      "hoc vien quan y"
+    ],
+    "majors": [
+      {
+        "name": "Y khoa",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 27.8,
+        "riasec": "ISR"
+      },
+      {
+        "name": "Dược học",
+        "blocks": [
+          "A00",
+          "B00"
+        ],
+        "cutoff": 25.5,
+        "riasec": "ICR"
+      },
+      {
+        "name": "Kỹ thuật Xét nghiệm Y học",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 24.1,
+        "riasec": "IRC"
+      }
+    ]
+  },
+  {
+    "code": "T01",
+    "name": "Học viện An ninh Nhân dân (ANND) – Bộ Công An",
+    "short_name": "HV An ninh Nhân dân",
+    "address": "125 Trần Phú, P. Văn Quán, Q. Hà Đông, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/uni_police.svg",
+    "icon": "./assets/unis/uni_police.svg",
+    "badge": "Cái nôi Đào tạo Lực lượng An ninh Trọng điểm",
+    "color": "amber",
+    "website": "https://hvannd.edu.vn",
+    "hotline": "069.234.5555",
+    "keywords": [
+      "học viện an ninh",
+      "t01",
+      "an ninh nhân dân",
+      "annd",
+      "an ninh",
+      "hoc vien an ninh"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "T02",
+    "name": "Học viện Cảnh sát Nhân dân (CSND) – Bộ Công An",
+    "short_name": "HV Cảnh sát Nhân dân",
+    "address": "P. Cổ Nhuế 2, Q. Bắc Từ Liêm, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/uni_police.svg",
+    "icon": "./assets/unis/uni_police.svg",
+    "badge": "Trung tâm Đào tạo Cảnh sát Quốc gia",
+    "color": "amber",
+    "website": "https://hvcsnd.edu.vn",
+    "hotline": "069.234.3333",
+    "keywords": [
+      "học viện cảnh sát",
+      "t02",
+      "cảnh sát nhân dân",
+      "csnd",
+      "cảnh sát",
+      "hoc vien canh sat"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "LA1",
+    "name": "Trường Sĩ quan Lục quân 1 (ĐH Trần Quốc Tuấn) – Bộ Quốc Phòng",
+    "short_name": "Sĩ quan Lục quân 1",
+    "address": "Xã Cổ Đông, Thị xã Sơn Tây, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/uni_military.svg",
+    "icon": "./assets/unis/uni_military.svg",
+    "badge": "Trường Sĩ quan Quân đội Anh hùng",
+    "color": "red",
+    "website": "http://sqlq1.edu.vn",
+    "hotline": "069.593.111",
+    "keywords": [
+      "sĩ quan lục quân 1",
+      "lục quân 1",
+      "la1",
+      "trần quốc tuấn",
+      "si quan luc quan",
+      "sĩ quan lục quân",
+      "luc quan 1"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "T04",
+    "name": "Trường Đại học An ninh Nhân dân (Phía Nam) – Bộ Công An",
+    "short_name": "ĐH An ninh Nhân dân",
+    "address": "Km9 Xa lộ Hà Nội, P. Linh Trung, TP. Thủ Đức, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/uni_police.svg",
+    "icon": "./assets/unis/uni_police.svg",
+    "badge": "Cơ sở Đào tạo An ninh Nhân dân Phía Nam",
+    "color": "amber",
+    "website": "https://dhannd.edu.vn",
+    "hotline": "069.345.6789",
+    "keywords": [
+      "đại học an ninh nhân dân",
+      "đh an ninh",
+      "t04",
+      "an ninh phía nam",
+      "an ninh tphcm",
+      "ans"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "T05",
+    "name": "Trường Đại học Cảnh sát Nhân dân (Phía Nam) – Bộ Công An",
+    "short_name": "ĐH Cảnh sát Nhân dân",
+    "address": "179 Kha Vạn Cân, P. Linh Tây, TP. Thủ Đức, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/uni_police.svg",
+    "icon": "./assets/unis/uni_police.svg",
+    "badge": "Cơ sở Đào tạo Cảnh sát Nhân dân Phía Nam",
+    "color": "amber",
+    "website": "https://dhcsnd.edu.vn",
+    "hotline": "069.345.1111",
+    "keywords": [
+      "đại học cảnh sát nhân dân",
+      "đh cảnh sát",
+      "t05",
+      "cảnh sát phía nam",
+      "cảnh sát tphcm",
+      "css"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "VNAM",
+    "name": "Học viện Âm nhạc Quốc gia Việt Nam (Hà Nội)",
+    "short_name": "HV Âm nhạc Quốc gia",
+    "address": "77 Hào Nam, P. Ô Chợ Dừa, Q. Đống Đa, TP. Hà Nội",
+    "region": "Miền Bắc",
+    "location": "ha_noi",
+    "logo": "./assets/unis/uni_music.svg",
+    "icon": "./assets/unis/uni_music.svg",
+    "badge": "Cái nôi Đào tạo Âm nhạc Đỉnh cao Việt Nam",
+    "color": "rose",
+    "website": "http://vnam.edu.vn",
+    "hotline": "024.3851.4969",
+    "keywords": [
+      "học viện âm nhạc quốc gia",
+      "nhạc viện hà nội",
+      "vnam",
+      "âm nhạc quốc gia",
+      "am nhac quoc gia"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "HCMCONS",
+    "name": "Nhạc viện TP. Hồ Chí Minh",
+    "short_name": "Nhạc viện TP.HCM",
+    "address": "112 Nguyễn Du, P. Bến Thành, Quận 1, TP. Hồ Chí Minh",
+    "region": "Miền Nam",
+    "location": "tphcm",
+    "logo": "./assets/unis/uni_music.svg",
+    "icon": "./assets/unis/uni_music.svg",
+    "badge": "Trung tâm Đào tạo Âm nhạc Hàng đầu Phía Nam",
+    "color": "rose",
+    "website": "http://hcmcons.vn",
+    "hotline": "028.3822.5841",
+    "keywords": [
+      "nhạc viện tphcm",
+      "nhạc viện tp hồ chí minh",
+      "nhạc viện sài gòn",
+      "hcmcons",
+      "nhac vien tphcm"
+    ],
+    "majors": [
+      {
+        "name": "Công nghệ Thông tin",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 24.4,
+        "riasec": "IRC"
+      },
+      {
+        "name": "Quản trị Kinh doanh",
+        "blocks": [
+          "A00",
+          "A01",
+          "D01"
+        ],
+        "cutoff": 23.6,
+        "riasec": "ESC"
+      },
+      {
+        "name": "Ngôn ngữ Anh",
+        "blocks": [
+          "D01"
+        ],
+        "cutoff": 24.0,
+        "riasec": "SAE"
+      }
+    ]
+  },
+  {
+    "code": "DHY",
+    "name": "Trường Đại học Y - Dược, Đại học Huế",
+    "short_name": "Đại học Y Dược Huế",
+    "address": "06 Ngô Quyền, P. Vĩnh Ninh, TP. Huế, Tỉnh Thừa Thiên Huế",
+    "region": "Miền Trung",
+    "location": "hue",
+    "logo": "./assets/unis/uni_med.svg",
+    "icon": "./assets/unis/uni_med.svg",
+    "badge": "Trung tâm Đào tạo Y Dược Trọng điểm Miền Trung",
+    "color": "teal",
+    "website": "https://huemed-univ.edu.vn",
+    "hotline": "0234.3822.173",
+    "keywords": [
+      "đại học y huế",
+      "y huế",
+      "y dược huế",
+      "đại học y dược huế",
+      "dhy",
+      "y hue",
+      "dai hoc y hue",
+      "dai hoc y duoc hue",
+      "y he",
+      "đại học y hế",
+      "dh y hue"
+    ],
+    "majors": [
+      {
+        "name": "Y khoa",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 27.8,
+        "riasec": "ISR"
+      },
+      {
+        "name": "Dược học",
+        "blocks": [
+          "A00",
+          "B00"
+        ],
+        "cutoff": 25.5,
+        "riasec": "ICR"
+      },
+      {
+        "name": "Kỹ thuật Xét nghiệm Y học",
+        "blocks": [
+          "B00"
+        ],
+        "cutoff": 24.1,
+        "riasec": "IRC"
+      }
+    ]
+  }
+]

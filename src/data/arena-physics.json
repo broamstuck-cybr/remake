@@ -1,0 +1,1602 @@
+[
+  {
+    "id": 109,
+    "grade": 10,
+    "level": 1,
+    "topic": "Vật lý 10 - Trọng lực",
+    "question": "Trọng lực tác dụng lên một vật có khối lượng m ở gần mặt đất có độ lớn được tính bởi:",
+    "options": {
+      "A": "P = m / g",
+      "B": "P = m·g",
+      "C": "P = m·g²",
+      "D": "P = 0.5·m·g"
+    },
+    "answer": "B",
+    "explanation": "Trọng lực P = m·g là lực hút của Trái Đất tác dụng lên vật, hướng thẳng đứng về phía tâm Trái Đất.",
+    "newton_hint": "Độ lớn trọng lực chính là trọng lượng của vật, lấy khối lượng nhân gia tốc trọng trường g."
+  },
+  {
+    "id": 105,
+    "grade": 10,
+    "level": 1,
+    "topic": "Vật lý 10 - Động lượng",
+    "question": "Vectơ động lượng p của một vật có khối lượng m chuyển động với vận tốc v được tính theo công thức:",
+    "options": {
+      "A": "p = m·v²",
+      "B": "p = m·v",
+      "C": "p = 0.5·m·v²",
+      "D": "p = m / v"
+    },
+    "answer": "B",
+    "explanation": "Vectơ động lượng bằng tích khối lượng m và vectơ vận tốc v: p = m·v, có đơn vị là kg·m/s.",
+    "newton_hint": "Động lượng tỉ lệ bậc nhất với vận tốc, phân biệt với động năng là bậc hai v²."
+  },
+  {
+    "id": 110,
+    "grade": 10,
+    "level": 1,
+    "topic": "Vật lý 10 - Biến dạng đàn hồi",
+    "question": "Trong giới hạn đàn hồi của lò xo, độ lớn của lực đàn hồi tuân theo định luật nào?",
+    "options": {
+      "A": "Định luật Newton I",
+      "B": "Định luật Hooke (Húc)",
+      "C": "Định luật Pascal",
+      "D": "Định luật Bernoulli"
+    },
+    "answer": "B",
+    "explanation": "Định luật Hooke: Fdh = k·|Δl|, lực đàn hồi tỉ lệ thuận với độ biến dạng của lò xo.",
+    "newton_hint": "Nhà bác học Robert Hooke cùng thời với tôi đã phát minh ra định luật kéo dãn lò xo này."
+  },
+  {
+    "id": 111,
+    "grade": 10,
+    "level": 1,
+    "topic": "Vật lý 10 - Đơn vị công",
+    "question": "Trong hệ SI, công cơ học có đơn vị là Joule (J). 1 Joule tương đương với:",
+    "options": {
+      "A": "1 N·m",
+      "B": "1 N/m",
+      "C": "1 N·s",
+      "D": "1 W/s"
+    },
+    "answer": "A",
+    "explanation": "Vì công A = F·s nên 1 J = 1 N · 1 m = 1 N·m = 1 kg·m²/s².",
+    "newton_hint": "Lực 1 Newton tác dụng làm vật dịch chuyển quãng đường 1 mét theo phương của lực sẽ sinh công 1 Joule."
+  },
+  {
+    "id": 117,
+    "grade": 10,
+    "level": 2,
+    "topic": "Vật lý 10 - Ma sát trượt",
+    "question": "Độ lớn lực ma sát trượt tác dụng lên vật đang trượt trên mặt sàn ngang KHÔNG phụ thuộc vào:",
+    "options": {
+      "A": "Áp lực N lên mặt sàn",
+      "B": "Bản chất bề mặt tiếp xúc",
+      "C": "Diện tích bề mặt tiếp xúc",
+      "D": "Tình trạng nhẵn hay ráp của bề mặt"
+    },
+    "answer": "C",
+    "explanation": "Công thức Fms = µ·N. Lực ma sát trượt không phụ thuộc vào diện tích tiếp xúc giữa hai vật.",
+    "newton_hint": "Đặt viên gạch nằm ngang hay dựng đứng viên gạch lên để kéo thì lực ma sát trượt vẫn như nhau."
+  },
+  {
+    "id": 112,
+    "grade": 10,
+    "level": 2,
+    "topic": "Vật lý 10 - Định luật Newton III",
+    "question": "Theo định luật III Newton, hai lực trực đối trong tương tác có đặc điểm:",
+    "options": {
+      "A": "Cùng đặt lên một vật và triệt tiêu nhau",
+      "B": "Cùng phương, cùng chiều, cùng độ lớn",
+      "C": "Cùng phương, ngược chiều, cùng độ lớn và đặt lên hai vật khác nhau",
+      "D": "Xuất hiện trước sau độc lập"
+    },
+    "answer": "C",
+    "explanation": "Hai lực trực đối xuất hiện đồng thời thành cặp tác dụng - phản lực, ngược chiều, cùng độ lớn và đặt vào 2 vật khác nhau nên không triệt tiêu.",
+    "newton_hint": "Khi bạn tựa lưng vào tường, tường đẩy lại bạn một lực đúng bằng lực bạn tựa vào nó."
+  },
+  {
+    "id": 121,
+    "grade": 10,
+    "level": 2,
+    "topic": "Vật lý 10 - Định luật Newton II",
+    "question": "Một lực F = 15 N tác dụng vào một vật khối lượng m = 3 kg đang đứng yên. Gia tốc vật thu được là:",
+    "options": {
+      "A": "45 m/s²",
+      "B": "5 m/s²",
+      "C": "0.2 m/s²",
+      "D": "12 m/s²"
+    },
+    "answer": "B",
+    "explanation": "Theo định luật II Newton: a = F / m = 15 / 3 = 5 m/s².",
+    "newton_hint": "Gia tốc bằng lực chia cho khối lượng: 15 chia cho 3 ra 5 m/s²."
+  },
+  {
+    "id": 113,
+    "grade": 10,
+    "level": 2,
+    "topic": "Vật lý 10 - Cơ năng bảo toàn",
+    "question": "Một vật thả rơi tự do từ độ cao h. Tại vị trí động năng bằng 3 lần thế năng, độ cao của vật là:",
+    "options": {
+      "A": "h / 4",
+      "B": "h / 3",
+      "C": "h / 2",
+      "D": "3h / 4"
+    },
+    "answer": "A",
+    "explanation": "Cơ năng W = Wd + Wt = 4Wt => mgh = 4mgh' => h' = h / 4.",
+    "newton_hint": "Cơ năng chia 4 phần (3 phần động năng + 1 phần thế năng), vậy độ cao chỉ còn 1/4."
+  },
+  {
+    "id": 132,
+    "grade": 10,
+    "level": 3,
+    "topic": "Vật lý 10 - Tốc độ vũ trụ cấp 1",
+    "question": "Tốc độ vũ trụ cấp 1 (để vệ tinh nhân tạo bay theo quỹ đạo tròn sát mặt Trái Đất) có giá trị xấp xỉ:",
+    "options": {
+      "A": "7.9 km/s",
+      "B": "11.2 km/s",
+      "C": "16.7 km/s",
+      "D": "3.1 km/s"
+    },
+    "answer": "A",
+    "explanation": "Tốc độ vũ trụ cấp I: v1 = √(g·R) = √(9.8 · 6400000) ≈ 7.9 km/s. (11.2 km/s là cấp II thoát khỏi Trái Đất).",
+    "newton_hint": "Vận tốc xấp xỉ 7.9 km mỗi giây, nếu đạt 11.2 km/s nó sẽ bay thẳng vào hệ mặt trời."
+  },
+  {
+    "id": 126,
+    "grade": 10,
+    "level": 3,
+    "topic": "Vật lý 10 - Va chạm mềm",
+    "question": "Một viên đạn khối lượng m bay ngang với tốc độ v cắm chặt vào một bao cát khối lượng M đang treo yên. Tốc độ của hệ ngay sau va chạm là:",
+    "options": {
+      "A": "V = m·v / (M + m)",
+      "B": "V = M·v / (M + m)",
+      "C": "V = v / 2",
+      "D": "V = (M + m)·v / m"
+    },
+    "answer": "A",
+    "explanation": "Bảo toàn động lượng va chạm mềm: m·v = (M + m)·V => V = m·v / (M + m).",
+    "newton_hint": "Tổng khối lượng sau va chạm là (M + m), động lượng ban đầu dồn hết vào khối dính liền này."
+  },
+  {
+    "id": 103,
+    "grade": 10,
+    "level": 1,
+    "topic": "Vật lý 10 - Rơi tự do",
+    "question": "Chuyển động rơi tự do của một vật trong trọng trường là chuyển động gì?",
+    "options": {
+      "A": "Thẳng đều",
+      "B": "Thẳng chậm dần đều",
+      "C": "Thẳng nhanh dần đều",
+      "D": "Biến đổi không đều"
+    },
+    "answer": "C",
+    "explanation": "Rơi tự do chỉ chịu tác dụng của trọng lực với gia tốc rơi tự do g không đổi, vận tốc tăng đều v = gt.",
+    "newton_hint": "Khi quả táo rụng từ cành cây xuống đất, nó rơi ngày một nhanh hơn theo phương thẳng đứng."
+  },
+  {
+    "id": 107,
+    "grade": 10,
+    "level": 1,
+    "topic": "Vật lý 10 - Động năng",
+    "question": "Nếu vận tốc của vật tăng lên 2 lần trong khi khối lượng không đổi thì động năng của vật sẽ:",
+    "options": {
+      "A": "Tăng 2 lần",
+      "B": "Tăng 4 lần",
+      "C": "Giảm 2 lần",
+      "D": "Không đổi"
+    },
+    "answer": "B",
+    "explanation": "Động năng Wd = 0.5·m·v² tỉ lệ với bình phương vận tốc nên v tăng 2 thì Wd tăng 2² = 4 lần.",
+    "newton_hint": "Vận tốc tăng gấp đôi thì năng lượng chuyển động tăng gấp 4 lần vì có số mũ 2."
+  },
+  {
+    "id": 104,
+    "grade": 10,
+    "level": 1,
+    "topic": "Vật lý 10 - Công cơ học",
+    "question": "Lực F thực hiện công dương (công phát động) khi góc hợp bởi hướng của lực và hướng chuyển dời α thỏa mãn:",
+    "options": {
+      "A": "α = 90°",
+      "B": "0° ≤ α < 90° (góc nhọn)",
+      "C": "90° < α ≤ 180° (góc tù)",
+      "D": "α = 180°"
+    },
+    "answer": "B",
+    "explanation": "Công A = F·s·cos(α). Khi góc α nhọn thì cos(α) > 0 nên công A > 0 sinh công phát động.",
+    "newton_hint": "Nếu lực cùng chiều hoặc hợp góc nhọn với hướng chuyển động thì nó sẽ tiếp thêm năng lượng cho vật."
+  },
+  {
+    "id": 106,
+    "grade": 10,
+    "level": 1,
+    "topic": "Vật lý 10 - Chuyển động tròn",
+    "question": "Trong chuyển động tròn đều, vectơ gia tốc hướng tâm có đặc điểm nào?",
+    "options": {
+      "A": "Cùng hướng vận tốc",
+      "B": "Ngược hướng vận tốc",
+      "C": "Vuông góc quỹ đạo và hướng vào tâm",
+      "D": "Tiếp tuyến đường tròn"
+    },
+    "answer": "C",
+    "explanation": "Gia tốc hướng tâm an = v²/R luôn vuông góc với vận tốc và hướng thẳng vào tâm để đổi hướng chuyển động.",
+    "newton_hint": "Từ 'hướng tâm' mang nghĩa vector luôn nhắm thẳng vào tâm quỹ đạo quay."
+  },
+  {
+    "id": 108,
+    "grade": 10,
+    "level": 1,
+    "topic": "Vật lý 10 - Công suất",
+    "question": "Công suất P là đại lượng đặc trưng cho:",
+    "options": {
+      "A": "Khả năng thực hiện công nhiều hay ít",
+      "B": "Tốc độ thực hiện công trong một đơn vị thời gian",
+      "C": "Năng lượng tích lũy của vật",
+      "D": "Lực tác dụng mạnh hay yếu"
+    },
+    "answer": "B",
+    "explanation": "Công suất P = A / t đặc trưng cho tốc độ sinh công nhanh hay chậm của lực trong một đơn vị thời gian (Watt = J/s).",
+    "newton_hint": "Động cơ công suất lớn nghĩa là làm xong cùng một khối lượng công việc trong thời gian ngắn hơn."
+  },
+  {
+    "id": 102,
+    "grade": 10,
+    "level": 1,
+    "topic": "Vật lý 10 - Quán tính",
+    "question": "Đại lượng vật lý nào sau đây đặc trưng cho mức độ quán tính của một vật thể?",
+    "options": {
+      "A": "Trọng lượng",
+      "B": "Khối lượng",
+      "C": "Thể tích",
+      "D": "Vận tốc"
+    },
+    "answer": "B",
+    "explanation": "Khối lượng là đại lượng vô hướng đặc trưng cho mức quán tính của vật; vật có khối lượng càng lớn thì càng khó thay đổi vận tốc.",
+    "newton_hint": "Vật càng nặng (khối lượng càng lớn) thì bạn càng tốn nhiều lực để đẩy hoặc hãm chuyển động của nó."
+  },
+  {
+    "id": 118,
+    "grade": 10,
+    "level": 2,
+    "topic": "Vật lý 10 - Va chạm đàn hồi",
+    "question": "Trong một va chạm hoàn toàn đàn hồi giữa hai vật, đại lượng nào được bảo toàn?",
+    "options": {
+      "A": "Chỉ có động lượng",
+      "B": "Chỉ có động năng",
+      "C": "Cả tổng động lượng và tổng động năng",
+      "D": "Không đại lượng nào bảo toàn"
+    },
+    "answer": "C",
+    "explanation": "Va chạm đàn hồi bảo toàn cả động lượng và động năng toàn phần (không bị tổn hao thành nhiệt lượng hay biến dạng dẻo).",
+    "newton_hint": "Hai viên bi thép bi-a va vào nhau rồi nảy bật ra bảo toàn nguyên vẹn động năng."
+  },
+  {
+    "id": 119,
+    "grade": 10,
+    "level": 2,
+    "topic": "Vật lý 10 - Thế năng đàn hồi",
+    "question": "Thế năng đàn hồi của lò xo có độ cứng k khi bị biến dạng một đoạn Δl được tính bằng:",
+    "options": {
+      "A": "Wt = k·Δl",
+      "B": "Wt = 0.5·k·(Δl)²",
+      "C": "Wt = 0.5·k²·Δl",
+      "D": "Wt = k·(Δl)²"
+    },
+    "answer": "B",
+    "explanation": "Thế năng đàn hồi tích lũy trong lò xo: Wt = 0.5·k·(Δl)² (đơn vị Joule).",
+    "newton_hint": "Công thức thế năng đàn hồi có dạng tương tự động năng: một nửa k nhân bình phương độ biến dạng."
+  },
+  {
+    "id": 114,
+    "grade": 10,
+    "level": 2,
+    "topic": "Vật lý 10 - Cân bằng mômen",
+    "question": "Điều kiện cân bằng của một vật có trục quay cố định là:",
+    "options": {
+      "A": "Tổng lực tác dụng bằng 0",
+      "B": "Tổng mômen lực làm quay theo chiều kim đồng hồ bằng tổng mômen ngược chiều",
+      "C": "Mômen lực lớn nhất bằng 0",
+      "D": "Vật không chịu lực nào"
+    },
+    "answer": "B",
+    "explanation": "Quy tắc mômen: Σ M(thuận) = Σ M(ngược) quanh cùng một trục quay.",
+    "newton_hint": "Bập bênh muốn thăng bằng thì tích lực nhân cánh tay đòn 2 bên phải cân xứng nhau."
+  },
+  {
+    "id": 120,
+    "grade": 10,
+    "level": 2,
+    "topic": "Vật lý 10 - Chuyển động biến đổi đều",
+    "question": "Một ô tô đang chạy 20 m/s thì hãm phanh chuyển động chậm dần đều với gia tốc a = -2 m/s². Quãng đường xe đi được đến khi dừng hẳn là:",
+    "options": {
+      "A": "100 m",
+      "B": "200 m",
+      "C": "50 m",
+      "D": "80 m"
+    },
+    "answer": "A",
+    "explanation": "Công thức liên hệ v² - v₀² = 2as => 0 - 20² = 2·(-2)·s => -400 = -4s => s = 100 m.",
+    "newton_hint": "Lấy bình phương vận tốc đầu 400 chia cho 2 lần gia tốc hãm (4) ta được 100 mét."
+  },
+  {
+    "id": 122,
+    "grade": 10,
+    "level": 2,
+    "topic": "Vật lý 10 - Quá trình đẳng áp",
+    "question": "Trong quá trình biến đổi đẳng áp của một lượng khí lí tưởng xác định, thể tích V và nhiệt độ tuyệt đối T liên hệ theo:",
+    "options": {
+      "A": "V tỉ lệ thuận với T (V/T = hằng số)",
+      "B": "V tỉ lệ nghịch với T",
+      "C": "V·T = hằng số",
+      "D": "V tỉ lệ với T²"
+    },
+    "answer": "A",
+    "explanation": "Định luật Charles (Sác-lơ): Ở áp suất không đổi, V1/T1 = V2/T2.",
+    "newton_hint": "Khi nung nóng một quả bóng bay đẳng áp thì thể tích quả bóng sẽ nở phồng to tỉ lệ thuận với nhiệt độ K."
+  },
+  {
+    "id": 115,
+    "grade": 10,
+    "level": 2,
+    "topic": "Vật lý 10 - Ném ngang",
+    "question": "Một vật ném ngang từ độ cao H với vận tốc ban đầu v₀. Bỏ qua sức cản không khí, thời gian chạm đất phụ thuộc vào:",
+    "options": {
+      "A": "Vận tốc ném v₀",
+      "B": "Khối lượng vật m",
+      "C": "Độ cao H và gia tốc g",
+      "D": "Góc ném"
+    },
+    "answer": "C",
+    "explanation": "Theo phương đứng vật rơi tự do y = 0.5·g·t² => t = √(2H/g), hoàn toàn độc lập với v₀.",
+    "newton_hint": "Chuyển động rơi thẳng đứng và chuyển động bay ngang diễn ra hoàn toàn độc lập."
+  },
+  {
+    "id": 125,
+    "grade": 10,
+    "level": 3,
+    "topic": "Vật lý 10 - Áp lực đỉnh cầu cong",
+    "question": "Một ô tô khối lượng m đi qua đỉnh một cầu vồng lên có bán kính cong R với tốc độ v. Áp lực của ô tô lên đỉnh cầu là:",
+    "options": {
+      "A": "N = m(g + v²/R)",
+      "B": "N = m(g - v²/R)",
+      "C": "N = m·g",
+      "D": "N = m·v²/R"
+    },
+    "answer": "B",
+    "explanation": "Tại đỉnh cầu: P - N = Fht = m·v²/R => N = m(g - v²/R). Áp lực nhỏ hơn trọng lượng.",
+    "newton_hint": "Khi xe bay qua gờ cầu vồng lên bạn thấy người mình nhẹ bẫng đi do trừ bớt lực hướng tâm."
+  },
+  {
+    "id": 133,
+    "grade": 10,
+    "level": 3,
+    "topic": "Vật lý 10 - Hiệu suất động cơ nhiệt",
+    "question": "Một động cơ nhiệt lí tưởng hoạt động giữa nguồn nóng T1 = 600 K và nguồn lạnh T2 = 300 K. Hiệu suất cực đại theo chu trình Carnot là:",
+    "options": {
+      "A": "75%",
+      "B": "50%",
+      "C": "33.3%",
+      "D": "60%"
+    },
+    "answer": "B",
+    "explanation": "Hiệu suất Carnot cực đại Hmax = (T1 - T2) / T1 = (600 - 300) / 600 = 300 / 600 = 0.5 = 50%.",
+    "newton_hint": "Định lý Carnot: Lấy độ chênh lệch nhiệt độ 300 chia cho nhiệt độ nguồn nóng 600 ra 50%."
+  },
+  {
+    "id": 123,
+    "grade": 10,
+    "level": 3,
+    "topic": "Vật lý 10 - Bảo toàn động lượng",
+    "question": "Một khẩu súng khối lượng M = 4 kg bắn viên đạn m = 20 g với vận tốc đầu nòng v = 600 m/s theo phương ngang. Vận tốc giật lùi của súng là:",
+    "options": {
+      "A": "3 m/s",
+      "B": "6 m/s",
+      "C": "1.5 m/s",
+      "D": "30 m/s"
+    },
+    "answer": "A",
+    "explanation": "Bảo toàn động lượng: M·V + m·v = 0 => V = -(0.02 · 600) / 4 = -3 m/s. Độ lớn vận tốc lùi là 3 m/s.",
+    "newton_hint": "Khối lượng súng nặng gấp 200 lần đạn nên vận tốc giật lùi sẽ nhỏ hơn 200 lần: 600 / 200 = 3 m/s."
+  },
+  {
+    "id": 129,
+    "grade": 10,
+    "level": 3,
+    "topic": "Vật lý 10 - Định luật vạn vật hấp dẫn",
+    "question": "Ở độ cao h bằng đúng bán kính Trái Đất (h = R), gia tốc trọng trường g' so với gia tốc tại mặt đất g₀ bằng:",
+    "options": {
+      "A": "g' = g₀ / 2",
+      "B": "g' = g₀ / 4",
+      "C": "g' = g₀ / √2",
+      "D": "g' = 2·g₀"
+    },
+    "answer": "B",
+    "explanation": "Gia tốc g = G·M / (R + h)². Khi h = R thì khoảng cách tới tâm Trái Đất tăng gấp 2 lần => gia tốc giảm 2² = 4 lần.",
+    "newton_hint": "Khoảng cách tới tâm tăng gấp đôi thì lực hút giảm 4 lần theo nghịch đảo bình phương khoảng cách!"
+  },
+  {
+    "id": 131,
+    "grade": 10,
+    "level": 3,
+    "topic": "Vật lý 10 - Phương trình trạng thái khí",
+    "question": "Một khối khí lí tưởng có áp suất 1 atm ở nhiệt độ 27°C. Nếu nén đẳng tích khối khí này để áp suất tăng lên 2 atm thì nhiệt độ của khí là:",
+    "options": {
+      "A": "54°C",
+      "B": "327°C",
+      "C": "600°C",
+      "D": "127°C"
+    },
+    "answer": "B",
+    "explanation": "Đẳng tích: p1/T1 = p2/T2. Với T1 = 27 + 273 = 300 K => T2 = (p2/p1)·T1 = 2 · 300 = 600 K. Đổi ra độ C: t2 = 600 - 273 = 327°C.",
+    "newton_hint": "Cần đổi sang nhiệt độ Kelvin trước khi tính: 300 K nhân đôi lên 600 K rồi trừ lại 273 ra 327°C."
+  },
+  {
+    "id": 124,
+    "grade": 10,
+    "level": 3,
+    "topic": "Vật lý 10 - Nguyên lý nhiệt động lực học",
+    "question": "Một khối khí nhận nhiệt lượng Q = 100 J và nở ra sinh công cơ học đẩy pit-tông A' = 60 J. Độ biến thiên nội năng ΔU là:",
+    "options": {
+      "A": "+160 J",
+      "B": "+40 J",
+      "C": "-40 J",
+      "D": "+60 J"
+    },
+    "answer": "B",
+    "explanation": "Nguyên lý I: ΔU = Q + A = 100 + (-60) = +40 J (hệ nhận nhiệt Q > 0, sinh công thì A = -A' < 0).",
+    "newton_hint": "Hấp thụ vào 100 J nhưng đã giải phóng đi 60 J dưới dạng công cơ học thì còn lại 40 J."
+  },
+  {
+    "id": 311,
+    "grade": 12,
+    "level": 1,
+    "topic": "Vật lý 12 - Tia hồng ngoại",
+    "question": "Tác dụng nổi bật nhất của tia hồng ngoại là:",
+    "options": {
+      "A": "Tác dụng nhiệt",
+      "B": "Gây hiện tượng quang điện",
+      "C": "Làm ion hóa không khí mạnh",
+      "D": "Hủy diệt tế bào"
+    },
+    "answer": "A",
+    "explanation": "Tia hồng ngoại có tác dụng nổi bật nhất là tác dụng nhiệt, được dùng sưởi ấm, sấy khô sản phẩm.",
+    "newton_hint": "Bếp hồng ngoại hay đèn sưởi ấm mùa đông tận dụng tối đa tác dụng nhiệt này."
+  },
+  {
+    "id": 307,
+    "grade": 12,
+    "level": 1,
+    "topic": "Vật lý 12 - Sóng điện từ",
+    "question": "Sóng điện từ có tốc độ lan truyền trong chân không bằng:",
+    "options": {
+      "A": "3·10⁸ m/s",
+      "B": "340 m/s",
+      "C": "1.5·10⁸ m/s",
+      "D": "Vô hạn"
+    },
+    "answer": "A",
+    "explanation": "Sóng điện từ lan truyền trong chân không với tốc độ ánh sáng c ≈ 3·10⁸ m/s.",
+    "newton_hint": "Tốc độ tối thượng trong vũ trụ, bằng tốc độ ánh sáng 300.000 km mỗi giây."
+  },
+  {
+    "id": 208,
+    "grade": 11,
+    "level": 1,
+    "topic": "Vật lý 11 - Cường độ điện trường",
+    "question": "Đơn vị đo cường độ điện trường E trong hệ SI là:",
+    "options": {
+      "A": "Vôn trên mét (V/m)",
+      "B": "Niu-tơn trên mét (N/m)",
+      "C": "Vôn nhân mét (V·m)",
+      "D": "Ampe trên mét (A/m)"
+    },
+    "answer": "A",
+    "explanation": "Cường độ điện trường E = U / d có đơn vị đo chuẩn là Vôn trên mét (V/m).",
+    "newton_hint": "Điện áp Vôn chia cho khoảng cách mét ra cường độ điện trường V/m."
+  },
+  {
+    "id": 319,
+    "grade": 12,
+    "level": 2,
+    "topic": "Vật lý 12 - Mạch xoay chiều chỉ có tụ điện",
+    "question": "Đặt điện áp xoay chiều u = U₀·cos(ωt) vào hai đầu tụ điện C. Cường độ dòng điện qua tụ có pha như thế nào?",
+    "options": {
+      "A": "Trễ pha π/2 so với điện áp",
+      "B": "Sớm pha π/2 so với điện áp",
+      "C": "Cùng pha với điện áp",
+      "D": "Ngược pha với điện áp"
+    },
+    "answer": "B",
+    "explanation": "Dòng điện qua tụ điện sớm pha π/2 so với điện áp hai đầu tụ: i = I₀·cos(ωt + π/2).",
+    "newton_hint": "Tụ điện nạp điện tích trước nên dòng điện luôn chạy sớm pha 90 độ so với điện áp."
+  },
+  {
+    "id": 213,
+    "grade": 11,
+    "level": 2,
+    "topic": "Vật lý 11 - Lực Lorenxơ",
+    "question": "Một hạt điện tích bay vuông góc vào từ trường đều thì quỹ đạo chuyển động của hạt là:",
+    "options": {
+      "A": "Đường thẳng nhanh dần đều",
+      "B": "Đường tròn chuyển động đều",
+      "C": "Đường parabol",
+      "D": "Đường xoắn ốc"
+    },
+    "answer": "B",
+    "explanation": "Lực Lorenxơ f = |q|·v·B luôn vuông góc vận tốc đóng vai trò lực hướng tâm không sinh công, uốn hạt thành vòng tròn đều.",
+    "newton_hint": "Lực từ luôn vuông góc với vận tốc nên không làm đổi độ lớn tốc độ mà chỉ bẻ cong quỹ đạo."
+  },
+  {
+    "id": 206,
+    "grade": 11,
+    "level": 1,
+    "topic": "Vật lý 11 - Thấu kính hội tụ",
+    "question": "Một chùm tia sáng song song với trục chính đi qua thấu kính hội tụ mỏng sẽ hội tụ tại:",
+    "options": {
+      "A": "Quang tâm O",
+      "B": "Tiêu điểm ảnh chính F'",
+      "C": "Điểm vô cực",
+      "D": "Phản xạ ngược lại"
+    },
+    "answer": "B",
+    "explanation": "Theo tính chất quang học: Chùm tia tới song song trục chính qua thấu kính hội tụ cho chùm tia ló đi qua tiêu điểm ảnh chính F'.",
+    "newton_hint": "Kính lúp dưới ánh mặt trời làm hội tụ chùm tia sáng đốt cháy tờ giấy tại tiêu điểm ảnh."
+  },
+  {
+    "id": 204,
+    "grade": 11,
+    "level": 1,
+    "topic": "Vật lý 11 - Khúc xạ ánh sáng",
+    "question": "Hiện tượng tia sáng bị đổi hướng đột ngột khi truyền xiên góc qua mặt phân cách giữa hai môi trường trong suốt gọi là:",
+    "options": {
+      "A": "Tán sắc ánh sáng",
+      "B": "Phản xạ toàn phần",
+      "C": "Khúc xạ ánh sáng",
+      "D": "Nhiễu xạ ánh sáng"
+    },
+    "answer": "C",
+    "explanation": "Khúc xạ ánh sáng là hiện tượng chùm tia sáng bị gãy khúc khi truyền xiên qua mặt phân cách hai môi trường có chiết suất khác nhau.",
+    "newton_hint": "Khi cắm ống hút vào cốc nước, bạn thấy ống hút như bị gãy gập tại mặt nước."
+  },
+  {
+    "id": 312,
+    "grade": 12,
+    "level": 1,
+    "topic": "Vật lý 12 - Con lắc lò xo",
+    "question": "Chu kì dao động điều hòa của con lắc lò xo có khối lượng m và độ cứng k là:",
+    "options": {
+      "A": "T = 2π√(k/m)",
+      "B": "T = 2π√(m/k)",
+      "C": "T = 0.5π√(m/k)",
+      "D": "T = 2π·m·k"
+    },
+    "answer": "B",
+    "explanation": "Công thức chu kì con lắc lò xo: T = 2π√(m/k).",
+    "newton_hint": "Mẹo nhớ câu thơ quen thuộc: 'Thấy Hai Pi Muốn Khóc' (T = 2π√(m/k))."
+  },
+  {
+    "id": 101,
+    "grade": 10,
+    "level": 1,
+    "topic": "Vật lý 10 - Đơn vị SI",
+    "question": "Trong hệ đơn vị quốc tế SI, đơn vị chuẩn để đo lực là gì?",
+    "options": {
+      "A": "Joule (J)",
+      "B": "Newton (N)",
+      "C": "Watt (W)",
+      "D": "Pascal (Pa)"
+    },
+    "answer": "B",
+    "explanation": "Đơn vị đo lực trong hệ SI là Newton (N), được đặt theo tên của Isaac Newton (1 N = 1 kg·m/s²).",
+    "newton_hint": "Lực được định nghĩa qua định luật 2 của tôi: F = m·a. Tên đơn vị chính là họ của tôi đấy!"
+  },
+  {
+    "id": 318,
+    "grade": 12,
+    "level": 2,
+    "topic": "Vật lý 12 - Mạch dao động LC",
+    "question": "Chu kì dao động điện từ riêng trong mạch dao động LC lí tưởng tính theo công thức Tom-xơn:",
+    "options": {
+      "A": "T = 2π / √(LC)",
+      "B": "T = 2π·√(LC)",
+      "C": "T = 1 / (2π√(LC))",
+      "D": "T = 2π·LC"
+    },
+    "answer": "B",
+    "explanation": "Công thức Tom-xơn: T = 2π·√(L·C).",
+    "newton_hint": "Hai pi nhân căn bậc hai của tích độ tự cảm L và điện dung C."
+  },
+  {
+    "id": 321,
+    "grade": 12,
+    "level": 2,
+    "topic": "Vật lý 12 - Phản ứng phân hạch",
+    "question": "Phản ứng phân hạch hạt nhân Uranium (U²³⁵) thường được kích hoạt bằng cách bắn phá hạt nào?",
+    "options": {
+      "A": "Proton",
+      "B": "Neutron chậm",
+      "C": "Hạt alpha",
+      "D": "Electron"
+    },
+    "answer": "B",
+    "explanation": "Hạt nhân U²³⁵ hấp thụ một neutron nhiệt (neutron chậm) trở nên kích thích và vỡ đôi thành 2 mảnh nhẹ hơn kèm 2-3 neutron mới.",
+    "newton_hint": "Neutron không mang điện nên dễ dàng chui lọt vào bên trong hạt nhân mà không bị lực đẩy tĩnh điện."
+  },
+  {
+    "id": 322,
+    "grade": 12,
+    "level": 2,
+    "topic": "Vật lý 12 - Sóng âm",
+    "question": "Độ cao của âm là một đặc trưng sinh lý gắn liền với đặc trưng vật lý nào của âm?",
+    "options": {
+      "A": "Mức cường độ âm",
+      "B": "Tần số của âm",
+      "C": "Đồ thị dao động âm",
+      "D": "Vận tốc truyền âm"
+    },
+    "answer": "B",
+    "explanation": "Độ cao của âm gắn liền với tần số âm (tần số càng lớn âm càng bổng/cao, tần số nhỏ âm trầm).",
+    "newton_hint": "Nốt nhạc cao hay thấp phụ thuộc vào dây đàn rung nhanh hay chậm (tần số dao động)."
+  },
+  {
+    "id": 231,
+    "grade": 11,
+    "level": 3,
+    "topic": "Vật lý 11 - Kính thiên văn",
+    "question": "Kính thiên văn khúc xạ ngắm chừng ở vô cực có tiêu cự vật kính f1 = 1.2 m và tiêu cự thị kính f2 = 4 cm. Số bội giác G∞ là:",
+    "options": {
+      "A": "30",
+      "B": "48",
+      "C": "300",
+      "D": "4.8"
+    },
+    "answer": "A",
+    "explanation": "Số bội giác kính thiên văn ngắm chừng ở vô cực: G∞ = f1 / f2 = 120 cm / 4 cm = 30.",
+    "newton_hint": "Lấy tiêu cự vật kính đổi ra cm (120 cm) chia cho tiêu cự thị kính (4 cm) ra 30 lần."
+  },
+  {
+    "id": 329,
+    "grade": 12,
+    "level": 3,
+    "topic": "Vật lý 12 - Giao thoa ánh sáng trắng",
+    "question": "Trong thí nghiệm Y-âng với ánh sáng trắng (0.38 µm đến 0.76 µm), tại chính giữa màn quan sát ta thu được:",
+    "options": {
+      "A": "Một vạch sáng trắng duy nhất",
+      "B": "Dải cầu vồng màu tím ở trong màu đỏ ở ngoài",
+      "C": "Một vạch tối",
+      "D": "Ánh sáng đơn sắc vàng"
+    },
+    "answer": "A",
+    "explanation": "Tại vân trung tâm x = 0, hiệu đường đi d2 - d1 = 0 với mọi bước sóng nên tất cả ánh sáng đơn sắc đều cho vân sáng trùng nhau tạo thành vạch màu trắng.",
+    "newton_hint": "Tất cả các màu ánh sáng đều hội tụ cực đại tại tâm tạo lại ánh sáng trắng ban đầu."
+  },
+  {
+    "id": 226,
+    "grade": 11,
+    "level": 3,
+    "topic": "Vật lý 11 - Lực tương tác hai dây song song",
+    "question": "Hai dây dẫn thẳng dài song song cách nhau r = 10 cm mang hai dòng điện cùng chiều I1 = 5 A, I2 = 10 A. Lực tác dụng lên mỗi mét chiều dài dây là:",
+    "options": {
+      "A": "10⁻⁴ N",
+      "B": "2·10⁻⁵ N",
+      "C": "10⁻⁵ N",
+      "D": "2·10⁻⁴ N"
+    },
+    "answer": "A",
+    "explanation": "Lực tương tác: F/l = 2·10⁻⁷ · (I1·I2 / r) = 2·10⁻⁷ · (5 · 10 / 0.1) = 10⁻⁴ N (lực hút).",
+    "newton_hint": "Hai dòng điện cùng chiều thì hút nhau với lực tỉ lệ tích dòng điện chia khoảng cách."
+  },
+  {
+    "id": 331,
+    "grade": 12,
+    "level": 3,
+    "topic": "Vật lý 12 - Con lắc lò xo treo thẳng đứng",
+    "question": "Một con lắc lò xo treo thẳng đứng dao động điều hòa với biên độ A < Δl₀ (độ dãn ở VTCB). Lực đàn hồi cực tiểu của lò xo bằng:",
+    "options": {
+      "A": "Fmin = 0",
+      "B": "Fmin = k·(Δl₀ - A)",
+      "C": "Fmin = k·A",
+      "D": "Fmin = k·Δl₀"
+    },
+    "answer": "B",
+    "explanation": "Vì A < Δl₀ nên lò xo luôn bị dãn trong suốt quá trình dao động, lực đàn hồi nhỏ nhất tại vị trí biên trên: Fmin = k·(Δl₀ - A) > 0.",
+    "newton_hint": "Do lò xo không bao giờ bị nén nên lực đàn hồi nhỏ nhất xảy ra tại vị trí cao nhất."
+  },
+  {
+    "id": 327,
+    "grade": 12,
+    "level": 3,
+    "topic": "Vật lý 12 - Quang điện trong",
+    "question": "Pin mặt trời (pin quang điện) hoạt động dựa trên hiện tượng vật lý nào?",
+    "options": {
+      "A": "Quang điện ngoài",
+      "B": "Quang điện trong (quang dẫn tại lớp p-n)",
+      "C": "Nhiệt điện",
+      "D": "Hóa quang"
+    },
+    "answer": "B",
+    "explanation": "Pin mặt trời hoạt động dựa trên hiện tượng quang điện trong xảy ra bên cạnh lớp tiếp xúc p-n.",
+    "newton_hint": "Ánh sáng giải phóng các electron liên kết bên trong khối bán dẫn tạo dòng điện."
+  },
+  {
+    "id": 304,
+    "grade": 12,
+    "level": 1,
+    "topic": "Vật lý 12 - Điện xoay chiều",
+    "question": "Mối liên hệ giữa cường độ dòng điện hiệu dụng I và cực đại I₀ là:",
+    "options": {
+      "A": "I = I₀ · √2",
+      "B": "I = I₀ / √2",
+      "C": "I = 2·I₀",
+      "D": "I = I₀ / 2"
+    },
+    "answer": "B",
+    "explanation": "Giá trị hiệu dụng bằng giá trị cực đại chia căn bậc hai của 2: I = I₀ / √2.",
+    "newton_hint": "Dòng hiệu dụng sinh nhiệt tương đương dòng một chiều và nhỏ hơn biên độ cực đại căn 2 lần."
+  },
+  {
+    "id": 301,
+    "grade": 12,
+    "level": 1,
+    "topic": "Vật lý 12 - Dao động điều hòa",
+    "question": "Trong phương trình dao động điều hòa x = A·cos(ωt + φ), đại lượng ω gọi là:",
+    "options": {
+      "A": "Tần số dao động",
+      "B": "Tần số góc",
+      "C": "Pha dao động",
+      "D": "Biên độ dao động"
+    },
+    "answer": "B",
+    "explanation": "Đại lượng ω (đơn vị rad/s) là tần số góc, liên hệ với chu kì qua ω = 2π / T.",
+    "newton_hint": "Kí hiệu chữ cái omega (ω) và có đơn vị radian trên giây."
+  },
+  {
+    "id": 303,
+    "grade": 12,
+    "level": 1,
+    "topic": "Vật lý 12 - Tán sắc ánh sáng",
+    "question": "Hiện tượng cầu vồng sau cơn mưa rào xuất hiện là kết quả của hiện tượng:",
+    "options": {
+      "A": "Giao thoa ánh sáng",
+      "B": "Tán sắc ánh sáng",
+      "C": "Nhiễu xạ ánh sáng",
+      "D": "Quang điện"
+    },
+    "answer": "B",
+    "explanation": "Các giọt nước mưa li ti đóng vai trò lăng kính tán sắc ánh sáng mặt trời thành dải màu từ đỏ đến tím.",
+    "newton_hint": "Tôi từng dùng lăng kính để chứng minh ánh sáng trắng mặt trời bị tách thành nhiều sắc màu."
+  },
+  {
+    "id": 309,
+    "grade": 12,
+    "level": 1,
+    "topic": "Vật lý 12 - Hạt nhân nguyên tử",
+    "question": "Hạt nhân nguyên tử cấu tạo từ các hạt nào?",
+    "options": {
+      "A": "Proton và electron",
+      "B": "Proton và neutron (gọi chung là nucleon)",
+      "C": "Neutron và electron",
+      "D": "Chỉ có proton"
+    },
+    "answer": "B",
+    "explanation": "Hạt nhân gồm Z proton mang điện dương và (A - Z) neutron trung hòa điện, gọi chung là các nucleon.",
+    "newton_hint": "Proton mang điện dương cùng với neutron trung hòa tạo nên khối nhân trung tâm."
+  },
+  {
+    "id": 313,
+    "grade": 12,
+    "level": 2,
+    "topic": "Vật lý 12 - Giao thoa Y-âng",
+    "question": "Trong thí nghiệm Y-âng với ánh sáng bước sóng λ, khoảng cách 2 khe a, khoảng cách đến màn D, khoảng vân i tính bằng:",
+    "options": {
+      "A": "i = λ·D / a",
+      "B": "i = λ·a / D",
+      "C": "i = a·D / λ",
+      "D": "i = λ / (a·D)"
+    },
+    "answer": "A",
+    "explanation": "Khoảng vân giao thoa giữa hai vân sáng liên tiếp: i = λ·D / a.",
+    "newton_hint": "Bước sóng λ nhân khoảng cách đến màn D rồi chia cho khoảng cách hai khe a."
+  },
+  {
+    "id": 320,
+    "grade": 12,
+    "level": 2,
+    "topic": "Vật lý 12 - Năng lượng con lắc lò xo",
+    "question": "Khi con lắc lò xo dao động điều hòa thì cơ năng của nó biến thiên như thế nào?",
+    "options": {
+      "A": "Biến thiên tuần hoàn chu kì T",
+      "B": "Biến thiên tuần hoàn chu kì T/2",
+      "C": "Bảo toàn không đổi theo thời gian",
+      "D": "Tỉ lệ bậc nhất với biên độ"
+    },
+    "answer": "C",
+    "explanation": "Cơ năng W = 0.5·k·A² là đại lượng bảo toàn không đổi theo thời gian (khi bỏ qua ma sát).",
+    "newton_hint": "Động năng và thế năng chuyển hóa qua lại cho nhau nhưng tổng cơ năng luôn không đổi."
+  },
+  {
+    "id": 315,
+    "grade": 12,
+    "level": 2,
+    "topic": "Vật lý 12 - Mạch RLC cộng hưởng",
+    "question": "Trong mạch RLC nối tiếp có cộng hưởng điện (ZL = ZC), đại lượng nào đạt giá trị cực đại?",
+    "options": {
+      "A": "Tổng trở Z",
+      "B": "Cường độ dòng điện hiệu dụng I",
+      "C": "Độ lệch pha φ",
+      "D": "Điện áp hai đầu tụ điện"
+    },
+    "answer": "B",
+    "explanation": "Khi cộng hưởng Z = R nhỏ nhất nên dòng điện I = U/R đạt cực đại và hệ số công suất cosφ = 1.",
+    "newton_hint": "Cảm kháng và dung kháng triệt tiêu nhau, mạch đạt dòng điện lớn nhất."
+  },
+  {
+    "id": 326,
+    "grade": 12,
+    "level": 3,
+    "topic": "Vật lý 12 - Năng lượng dao động điện từ",
+    "question": "Trong mạch dao động LC lí tưởng, năng lượng điện trường và năng lượng từ trường biến thiên với tần số góc ω' bằng:",
+    "options": {
+      "A": "ω' = ω",
+      "B": "ω' = 2ω",
+      "C": "ω' = 0.5ω",
+      "D": "Không biến thiên"
+    },
+    "answer": "B",
+    "explanation": "Năng lượng điện trường và từ trường biến thiên tuần hoàn với tần số góc gấp đôi: ω' = 2ω (chu kì T' = T/2).",
+    "newton_hint": "Tương tự động năng và thế năng cơ học biến thiên với tần số gấp đôi li độ."
+  },
+  {
+    "id": 332,
+    "grade": 12,
+    "level": 3,
+    "topic": "Vật lý 12 - Phương trình Einstein",
+    "question": "Theo thuyết tương đối hẹp của Einstein, một vật có khối lượng m đang chuyển động với vận tốc v mang năng lượng toàn phần là:",
+    "options": {
+      "A": "E = m·c²",
+      "B": "E = 0.5·m·v²",
+      "C": "E = m·v·c",
+      "D": "E = m·c"
+    },
+    "answer": "A",
+    "explanation": "Hệ thức Anh-xtanh nổi tiếng nhất thế kỉ 20: E = m·c², trong đó m là khối lượng tương đối tính.",
+    "newton_hint": "Phương trình vĩ đại nhất lịch sử vật lý học hiện đại: Năng lượng bằng khối lượng nhân bình phương tốc độ ánh sáng!"
+  },
+  {
+    "id": 330,
+    "grade": 12,
+    "level": 3,
+    "topic": "Vật lý 12 - Truyền tải điện năng",
+    "question": "Để giảm hao phí do tỏa nhiệt trên đường dây truyền tải điện đi 100 lần, ta cần tăng điện áp ở đầu đường dây truyền tải lên:",
+    "options": {
+      "A": "100 lần",
+      "B": "10 lần",
+      "C": "50 lần",
+      "D": "1000 lần"
+    },
+    "answer": "B",
+    "explanation": "Công suất hao phí ΔP = P²·R / (U²·cos²φ) tỉ lệ nghịch với bình phương điện áp U². Muốn giảm ΔP đi 100 lần thì tăng U lên √100 = 10 lần.",
+    "newton_hint": "Vì hiệu điện thế nằm ở mẫu số có bình phương nên chỉ cần tăng 10 lần điện áp là hao phí giảm 100 lần!"
+  },
+  {
+    "id": 310,
+    "grade": 12,
+    "level": 1,
+    "topic": "Vật lý 12 - Giao thoa ánh sáng",
+    "question": "Hiện tượng giao thoa ánh sáng là bằng chứng thực nghiệm khẳng định ánh sáng:",
+    "options": {
+      "A": "Có tính chất hạt",
+      "B": "Có tính chất sóng",
+      "C": "Là dòng điện từ trường",
+      "D": "Có khối lượng tĩnh"
+    },
+    "answer": "B",
+    "explanation": "Hiện tượng giao thoa ánh sáng (vân sáng, vân tối) chứng minh ánh sáng có tính chất sóng.",
+    "newton_hint": "Chỉ có sóng mới có hiện tượng triệt tiêu và tăng cường tạo vân giao thoa."
+  },
+  {
+    "id": 305,
+    "grade": 12,
+    "level": 1,
+    "topic": "Vật lý 12 - Tia phóng xạ",
+    "question": "Tia phóng xạ nào sau đây có bản chất là chùm hạt mang điện tích dương (+2e)?",
+    "options": {
+      "A": "Tia beta trừ",
+      "B": "Tia gamma",
+      "C": "Tia alpha (⁴₂He)",
+      "D": "Tia X"
+    },
+    "answer": "C",
+    "explanation": "Tia alpha (α) là dòng hạt nhân Heli ⁴₂He mang điện tích dương +2e.",
+    "newton_hint": "Chính là hạt nhân Heli gồm 2 proton và 2 neutron."
+  },
+  {
+    "id": 302,
+    "grade": 12,
+    "level": 1,
+    "topic": "Vật lý 12 - Sóng cơ",
+    "question": "Bước sóng λ được định nghĩa là:",
+    "options": {
+      "A": "Khoảng cách 2 điểm ngược pha gần nhất",
+      "B": "Quãng đường sóng truyền được trong 1 chu kì",
+      "C": "Khoảng cách 2 nút sóng liên tiếp",
+      "D": "Thời gian sóng truyền qua 1 mét"
+    },
+    "answer": "B",
+    "explanation": "Bước sóng λ = v·T là quãng đường sóng truyền đi được trong một chu kì dao động.",
+    "newton_hint": "Bước sóng là khoảng cách mà sóng sải chân bước đi trong trọn vẹn một chu kì T."
+  },
+  {
+    "id": 306,
+    "grade": 12,
+    "level": 1,
+    "topic": "Vật lý 12 - Con lắc đơn",
+    "question": "Chu kì dao động nhỏ của con lắc đơn phụ thuộc vào yếu tố nào?",
+    "options": {
+      "A": "Khối lượng quả nặng m",
+      "B": "Chiều dài dây treo l và gia tốc g",
+      "C": "Biên độ góc",
+      "D": "Vận tốc ban đầu"
+    },
+    "answer": "B",
+    "explanation": "Công thức chu kì con lắc đơn T = 2π√(l/g), chỉ phụ thuộc chiều dài l và gia tốc g.",
+    "newton_hint": "Dù treo vật nặng hay nhẹ vào sợi dây cùng chiều dài thì chu kì lắc vẫn như nhau."
+  },
+  {
+    "id": 308,
+    "grade": 12,
+    "level": 1,
+    "topic": "Vật lý 12 - Quang phổ vạch",
+    "question": "Quang phổ vạch phát xạ do chất nào sau đây phát ra khi bị kích thích?",
+    "options": {
+      "A": "Chất rắn nung nóng",
+      "B": "Chất lỏng nung nóng",
+      "C": "Chất khí ở áp suất thấp",
+      "D": "Chất khí ở áp suất cao"
+    },
+    "answer": "C",
+    "explanation": "Quang phổ vạch phát xạ do các chất khí hay hơi ở áp suất thấp bị nung nóng hoặc kích thích bằng điện phát ra.",
+    "newton_hint": "Chất khí loãng áp suất thấp mới sinh ra các vạch màu riêng lẻ đặc trưng cho nguyên tố."
+  },
+  {
+    "id": 323,
+    "grade": 12,
+    "level": 2,
+    "topic": "Vật lý 12 - Máy biến áp",
+    "question": "Một máy biến áp lí tưởng có số vòng dây cuộn sơ cấp N1 = 1000 và thứ cấp N2 = 2000. Nếu đặt vào sơ cấp U1 = 110 V thì điện áp thứ cấp U2 là:",
+    "options": {
+      "A": "55 V",
+      "B": "220 V",
+      "C": "440 V",
+      "D": "110 V"
+    },
+    "answer": "B",
+    "explanation": "Công thức máy biến áp lí tưởng: U2 / U1 = N2 / N1 => U2 = 110 · (2000 / 1000) = 220 V.",
+    "newton_hint": "Số vòng dây tăng gấp đôi thì điện áp sinh ra ở cuộn thứ cấp cũng tăng gấp đôi lên 220 V."
+  },
+  {
+    "id": 316,
+    "grade": 12,
+    "level": 2,
+    "topic": "Vật lý 12 - Độ hụt khối",
+    "question": "Độ hụt khối Δm của hạt nhân nguyên tử Z_A_X cấu tạo từ Z proton và (A - Z) neutron là:",
+    "options": {
+      "A": "Δm = Z·mp + (A - Z)·mn - mhn",
+      "B": "Δm = mhn - Z·mp",
+      "C": "Δm = Z·mp + A·mn",
+      "D": "Δm = (A + Z)·mp - mhn"
+    },
+    "answer": "A",
+    "explanation": "Độ hụt khối: Δm = [Z·mp + (A - Z)·mn] - mhn > 0, chuyển hóa thành năng lượng liên kết hạt nhân.",
+    "newton_hint": "Tổng khối lượng các hạt tự do trừ đi khối lượng thực tế khi chúng dính thành hạt nhân."
+  },
+  {
+    "id": 317,
+    "grade": 12,
+    "level": 2,
+    "topic": "Vật lý 12 - Sóng dừng",
+    "question": "Một sợi dây dài L hai đầu cố định đang có sóng dừng với 4 bụng sóng. Số nút sóng trên dây (kể cả 2 đầu) là:",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "answer": "C",
+    "explanation": "Dây hai đầu cố định có số nút sóng luôn bằng số bụng cộng 1: 4 + 1 = 5 nút sóng.",
+    "newton_hint": "Hai đầu cố định luôn là 2 nút, giữa 4 bụng sóng có 3 nút trong, tổng cộng là 5 nút."
+  },
+  {
+    "id": 314,
+    "grade": 12,
+    "level": 2,
+    "topic": "Vật lý 12 - Hiện tượng quang điện",
+    "question": "Hiện tượng quang điện ngoài xảy ra khi chiếu ánh sáng thích hợp vào kim loại được giải thích thành công nhờ:",
+    "options": {
+      "A": "Thuyết sóng điện từ",
+      "B": "Thuyết lượng tử ánh sáng của Einstein",
+      "C": "Thuyết tương đối",
+      "D": "Định luật Newton"
+    },
+    "answer": "B",
+    "explanation": "Albert Einstein đề xuất thuyết lượng tử photon giải thích quang điện ngoài và nhận giải Nobel 1921.",
+    "newton_hint": "Einstein được trao giải Nobel Vật lý chính nhờ công trình giải thích định luật quang điện."
+  },
+  {
+    "id": 325,
+    "grade": 12,
+    "level": 3,
+    "topic": "Vật lý 12 - Chu kì bán rã",
+    "question": "Chất phóng xạ có chu kì bán rã T = 4 ngày. Sau 12 ngày, tỉ lệ phần trăm số hạt nhân chưa bị phân rã là:",
+    "options": {
+      "A": "50%",
+      "B": "25%",
+      "C": "12.5%",
+      "D": "6.25%"
+    },
+    "answer": "C",
+    "explanation": "Số chu kì t/T = 12/4 = 3 chu kì. Còn lại N = N₀ / 2³ = N₀ / 8 = 12.5%.",
+    "newton_hint": "Cứ 4 ngày giảm một nửa: 100% -> 50% -> 25% -> 12.5%."
+  },
+  {
+    "id": 334,
+    "grade": 12,
+    "level": 3,
+    "topic": "Vật lý 12 - Phản ứng nhiệt hạch",
+    "question": "Phản ứng nhiệt hạch là quá trình tổng hợp hai hạt nhân nhẹ thành hạt nhân nặng hơn, phản ứng này có đặc điểm:",
+    "options": {
+      "A": "Hấp thụ năng lượng rất lớn",
+      "B": "Tỏa ra năng lượng rất lớn trên một đơn vị khối lượng",
+      "C": "Chỉ xảy ra ở nhiệt độ 0 Kelvin",
+      "D": "Sinh ra nhiều chất thải phóng xạ nguy hại hơn phân hạch"
+    },
+    "answer": "B",
+    "explanation": "Nhiệt hạch tỏa năng lượng khổng lồ trên một đơn vị khối lượng (lớn hơn nhiều so với phân hạch), là nguồn năng lượng của các ngôi sao và Mặt Trời.",
+    "newton_hint": "Nguồn năng lượng bất tận chiếu sáng các vì sao và Mặt Trời hàng tỉ năm qua."
+  },
+  {
+    "id": 328,
+    "grade": 12,
+    "level": 3,
+    "topic": "Vật lý 12 - Năng lượng liên kết riêng",
+    "question": "Đại lượng nào sau đây đặc trưng cho mức độ bền vững của một hạt nhân nguyên tử?",
+    "options": {
+      "A": "Năng lượng liên kết toàn phần",
+      "B": "Năng lượng liên kết riêng (trên mỗi nucleon)",
+      "C": "Độ hụt khối Δm",
+      "D": "Số khối A"
+    },
+    "answer": "B",
+    "explanation": "Năng lượng liên kết riêng ε = Wlk / A (năng lượng liên kết tính trên một nucleon) đặc trưng cho độ bền vững của hạt nhân.",
+    "newton_hint": "Hạt nhân có năng lượng liên kết riêng càng lớn thì càng bền vững, bền nhất là các hạt nhân ở giữa bảng tuần hoàn."
+  },
+  {
+    "id": 333,
+    "grade": 12,
+    "level": 3,
+    "topic": "Vật lý 12 - Đoạn mạch RLC có L thay đổi",
+    "question": "Mạch RLC mắc nối tiếp có cuộn cảm thuần L thay đổi được. Điện áp hiệu dụng trên cuộn cảm UL đạt giá trị cực đại khi:",
+    "options": {
+      "A": "ZL = ZC (cộng hưởng)",
+      "B": "ZL = (R² + ZC²) / ZC",
+      "C": "ZL = R",
+      "D": "ZL = 2·ZC"
+    },
+    "answer": "B",
+    "explanation": "Khảo sát hàm số UL theo ZL ta tìm được cực trị khi ZL = (R² + ZC²) / ZC (khi đó U vuông pha với URL).",
+    "newton_hint": "Biểu thức kinh điển trong bài toán cực trị điện xoay chiều: ZL bằng bình phương tổng trở nhánh RC chia ZC."
+  },
+  {
+    "id": 324,
+    "grade": 12,
+    "level": 3,
+    "topic": "Vật lý 12 - Tiên đề Bo",
+    "question": "Theo mẫu Bo, khi electron trong nguyên tử Hydro nhảy từ mức M (n = 3) về K (n = 1), nguyên tử sẽ:",
+    "options": {
+      "A": "Hấp thụ photon ε = E₃ - E₁",
+      "B": "Phát xạ photon ε = E₃ - E₁",
+      "C": "Hấp thụ photon ε = E₁ - E₃",
+      "D": "Giải phóng electron tự do"
+    },
+    "answer": "B",
+    "explanation": "Tiên đề Bo: Chuyển từ mức năng lượng cao xuống thấp phát xạ photon năng lượng ε = hf = E₃ - E₁.",
+    "newton_hint": "Rơi từ tầng cao xuống tầng thấp thì phải tỏa năng lượng ra dưới dạng hạt ánh sáng photon."
+  },
+  {
+    "id": 211,
+    "grade": 11,
+    "level": 1,
+    "topic": "Vật lý 11 - Lăng kính",
+    "question": "Khi chiếu chùm ánh sáng trắng qua một lăng kính thủy tinh, hiện tượng xảy ra là:",
+    "options": {
+      "A": "Ánh sáng bị phản xạ toàn phần",
+      "B": "Ánh sáng bị tán sắc thành nhiều chùm màu đơn sắc",
+      "C": "Ánh sáng đổi thành màu tím",
+      "D": "Ánh sáng không bị lệch hướng"
+    },
+    "answer": "B",
+    "explanation": "Lăng kính làm tán sắc ánh sáng trắng thành một dải màu liên tục từ đỏ đến tím do chiết suất của thủy tinh phụ thuộc màu sắc.",
+    "newton_hint": "Thí nghiệm nổi tiếng năm 1666 của tôi với lăng kính thủy tinh đã khám phá ra hiện tượng này."
+  },
+  {
+    "id": 210,
+    "grade": 11,
+    "level": 1,
+    "topic": "Vật lý 11 - Suất điện động",
+    "question": "Đại lượng đặc trưng cho khả năng thực hiện công của nguồn điện khi dịch chuyển điện tích gọi là:",
+    "options": {
+      "A": "Điện thế",
+      "B": "Suất điện động của nguồn",
+      "C": "Điện trở trong",
+      "D": "Cường độ dòng điện"
+    },
+    "answer": "B",
+    "explanation": "Suất điện động E = A / q đặc trưng cho khả năng sinh công của nguồn điện, có đơn vị là Vôn (V).",
+    "newton_hint": "Kí hiệu là chữ E hoặc chữ E hoa nghệ thuật, ghi trên thân pin như 1.5V hay 9V."
+  },
+  {
+    "id": 218,
+    "grade": 11,
+    "level": 2,
+    "topic": "Vật lý 11 - Định luật Jun - Len-xơ",
+    "question": "Nhiệt lượng Q tỏa ra trên một vật dẫn có điện trở R khi có dòng điện I chạy qua trong thời gian t là:",
+    "options": {
+      "A": "Q = I·R·t",
+      "B": "Q = I²·R·t",
+      "C": "Q = I·R²·t",
+      "D": "Q = 0.5·I²·R·t"
+    },
+    "answer": "B",
+    "explanation": "Định luật Jun - Len-xơ: Q = I²·R·t (Joule), nhiệt lượng tỉ lệ thuận với bình phương cường độ dòng điện.",
+    "newton_hint": "Nhiệt lượng phụ thuộc vào bình phương cường độ dòng điện I² nhân điện trở R và thời gian t."
+  },
+  {
+    "id": 224,
+    "grade": 11,
+    "level": 3,
+    "topic": "Vật lý 11 - Công suất nguồn cực đại",
+    "question": "Nguồn điện (E, r) cung cấp điện cho mạch ngoài có điện trở R biến thiên. Công suất tiêu thụ trên R cực đại khi:",
+    "options": {
+      "A": "R tiến tới vô cùng",
+      "B": "R = 0",
+      "C": "R = r",
+      "D": "R = 2r"
+    },
+    "answer": "C",
+    "explanation": "Công suất P = E²·R / (R + r)². Áp dụng bất đẳng thức Cô-si ở mẫu số, P max khi R = r.",
+    "newton_hint": "Định lý phối hợp trở kháng: điện trở ngoài cân bằng đúng bằng điện trở trong."
+  },
+  {
+    "id": 201,
+    "grade": 11,
+    "level": 1,
+    "topic": "Vật lý 11 - Định luật Ôm",
+    "question": "Đơn vị đo điện trở của vật dẫn trong hệ SI là gì?",
+    "options": {
+      "A": "Ampe (A)",
+      "B": "Vôn (V)",
+      "C": "Ôm (Ω)",
+      "D": "Fara (F)"
+    },
+    "answer": "C",
+    "explanation": "Điện trở đặc trưng cho mức độ cản trở dòng điện của vật dẫn, có đơn vị là Ôm (Ω), đặt theo tên Georg Ohm.",
+    "newton_hint": "Định luật I = U/R nổi tiếng mang họ nhà vật lý Georg Ohm."
+  },
+  {
+    "id": 202,
+    "grade": 11,
+    "level": 1,
+    "topic": "Vật lý 11 - Định luật Cu-lông",
+    "question": "Lực tương tác tĩnh điện giữa hai điện tích điểm đứng yên trong chân không tuân theo định luật nào?",
+    "options": {
+      "A": "Định luật Ampe",
+      "B": "Định luật Cu-lông (Coulomb)",
+      "C": "Định luật Faraday",
+      "D": "Định luật Jun - Len-xơ"
+    },
+    "answer": "B",
+    "explanation": "Định luật Cu-lông: F = k·|q1·q2| / r², lực tương tác tỉ lệ thuận với tích độ lớn điện tích và tỉ lệ nghịch với bình phương khoảng cách.",
+    "newton_hint": "Công thức lực này giống hệt lực hấp dẫn của tôi, chỉ thay khối lượng bằng điện tích."
+  },
+  {
+    "id": 212,
+    "grade": 11,
+    "level": 2,
+    "topic": "Vật lý 11 - Định luật Len-xơ",
+    "question": "Định luật Len-xơ khẳng định chiều dòng điện cảm ứng luôn có xu hướng:",
+    "options": {
+      "A": "Làm tăng từ thông qua mạch",
+      "B": "Chống lại nguyên nhân sinh ra nó",
+      "C": "Cùng chiều với từ trường ngoài",
+      "D": "Làm triệt tiêu điện trở mạch"
+    },
+    "answer": "B",
+    "explanation": "Dòng điện cảm ứng xuất hiện có chiều sao cho từ trường do nó sinh ra chống lại sự biến thiên của từ thông ban đầu.",
+    "newton_hint": "Tự nhiên luôn có xu hướng phản kháng lại sự thay đổi từ thông gửi qua mạch."
+  },
+  {
+    "id": 216,
+    "grade": 11,
+    "level": 2,
+    "topic": "Vật lý 11 - Hiện tượng tự cảm",
+    "question": "Đơn vị đo độ tự cảm L của cuộn cảm trong hệ SI là:",
+    "options": {
+      "A": "Tesla (T)",
+      "B": "Henry (H)",
+      "C": "Vê-be (Wb)",
+      "D": "Fara (F)"
+    },
+    "answer": "B",
+    "explanation": "Độ tự cảm L trong từ thông riêng Φ = L·i có đơn vị là Henry (H), đặt theo Joseph Henry.",
+    "newton_hint": "Đơn vị mang tên nhà bác học Joseph Henry, kí hiệu là chữ H."
+  },
+  {
+    "id": 221,
+    "grade": 11,
+    "level": 2,
+    "topic": "Vật lý 11 - Thấu kính phân kì",
+    "question": "Một thấu kính phân kì trong không khí luôn có tính chất tạo ảnh đối với vật thật là:",
+    "options": {
+      "A": "Ảnh thật, ngược chiều và nhỏ hơn vật",
+      "B": "Ảnh ảo, cùng chiều và nhỏ hơn vật",
+      "C": "Ảnh ảo, cùng chiều và lớn hơn vật",
+      "D": "Ảnh thật, cùng chiều và lớn hơn vật"
+    },
+    "answer": "B",
+    "explanation": "Thấu kính phân kì luôn cho ảnh ảo, cùng chiều và nhỏ hơn vật thật (d' < 0 và |k| < 1).",
+    "newton_hint": "Kính mắt của người cận thị chính là thấu kính phân kì, nhìn qua vật luôn thấy nhỏ lại."
+  },
+  {
+    "id": 228,
+    "grade": 11,
+    "level": 3,
+    "topic": "Vật lý 11 - Năng lượng tụ điện",
+    "question": "Một tụ điện C = 10 µF được nạp đến hiệu điện thế U = 200 V. Năng lượng điện trường tích lũy trong tụ là:",
+    "options": {
+      "A": "0.2 J",
+      "B": "0.4 J",
+      "C": "2 J",
+      "D": "0.02 J"
+    },
+    "answer": "A",
+    "explanation": "Năng lượng điện trường: W = 0.5·C·U² = 0.5 · (10·10⁻⁶) · 200² = 5·10⁻⁶ · 40000 = 0.2 J.",
+    "newton_hint": "Một nửa C nhân bình phương hiệu điện thế U²: 5 nhân 10 mũ trừ 6 nhân 40000 = 0.2 Joule."
+  },
+  {
+    "id": 128,
+    "grade": 10,
+    "level": 3,
+    "topic": "Vật lý 10 - Lực căng dây cực đại",
+    "question": "Một vật nhỏ m treo vào sợi dây nhẹ dài l dao động với biên độ góc α₀. Lực căng dây treo đạt giá trị cực đại khi vật ở vị trí:",
+    "options": {
+      "A": "Vị trí biên góc α = α₀",
+      "B": "Vị trí cân bằng (thấp nhất)",
+      "C": "Vị trí động năng bằng thế năng",
+      "D": "Tại mọi vị trí như nhau"
+    },
+    "answer": "B",
+    "explanation": "Lực căng dây T = mg(3cosα - 2cosα₀). Khi qua VTCB (α = 0), cosα = 1 đạt cực đại Tmax = mg(3 - 2cosα₀).",
+    "newton_hint": "Ở đáy thấp nhất, dây vừa phải đỡ trọng lực vừa phải gánh lực hướng tâm lớn nhất."
+  },
+  {
+    "id": 225,
+    "grade": 11,
+    "level": 3,
+    "topic": "Vật lý 11 - Thấu kính tạo ảnh",
+    "question": "Vật sáng đặt trước thấu kính hội tụ f = 20 cm, cách thấu kính d = 30 cm. Ảnh tạo bởi thấu kính có tính chất:",
+    "options": {
+      "A": "Ảnh ảo, cùng chiều, nhỏ hơn vật",
+      "B": "Ảnh thật, ngược chiều, cao gấp 2 lần vật",
+      "C": "Ảnh thật, bằng vật",
+      "D": "Ảnh ảo phóng to 3 lần"
+    },
+    "answer": "B",
+    "explanation": "Vị trí ảnh d' = df/(d - f) = 30·20/(30 - 20) = 60 cm > 0 (ảnh thật). Độ phóng đại |k| = d'/d = 60/30 = 2.",
+    "newton_hint": "Vật nằm trong khoảng f và 2f luôn cho ảnh thật, ngược chiều và phóng to gấp đôi."
+  },
+  {
+    "id": 230,
+    "grade": 11,
+    "level": 3,
+    "topic": "Vật lý 11 - Hiệu suất nguồn điện",
+    "question": "Nguồn điện E = 6 V, r = 1 Ω nối với biến trở R. Khi dòng điện trong mạch là I = 2 A thì hiệu suất của nguồn điện là:",
+    "options": {
+      "A": "66.7%",
+      "B": "33.3%",
+      "C": "50%",
+      "D": "80%"
+    },
+    "answer": "A",
+    "explanation": "Hiệu điện thế mạch ngoài U = E - I·r = 6 - 2·1 = 4 V. Hiệu suất H = U / E = 4 / 6 = 2/3 ≈ 66.7%.",
+    "newton_hint": "Nguồn 6 V bị tiêu hao bên trong 2 V nên chỉ cấp ra ngoài 4 V, hiệu suất đạt 4/6 = 66.7%."
+  },
+  {
+    "id": 233,
+    "grade": 11,
+    "level": 3,
+    "topic": "Vật lý 11 - Định luật Faraday điện phân",
+    "question": "Điện phân dung dịch CuSO4 với cực dương bằng đồng (A = 64, n = 2). Khối lượng Cu bám vào catot sau khi cho dòng điện I = 5 A chạy qua trong t = 965 s là:",
+    "options": {
+      "A": "1.6 g",
+      "B": "3.2 g",
+      "C": "0.8 g",
+      "D": "6.4 g"
+    },
+    "answer": "A",
+    "explanation": "Định luật Faraday: m = (1/F) · (A/n) · I·t = (1/96500) · (64/2) · 5 · 965 = 32 · 5 / 100 = 1.6 g.",
+    "newton_hint": "Rút gọn 965 với 96500 còn 100 ở mẫu số, 32 nhân 5 chia 100 ra đúng 1.6 gam."
+  },
+  {
+    "id": 207,
+    "grade": 11,
+    "level": 1,
+    "topic": "Vật lý 11 - Tụ điện",
+    "question": "Đơn vị đo điện dung của tụ điện trong hệ SI là gì?",
+    "options": {
+      "A": "Fara (F)",
+      "B": "Cu-lông (C)",
+      "C": "Vôn (V)",
+      "D": "Henry (H)"
+    },
+    "answer": "A",
+    "explanation": "Điện dung C = Q / U của tụ điện có đơn vị là Fara (F), đặt theo tên Michael Faraday.",
+    "newton_hint": "Đơn vị mang tên nhà bác học Michael Faraday, viết tắt là chữ F in hoa."
+  },
+  {
+    "id": 205,
+    "grade": 11,
+    "level": 1,
+    "topic": "Vật lý 11 - Cảm ứng điện từ",
+    "question": "Dòng điện cảm ứng xuất hiện trong một mạch kín khi nào?",
+    "options": {
+      "A": "Khi mạch luôn đứng yên trong từ trường đều",
+      "B": "Khi từ thông qua diện tích mạch kín biến thiên",
+      "C": "Khi có pin điện hóa",
+      "D": "Khi từ trường xung quanh không đổi"
+    },
+    "answer": "B",
+    "explanation": "Hiện tượng cảm ứng điện từ: Dòng điện cảm ứng chỉ sinh ra khi từ thông gửi qua mạch biến thiên theo thời gian.",
+    "newton_hint": "Sự biến thiên tăng hoặc giảm của từ thông chính là chìa khóa sinh ra dòng điện."
+  },
+  {
+    "id": 219,
+    "grade": 11,
+    "level": 2,
+    "topic": "Vật lý 11 - Năng lượng từ trường",
+    "question": "Năng lượng từ trường W tích lũy trong một ống dây có độ tự cảm L mang dòng điện I được tính bằng:",
+    "options": {
+      "A": "W = L·I",
+      "B": "W = 0.5·L·I²",
+      "C": "W = 0.5·L²·I",
+      "D": "W = L·I²"
+    },
+    "answer": "B",
+    "explanation": "Năng lượng từ trường trong cuộn cảm: W = 0.5·L·I² (đơn vị Joule).",
+    "newton_hint": "Có dạng cấu trúc tương tự động năng cơ học: một nửa L nhân I bình phương."
+  },
+  {
+    "id": 209,
+    "grade": 11,
+    "level": 1,
+    "topic": "Vật lý 11 - Lực từ tác dụng lên dòng điện",
+    "question": "Quy tắc nào sau đây dùng để xác định chiều của lực từ tác dụng lên đoạn dây dẫn mang dòng điện?",
+    "options": {
+      "A": "Quy tắc nắm tay phải",
+      "B": "Quy tắc bàn tay trái",
+      "C": "Quy tắc vặn đinh ốc",
+      "D": "Quy tắc bàn tay phải"
+    },
+    "answer": "B",
+    "explanation": "Quy tắc bàn tay trái: Đặt bàn tay trái hứng đường sức từ, ngón giữa chỉ chiều dòng điện, ngón cái choãi 90° chỉ chiều lực từ.",
+    "newton_hint": "Bàn tay trái đón từ trường, ngón cái choãi ra chỉ hướng lực tác dụng."
+  },
+  {
+    "id": 203,
+    "grade": 11,
+    "level": 1,
+    "topic": "Vật lý 11 - Từ trường",
+    "question": "Đại lượng nào sau đây đặc trưng cho từ trường về mặt tác dụng lực từ?",
+    "options": {
+      "A": "Điện thế",
+      "B": "Vectơ cảm ứng từ B",
+      "C": "Cường độ dòng điện",
+      "D": "Từ thông riêng"
+    },
+    "answer": "B",
+    "explanation": "Vectơ cảm ứng từ B (đơn vị Tesla - T) đặc trưng cho từ trường tại một điểm về phương diện tác dụng lực từ.",
+    "newton_hint": "Kí hiệu bằng chữ B và có đơn vị đo mang tên Nikola Tesla."
+  },
+  {
+    "id": 222,
+    "grade": 11,
+    "level": 2,
+    "topic": "Vật lý 11 - Hiệu điện thế tĩnh điện",
+    "question": "Khi dịch chuyển điện tích q = 2·10⁻⁶ C giữa hai điểm trong điện trường, lực điện trường sinh công A = 4·10⁻⁴ J. Hiệu điện thế giữa hai điểm là:",
+    "options": {
+      "A": "200 V",
+      "B": "800 V",
+      "C": "0.5 V",
+      "D": "80 V"
+    },
+    "answer": "A",
+    "explanation": "Hiệu điện thế U = A / q = (4·10⁻⁴) / (2·10⁻⁶) = 200 V.",
+    "newton_hint": "Lấy công sinh ra chia cho điện tích dịch chuyển: 4 chia 2 được 200 V."
+  },
+  {
+    "id": 217,
+    "grade": 11,
+    "level": 2,
+    "topic": "Vật lý 11 - Mắc song song",
+    "question": "Ba điện trở giống nhau R1 = R2 = R3 = 6 Ω được mắc song song. Điện trở tương đương là:",
+    "options": {
+      "A": "18 Ω",
+      "B": "2 Ω",
+      "C": "3 Ω",
+      "D": "6 Ω"
+    },
+    "answer": "B",
+    "explanation": "Mắc song song: 1/Rtd = 1/R1 + 1/R2 + 1/R3 = 3/6 => Rtd = 6/3 = 2 Ω.",
+    "newton_hint": "Khi n điện trở giống nhau mắc song song, lấy giá trị 1 điện trở chia cho số nhánh (6 chia 3)."
+  },
+  {
+    "id": 215,
+    "grade": 11,
+    "level": 2,
+    "topic": "Vật lý 11 - Phản xạ toàn phần",
+    "question": "Điều kiện để xảy ra phản xạ toàn phần tại mặt phân cách giữa hai môi trường là:",
+    "options": {
+      "A": "Ánh sáng đi từ môi trường kém sang chiết quang hơn",
+      "B": "Ánh sáng đi từ môi trường chiết quang hơn sang kém hơn và i ≥ igh",
+      "C": "Góc tới i < igh",
+      "D": "Góc tới luôn bằng 90°"
+    },
+    "answer": "B",
+    "explanation": "Phải đi từ môi trường chiết suất lớn sang chiết suất nhỏ hơn (n1 > n2) và góc tới i lớn hơn hoặc bằng góc giới hạn igh.",
+    "newton_hint": "Đi từ nơi chiết suất cao sang thấp và góc tới phải đủ xiên lớn hơn góc giới hạn."
+  },
+  {
+    "id": 220,
+    "grade": 11,
+    "level": 2,
+    "topic": "Vật lý 11 - Từ trường dòng điện tròn",
+    "question": "Cảm ứng từ B tại tâm của một khung dây tròn gồm N vòng bán kính R mang dòng điện I là:",
+    "options": {
+      "A": "B = 2π·10⁻⁷ · N·I / R",
+      "B": "B = 4π·10⁻⁷ · N·I / R",
+      "C": "B = 2·10⁻⁷ · I / R",
+      "D": "B = 2π·10⁻⁷ · I·R"
+    },
+    "answer": "A",
+    "explanation": "Công thức cảm ứng từ tại tâm khung dây tròn: B = 2π·10⁻⁷ · (N·I / R).",
+    "newton_hint": "Nhớ hệ số 2 pi nhân 10 mũ trừ 7, nhân số vòng N và dòng điện I chia bán kính R."
+  },
+  {
+    "id": 214,
+    "grade": 11,
+    "level": 2,
+    "topic": "Vật lý 11 - Toàn mạch",
+    "question": "Nguồn điện có E = 12 V, r = 1 Ω mắc với điện trở mạch ngoài R = 5 Ω thành mạch kín. Cường độ dòng điện là:",
+    "options": {
+      "A": "2.4 A",
+      "B": "2.0 A",
+      "C": "1.2 A",
+      "D": "3.0 A"
+    },
+    "answer": "B",
+    "explanation": "Định luật Ôm cho toàn mạch: I = E / (R + r) = 12 / (5 + 1) = 2.0 A.",
+    "newton_hint": "Lấy suất điện động 12 V chia cho tổng trở ngoài và trong (5 + 1 = 6 Ω)."
+  },
+  {
+    "id": 232,
+    "grade": 11,
+    "level": 3,
+    "topic": "Vật lý 11 - Tụ điện ghép",
+    "question": "Hai tụ điện C1 = 2 µF và C2 = 4 µF mắc nối tiếp rồi nối vào nguồn U = 120 V. Hiệu điện thế trên tụ C1 là:",
+    "options": {
+      "A": "80 V",
+      "B": "40 V",
+      "C": "60 V",
+      "D": "120 V"
+    },
+    "answer": "A",
+    "explanation": "Mắc nối tiếp điện tích bằng nhau: Q = C1·U1 = C2·U2 => U1/U2 = C2/C1 = 4/2 = 2. Mà U1 + U2 = 120 V => U1 = 80 V.",
+    "newton_hint": "Tụ có điện dung nhỏ hơn sẽ gánh hiệu điện thế lớn hơn gấp đôi."
+  },
+  {
+    "id": 227,
+    "grade": 11,
+    "level": 3,
+    "topic": "Vật lý 11 - Suất điện động tự cảm",
+    "question": "Ống dây có L = 0.2 H, dòng điện giảm đều từ 5 A về 1 A trong thời gian 0.1 s. Độ lớn suất điện động tự cảm xuất hiện là:",
+    "options": {
+      "A": "8 V",
+      "B": "0.8 V",
+      "C": "12 V",
+      "D": "4 V"
+    },
+    "answer": "A",
+    "explanation": "Suất điện động tự cảm: etc = L · |Δi / Δt| = 0.2 · |(1 - 5) / 0.1| = 0.2 · 40 = 8 V.",
+    "newton_hint": "Độ tự cảm 0.2 nhân tốc độ biến thiên dòng điện 40 A/s cho ra 8 V."
+  },
+  {
+    "id": 229,
+    "grade": 11,
+    "level": 3,
+    "topic": "Vật lý 11 - Chùm sáng phản xạ toàn phần",
+    "question": "Tia sáng truyền từ nước (n = 4/3) sang không khí (n = 1). Góc giới hạn phản xạ toàn phần igh có giá trị:",
+    "options": {
+      "A": "48.6°",
+      "B": "60°",
+      "C": "41.8°",
+      "D": "30°"
+    },
+    "answer": "A",
+    "explanation": "Sin(igh) = n2 / n1 = 1 / (4/3) = 3/4 = 0.75 => igh = arcsin(0.75) ≈ 48.6°.",
+    "newton_hint": "Sin góc giới hạn bằng 3/4 = 0.75, bấm máy tính nghịch đảo sin ra xấp xỉ 48.6 độ."
+  },
+  {
+    "id": 223,
+    "grade": 11,
+    "level": 3,
+    "topic": "Vật lý 11 - Suất điện động chuyển động",
+    "question": "Thanh kim loại dài l = 0.5 m chuyển động vuông góc với từ trường B = 0.4 T với vận tốc v = 10 m/s. Suất điện động cảm ứng trong thanh là:",
+    "options": {
+      "A": "2.0 V",
+      "B": "0.2 V",
+      "C": "4.0 V",
+      "D": "1.0 V"
+    },
+    "answer": "A",
+    "explanation": "Suất điện động cảm ứng: ec = B·v·l·sin(90°) = 0.4 · 10 · 0.5 = 2.0 V.",
+    "newton_hint": "Tích của 3 đại lượng: B = 0.4 nhân v = 10 rồi nhân l = 0.5 ra 2 V."
+  },
+  {
+    "id": 116,
+    "grade": 10,
+    "level": 2,
+    "topic": "Vật lý 10 - Quá trình đẳng nhiệt",
+    "question": "Trong quá trình đẳng nhiệt của một lượng khí lí tưởng xác định, thể tích V và áp suất p liên hệ theo:",
+    "options": {
+      "A": "p tỉ lệ thuận với V",
+      "B": "Tích p·V = hằng số (tỉ lệ nghịch)",
+      "C": "Tổng p + V = hằng số",
+      "D": "p tỉ lệ với V²"
+    },
+    "answer": "B",
+    "explanation": "Định luật Boyle - Mariotte: Ở nhiệt độ không đổi, p1·V1 = p2·V2.",
+    "newton_hint": "Khi ép nén xi-lanh giảm thể tích đi một nửa thì áp suất khí bên trong tăng vọt gấp đôi."
+  },
+  {
+    "id": 127,
+    "grade": 10,
+    "level": 3,
+    "topic": "Vật lý 10 - Con lắc thử đạn",
+    "question": "Một viên đạn m = 10 g găm vào khối gỗ M = 990 g làm con lắc bay lên độ cao cực đại h = 0.2 m (lấy g = 10 m/s²). Tốc độ ban đầu của đạn là:",
+    "options": {
+      "A": "200 m/s",
+      "B": "100 m/s",
+      "C": "50 m/s",
+      "D": "300 m/s"
+    },
+    "answer": "A",
+    "explanation": "Vận tốc hệ ngay sau va chạm V = √(2gh) = √(2·10·0.2) = 2 m/s. Động lượng: m·v = (M + m)·V => 0.01·v = 1.0·2 => v = 200 m/s.",
+    "newton_hint": "Tính ngược từ độ cao h tìm vận tốc hệ (2 m/s), sau đó nhân với tỉ lệ khối lượng 100 lần."
+  },
+  {
+    "id": 130,
+    "grade": 10,
+    "level": 3,
+    "topic": "Vật lý 10 - Công suất ô tô lên dốc",
+    "question": "Một ô tô khối lượng m chuyển động thẳng đều lên dốc nghiêng góc α với vận tốc v không đổi. Bỏ qua ma sát, công suất động cơ ô tô là:",
+    "options": {
+      "A": "P = m·g·v·cosα",
+      "B": "P = m·g·v·sinα",
+      "C": "P = m·g·v",
+      "D": "P = 0.5·m·g·v·sinα"
+    },
+    "answer": "B",
+    "explanation": "Lực kéo cân bằng thành phần trọng lực dọc dốc Fk = P1 = mg·sinα. Công suất P = Fk·v = mg·v·sinα.",
+    "newton_hint": "Thành phần kéo xe lên dốc tỉ lệ với sin góc nghiêng, nhân với vận tốc xe chạy."
+  }
+]

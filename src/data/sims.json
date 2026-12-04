@@ -1,0 +1,1579 @@
+{
+ "domains": [
+  {
+   "id": "dao-dong-song",
+   "name": "Dao động & Sóng",
+   "grades": [
+    11
+   ],
+   "groups": [
+    {
+     "id": "dao-dong",
+     "name": "Dao động điều hòa",
+     "grade": 11
+    },
+    {
+     "id": "song",
+     "name": "Sóng cơ & Sóng ánh sáng",
+     "grade": 11
+    }
+   ]
+  },
+  {
+   "id": "dien-tu",
+   "name": "Điện & Từ trường",
+   "grades": [
+    11,
+    12
+   ],
+   "groups": [
+    {
+     "id": "dien-truong",
+     "name": "Điện trường & Tụ điện",
+     "grade": 11
+    },
+    {
+     "id": "mach-tu",
+     "name": "Mạch điện & Cảm ứng từ",
+     "grade": "11-12"
+    }
+   ]
+  },
+  {
+   "id": "co-hoc",
+   "name": "Cơ học & Chất lưu",
+   "grades": [
+    10
+   ],
+   "groups": [
+    {
+     "id": "dong-luc-hoc",
+     "name": "Động lực học & Chuyển động",
+     "grade": 10
+    },
+    {
+     "id": "nang-luong-ap-suat",
+     "name": "Cơ năng & Áp suất chất lưu",
+     "grade": 10
+    }
+   ]
+  },
+  {
+   "id": "nhiet-hoc",
+   "name": "Nhiệt học & Khí lí tưởng",
+   "grades": [
+    12
+   ],
+   "groups": [
+    {
+     "id": "nhiet-khi",
+     "name": "Vật lí nhiệt & Khí lí tưởng",
+     "grade": 12
+    }
+   ]
+  },
+  {
+   "id": "hat-nhan",
+   "name": "Vật lí hạt nhân",
+   "grades": [
+    12
+   ],
+   "groups": [
+    {
+     "id": "hat-nhan-group",
+     "name": "Cấu trúc & Phóng xạ hạt nhân",
+     "grade": 12
+    }
+   ]
+  }
+ ],
+ "sims": [
+  {
+   "thumb": "assets/media/sims/dd-vong-tron.webp",
+   "id": "dd-vong-tron",
+   "num": 1,
+   "domain": "dao-dong-song",
+   "group": "dao-dong",
+   "grade": 11,
+   "title": "Chuyển động tròn đều & Dao động điều hòa",
+   "subtitle": "Hình chiếu lên trục Ox đồng bộ đồ thị hình sin x(t)",
+   "badge": "2D • Đồ thị x(t)",
+   "formulas": [
+    "x = A·cos(ω t + φ)",
+    "T = 2π/ω, f = 1/T"
+   ],
+   "guide": "Điều chỉnh biên độ A, tần số góc ω và pha ban đầu φ để quan sát điểm P quay tròn đều chiếu xuống trục Ox tạo thành dao động điều hòa và vẽ đồ thị x(t).",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "A",
+     "label": "Biên độ A",
+     "min": 2,
+     "max": 10,
+     "step": 0.5,
+     "value": 6,
+     "unit": "cm"
+    },
+    {
+     "key": "omega",
+     "label": "Tần số góc ω",
+     "min": 0.5,
+     "max": 6,
+     "step": 0.25,
+     "value": 2,
+     "unit": "rad/s"
+    },
+    {
+     "key": "phi",
+     "label": "Pha ban đầu φ",
+     "min": -180,
+     "max": 180,
+     "step": 15,
+     "value": 0,
+     "unit": "°"
+    },
+    {
+     "key": "showProj",
+     "label": "Hiện đường gióng",
+     "value": true,
+     "type": "toggle"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/dd-vecto-pha.webp",
+   "id": "dd-vecto-pha",
+   "num": 2,
+   "domain": "dao-dong-song",
+   "group": "dao-dong",
+   "grade": 11,
+   "title": "Vectơ quay & Quan hệ pha giữa x, v, a",
+   "subtitle": "So sánh pha: v sớm pha π/2 so với x; a ngược pha với x",
+   "badge": "Vectơ quay • x, v, a",
+   "formulas": [
+    "v = -ω A·sin(ω t + φ) = ω A·cos(ω t + φ + π/2)",
+    "a = -ω² x = ω² A·cos(ω t + φ + π)"
+   ],
+   "guide": "Quan sát 3 vectơ quay đồng thời và 3 đường đồ thị x(t), v(t), a(t). Khi vật qua VTCB (x = 0), vận tốc đạt cực đại và gia tốc bằng 0; ở biên, v = 0 và |a| cực đại.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "A",
+     "label": "Biên độ A",
+     "min": 2,
+     "max": 10,
+     "step": 0.5,
+     "value": 5,
+     "unit": "cm"
+    },
+    {
+     "key": "omega",
+     "label": "Tần số góc ω",
+     "min": 0.5,
+     "max": 5,
+     "step": 0.25,
+     "value": 2,
+     "unit": "rad/s"
+    },
+    {
+     "key": "showV",
+     "label": "Hiện vận tốc v(t)",
+     "value": true,
+     "type": "toggle"
+    },
+    {
+     "key": "showA",
+     "label": "Hiện gia tốc a(t)",
+     "value": true,
+     "type": "toggle"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/dd-con-lac-lo-xo.webp",
+   "id": "dd-con-lac-lo-xo",
+   "num": 3,
+   "domain": "dao-dong-song",
+   "group": "dao-dong",
+   "grade": 11,
+   "title": "Con lắc lò xo: Lực kéo về, Chu kì & Cơ năng",
+   "subtitle": "Khảo sát k, m, biên độ A & chuyển hóa động năng – thế năng",
+   "badge": "Động lực học & Năng lượng",
+   "formulas": [
+    "T = 2π√m/k, Fkv = -kx",
+    "W = W_đ + Wt = 1/2mv² + 1/2kx² = 1/2kA²"
+   ],
+   "guide": "Thay đổi độ cứng k và khối lượng m để kiểm nghiệm chu kì T không phụ thuộc biên độ A. Quan sát lực kéo về luôn hướng về VTCB và tổng cơ năng W không đổi.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "k",
+     "label": "Độ cứng k",
+     "min": 10,
+     "max": 100,
+     "step": 5,
+     "value": 40,
+     "unit": "N/m"
+    },
+    {
+     "key": "m",
+     "label": "Khối lượng m",
+     "min": 0.2,
+     "max": 2.5,
+     "step": 0.1,
+     "value": 1,
+     "unit": "kg"
+    },
+    {
+     "key": "A",
+     "label": "Biên độ A",
+     "min": 2,
+     "max": 12,
+     "step": 1,
+     "value": 8,
+     "unit": "cm"
+    },
+    {
+     "key": "showForce",
+     "label": "Hiện vectơ lực kéo về",
+     "value": true,
+     "type": "toggle"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/dd-con-lac-don.webp",
+   "id": "dd-con-lac-don",
+   "num": 4,
+   "domain": "dao-dong-song",
+   "group": "dao-dong",
+   "grade": 11,
+   "title": "Con lắc đơn: Chuyển động & Chu kì",
+   "subtitle": "Phân tích trọng lực P, lực căng T và đổi gia tốc trọng trường g",
+   "badge": "Phân tích lực & Chu kì",
+   "formulas": [
+    "T = 2π√ℓ/g (α₀ le 10^°)",
+    "Wt = mgℓ(1 - cosα), Tdây = mg(3·cosα - 2·cosα₀)"
+   ],
+   "guide": "So sánh chu kì khi thay đổi chiều dài dây ℓ hoặc chuyển sang Mặt Trăng (g = 1,62 m/s²), Sao Hỏa (g = 3,71 m/s²). Bật vectơ lực để quan sát lực kéo về tiếp tuyến Pt.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "L",
+     "label": "Chiều dài dây ℓ",
+     "min": 0.4,
+     "max": 2.5,
+     "step": 0.1,
+     "value": 1,
+     "unit": "m"
+    },
+    {
+     "key": "alpha0",
+     "label": "Biên độ góc α₀",
+     "min": 5,
+     "max": 45,
+     "step": 1,
+     "value": 15,
+     "unit": "°"
+    },
+    {
+     "key": "g",
+     "label": "Gia tốc trọng trường g",
+     "value": 9.81,
+     "unit": "m/s²",
+     "type": "select",
+     "options": [
+      {
+       "value": 9.81,
+       "label": "Trái Đất (9,81 m/s²)"
+      },
+      {
+       "value": 1.62,
+       "label": "Mặt Trăng (1,62 m/s²)"
+      },
+      {
+       "value": 3.71,
+       "label": "Sao Hỏa (3,71 m/s²)"
+      },
+      {
+       "value": 24.79,
+       "label": "Sao Mộc (24,79 m/s²)"
+      }
+     ]
+    },
+    {
+     "key": "showVec",
+     "label": "Hiện vectơ P, T, v",
+     "value": true,
+     "type": "toggle"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/dd-tat-dan.webp",
+   "id": "dd-tat-dan",
+   "num": 5,
+   "domain": "dao-dong-song",
+   "group": "dao-dong",
+   "grade": 11,
+   "title": "Dao động tắt dần trong các môi trường",
+   "subtitle": "Biên độ và cơ năng giảm dần do lực cản nhớt (Không khí / Nước / Dầu)",
+   "badge": "Môi trường cản",
+   "formulas": [
+    "x(t) = A₀ e^-γ tcos(ω' t + φ), γ = b/2m",
+    "W(t) ≈ W₀ e⁻²γ t"
+   ],
+   "guide": "Tăng hệ số lực cản b (hoặc chọn môi trường Nước / Dầu nhớt) để thấy biên độ tắt càng nhanh. Đường nét đứt chính là đường bao giảm theo hàm mũ.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "env",
+     "label": "Môi trường",
+     "value": "air",
+     "type": "select",
+     "options": [
+      {
+       "value": "air",
+       "label": "Không khí (cản rất nhỏ)"
+      },
+      {
+       "value": "water",
+       "label": "Nước (cản trung bình)"
+      },
+      {
+       "value": "oil",
+       "label": "Dầu nhớt (cản lớn)"
+      },
+      {
+       "value": "custom",
+       "label": "Tùy chỉnh theo thanh trượt"
+      }
+     ]
+    },
+    {
+     "key": "b",
+     "label": "Hệ số lực cản b",
+     "min": 0,
+     "max": 2.5,
+     "step": 0.05,
+     "value": 0.25,
+     "unit": "N·s/m"
+    },
+    {
+     "key": "k",
+     "label": "Độ cứng k",
+     "min": 15,
+     "max": 80,
+     "step": 5,
+     "value": 35,
+     "unit": "N/m"
+    },
+    {
+     "key": "showEnv",
+     "label": "Hiện đường bao biên độ",
+     "value": true,
+     "type": "toggle"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/dd-cong-huong.webp",
+   "id": "dd-cong-huong",
+   "num": 6,
+   "domain": "dao-dong-song",
+   "group": "dao-dong",
+   "grade": 11,
+   "title": "Dao động cưỡng bức & Hiện tượng cộng hưởng",
+   "subtitle": "Khảo sát biên độ cưỡng bức A(f) khi tần số ngoại lực f tiến gần f₀",
+   "badge": "Đường cong cộng hưởng",
+   "formulas": [
+    "A(f) = dfracF₀ / m√(ω₀² - ω²)² + (2γω)²",
+    "Cộng hưởng khi f = f₀ Rightarrow A = A_max"
+   ],
+   "guide": "Kéo tần số ngoại lực f tiến sát tần số riêng f₀ = 1,50 Hz để thấy biên độ dao động tăng vọt. Giảm lực cản γ để quan sát đỉnh cộng hưởng sắc nhọn hơn.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "f",
+     "label": "Tần số ngoại lực f",
+     "min": 0.4,
+     "max": 3,
+     "step": 0.05,
+     "value": 1,
+     "unit": "Hz"
+    },
+    {
+     "key": "f0",
+     "label": "Tần số riêng f₀",
+     "min": 0.8,
+     "max": 2.4,
+     "step": 0.1,
+     "value": 1.5,
+     "unit": "Hz"
+    },
+    {
+     "key": "gamma",
+     "label": "Lực cản môi trường γ",
+     "min": 0.12,
+     "max": 1.2,
+     "step": 0.04,
+     "value": 0.28,
+     "unit": "s⁻¹"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/song-tren-day.webp",
+   "id": "song-tren-day",
+   "num": 7,
+   "domain": "dao-dong-song",
+   "group": "song",
+   "grade": 11,
+   "title": "Sóng trên dây & Sóng dừng (Nút – Bụng)",
+   "subtitle": "Quan sát phần tử dây dao động tại chỗ, bước sóng λ và sóng dừng",
+   "badge": "Sóng truyền & Sóng dừng",
+   "formulas": [
+    "λ = vT = v/f",
+    "Sóng dừng 2 đầu cố định: ℓ = kλ/2 (k in mathbbN^*)"
+   ],
+   "guide": "Chuyển giữa chế độ Sóng truyền (chú ý các điểm màu vàng chỉ dao động lên xuống tại chỗ!) và chế độ Sóng dừng để quan sát điểm nút đứng yên, điểm bụng dao động cực đại.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "mode",
+     "label": "Chế độ sóng",
+     "value": "travel",
+     "type": "select",
+     "options": [
+      {
+       "value": "travel",
+       "label": "Sóng truyền ngang trên dây"
+      },
+      {
+       "value": "standing_fixed",
+       "label": "Sóng dừng (2 đầu cố định)"
+      },
+      {
+       "value": "standing_free",
+       "label": "Sóng dừng (1 cố định, 1 tự do)"
+      }
+     ]
+    },
+    {
+     "key": "freq",
+     "label": "Tần số f",
+     "min": 0.5,
+     "max": 4,
+     "step": 0.25,
+     "value": 1.5,
+     "unit": "Hz"
+    },
+    {
+     "key": "amp",
+     "label": "Biên độ A",
+     "min": 1,
+     "max": 6,
+     "step": 0.5,
+     "value": 3.5,
+     "unit": "cm"
+    },
+    {
+     "key": "harm",
+     "label": "Số bó sóng (k)",
+     "min": 1,
+     "max": 6,
+     "step": 1,
+     "value": 3,
+     "unit": "bó"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/song-giao-thoa-nuoc.webp",
+   "id": "song-giao-thoa-nuoc",
+   "num": 8,
+   "domain": "dao-dong-song",
+   "group": "song",
+   "grade": 11,
+   "title": "Giao thoa sóng trên mặt nước (2 nguồn kết hợp)",
+   "subtitle": "Bản đồ gợn sóng 2D trực tiếp với các vân cực đại & cực tiểu hypebol",
+   "badge": "2D • Giao thoa 2 nguồn",
+   "formulas": [
+    "Cực đại (đồng pha): d₂ - d₁ = kλ",
+    "Cực tiểu (đồng pha): d₂ - d₁ = (k + 1/2)λ"
+   ],
+   "guide": "Thay đổi bước sóng λ, khoảng cách hai nguồn S₁S₂ và độ lệch pha (cùng pha / ngược pha) để đếm số đường cực đại và cực tiểu giao thoa trên đoạn S₁S₂.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "d",
+     "label": "Khoảng cách S₁S₂",
+     "min": 6,
+     "max": 18,
+     "step": 1,
+     "value": 12,
+     "unit": "cm"
+    },
+    {
+     "key": "lam",
+     "label": "Bước sóng λ",
+     "min": 1.5,
+     "max": 5,
+     "step": 0.25,
+     "value": 2.5,
+     "unit": "cm"
+    },
+    {
+     "key": "phase",
+     "label": "Độ lệch pha Δφ",
+     "value": "same",
+     "type": "select",
+     "options": [
+      {
+       "value": "same",
+       "label": "Hai nguồn cùng pha (Δφ = 0)"
+      },
+      {
+       "value": "opp",
+       "label": "Hai nguồn ngược pha (Δφ = π)"
+      }
+     ]
+    },
+    {
+     "key": "showHyper",
+     "label": "Vẽ đường cực đại/cực tiểu",
+     "value": true,
+     "type": "toggle"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/song-yang.webp",
+   "id": "song-yang",
+   "num": 9,
+   "domain": "dao-dong-song",
+   "group": "song",
+   "grade": 11,
+   "title": "Giao thoa ánh sáng khe Y-âng (Thí nghiệm Young)",
+   "subtitle": "Đổi bước sóng 380–760 nm theo màu sắc thực, đo khoảng vân i",
+   "badge": "Quang phổ thực • Vân sáng/tối",
+   "formulas": [
+    "i = λ D/a",
+    "xs = k i, xt = (k + 1/2)i"
+   ],
+   "guide": "Kéo bước sóng λ từ ánh sáng tím (380 nm) đến đỏ (760 nm) để quan sát màu ánh sáng và khoảng vân i thay đổi trực tiếp trên màn quan sát và đồ thị cường độ sáng I(x).",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "lam",
+     "label": "Bước sóng λ",
+     "min": 380,
+     "max": 760,
+     "step": 5,
+     "value": 550,
+     "unit": "nm"
+    },
+    {
+     "key": "a",
+     "label": "Khoảng cách 2 khe a",
+     "min": 0.5,
+     "max": 3,
+     "step": 0.1,
+     "value": 1.2,
+     "unit": "mm"
+    },
+    {
+     "key": "D",
+     "label": "Khoảng cách tới màn D",
+     "min": 0.8,
+     "max": 3,
+     "step": 0.1,
+     "value": 1.8,
+     "unit": "m"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/song-thang-dien-tu.webp",
+   "id": "song-thang-dien-tu",
+   "num": 10,
+   "domain": "dao-dong-song",
+   "group": "song",
+   "grade": 11,
+   "title": "Sóng điện từ (3D) & Thang sóng điện từ",
+   "subtitle": "Hai vectơ E, B vuông góc dao động cùng pha & phổ từ Sóng vô tuyến Gamma",
+   "badge": "3D trực quan • E ⊥ B ⊥ v",
+   "formulas": [
+    "c = λ f = 3× 10⁸ m/s, E perp B perp v"
+   ],
+   "guide": "Chọn từng vùng bức xạ trên Thang sóng điện từ (Vô tuyến, Vi sóng, Hồng ngoại, Ánh sáng nhìn thấy, Tử ngoại, Tia X, Gamma) để xem bước sóng, tần số, ứng dụng và sóng 3D E–B.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "band",
+     "label": "Vùng sóng điện từ",
+     "value": "visible",
+     "type": "select",
+     "options": [
+      {
+       "value": "radio",
+       "label": "Sóng vô tuyến (λ > 1 mm)"
+      },
+      {
+       "value": "micro",
+       "label": "Vi sóng (1 mm – 1 m)"
+      },
+      {
+       "value": "ir",
+       "label": "Tia hồng ngoại (760 nm – 1 mm)"
+      },
+      {
+       "value": "visible",
+       "label": "Ánh sáng nhìn thấy (380 – 760 nm)"
+      },
+      {
+       "value": "uv",
+       "label": "Tia tử ngoại (10 – 380 nm)"
+      },
+      {
+       "value": "xray",
+       "label": "Tia X (10 pm – 10 nm)"
+      },
+      {
+       "value": "gamma",
+       "label": "Tia Gamma (< 10 pm)"
+      }
+     ]
+    },
+    {
+     "key": "speed",
+     "label": "Tốc độ truyền hiển thị",
+     "min": 0.2,
+     "max": 2.5,
+     "step": 0.1,
+     "value": 1,
+     "unit": "x"
+    },
+    {
+     "key": "showB",
+     "label": "Hiện vectơ từ trường B",
+     "value": true,
+     "type": "toggle"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/dien-coulomb.webp",
+   "id": "dien-coulomb",
+   "num": 11,
+   "domain": "dien-tu",
+   "group": "dien-truong",
+   "grade": 11,
+   "title": "Định luật Coulomb – Lực tương tác hai điện tích",
+   "subtitle": "Kéo thả trực tiếp q₁, q₂ trên thước đo, đổi điện môi ε và quan sát lực hút/đẩy",
+   "badge": "Kéo thả • Tương tác điện",
+   "formulas": [
+    "F = k|q₁ q₂|/ε r², k = 9× 10⁹ N·m²/C²"
+   ],
+   "guide": "Kéo thả trực tiếp hai quả cầu điện tích q₁, q₂ trên màn hình hoặc dùng thanh trượt để thấy lực tĩnh điện tỉ lệ nghịch với bình phương khoảng cách r² và giảm ε lần trong điện môi.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "q1",
+     "label": "Điện tích q₁",
+     "min": -10,
+     "max": 10,
+     "step": 1,
+     "value": 4,
+     "unit": "μC"
+    },
+    {
+     "key": "q2",
+     "label": "Điện tích q₂",
+     "min": -10,
+     "max": 10,
+     "step": 1,
+     "value": -6,
+     "unit": "μC"
+    },
+    {
+     "key": "r",
+     "label": "Khoảng cách r",
+     "min": 3,
+     "max": 15,
+     "step": 0.5,
+     "value": 6,
+     "unit": "cm"
+    },
+    {
+     "key": "eps",
+     "label": "Môi trường điện môi ε",
+     "value": 1,
+     "type": "select",
+     "options": [
+      {
+       "value": 1,
+       "label": "Chân không / Không khí (ε = 1)"
+      },
+      {
+       "value": 2.2,
+       "label": "Dầu hỏa (ε = 2,2)"
+      },
+      {
+       "value": 4.5,
+       "label": "Thủy tinh (ε = 4,5)"
+      },
+      {
+       "value": 81,
+       "label": "Nước tinh khiết (ε = 81)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/dien-truong.webp",
+   "id": "dien-truong",
+   "num": 12,
+   "domain": "dien-tu",
+   "group": "dien-truong",
+   "grade": 11,
+   "title": "Điện trường – Đường sức điện & Điện thế",
+   "subtitle": "Trực quan hóa đường sức đi ra từ điện tích dương, đi vào điện tích âm & cảm biến kéo thả",
+   "badge": "Đường sức & Cảm biến E, V",
+   "formulas": [
+    "E = Σ Ei, E = k|q|/ε r², V = kq/ε r"
+   ],
+   "guide": "Chọn cấu hình điện tích (Lưỡng cực, Hai điện tích cùng dấu, 1 điện tích điểm) rồi KÉO THẢ cảm biến màu vàng (•) đến vị trí bất kì để đo vectơ cường độ điện trường E và điện thế V.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "preset",
+     "label": "Hệ điện tích",
+     "value": "dipole",
+     "type": "select",
+     "options": [
+      {
+       "value": "dipole",
+       "label": "Lưỡng cực điện (+q và −q)"
+      },
+      {
+       "value": "same_pos",
+       "label": "Hai điện tích dương (+q và +q)"
+      },
+      {
+       "value": "single_pos",
+       "label": "Một điện tích dương (+q)"
+      },
+      {
+       "value": "single_neg",
+       "label": "Một điện tích âm (−q)"
+      }
+     ]
+    },
+    {
+     "key": "qMag",
+     "label": "Độ lớn |q|",
+     "min": 1,
+     "max": 10,
+     "step": 1,
+     "value": 5,
+     "unit": "nC"
+    },
+    {
+     "key": "showGrid",
+     "label": "Hiện lưới vectơ E",
+     "value": true,
+     "type": "toggle"
+    },
+    {
+     "key": "showLines",
+     "label": "Hiện đường sức điện",
+     "value": true,
+     "type": "toggle"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/dien-hat-chuyen-dong.webp",
+   "id": "dien-hat-chuyen-dong",
+   "num": 13,
+   "domain": "dien-tu",
+   "group": "dien-truong",
+   "grade": 11,
+   "title": "Hạt mang điện trong điện trường đều",
+   "subtitle": "Phóng electron / proton vào giữa hai bản tụ phẳng, khảo sát độ lệch y",
+   "badge": "Quỹ đạo parabol • CRT",
+   "formulas": [
+    "E = U/d, a = |q|E/m, y = |q|U/2mdv₀²x²"
+   ],
+   "guide": "Điều chỉnh hiệu điện thế U giữa 2 bản tụ và vận tốc ban đầu v₀ để xem hạt bị lệch về bản trái dấu theo quỹ đạo parabol (nguyên lí ống phóng điện tử & máy in phun).",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "particle",
+     "label": "Loại hạt",
+     "value": "electron",
+     "type": "select",
+     "options": [
+      {
+       "value": "electron",
+       "label": "Electron (q < 0, lệch về bản +)"
+      },
+      {
+       "value": "proton",
+       "label": "Hạt dương (q > 0, lệch về bản −)"
+      }
+     ]
+    },
+    {
+     "key": "U",
+     "label": "Hiệu điện thế U",
+     "min": 50,
+     "max": 500,
+     "step": 25,
+     "value": 200,
+     "unit": "V"
+    },
+    {
+     "key": "v0",
+     "label": "Vận tốc đầu v₀",
+     "min": 4,
+     "max": 16,
+     "step": 1,
+     "value": 10,
+     "unit": "×10⁶ m/s"
+    },
+    {
+     "key": "d",
+     "label": "Khoảng cách 2 bản d",
+     "min": 2,
+     "max": 6,
+     "step": 0.5,
+     "value": 4,
+     "unit": "cm"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/dien-tu-dien.webp",
+   "id": "dien-tu-dien",
+   "num": 14,
+   "domain": "dien-tu",
+   "group": "dien-truong",
+   "grade": 11,
+   "title": "Tụ điện phẳng: Nạp & Phóng điện",
+   "subtitle": "Đổi diện tích S, khoảng cách d, điện môi ε và đóng khóa nạp/phóng qua bóng đèn",
+   "badge": "Mạch RC • Đồ thị u(t), i(t)",
+   "formulas": [
+    "C = εε₀ S/d, Q = CU, W = 1/2CU²"
+   ],
+   "guide": "Chuyển khóa K sang \"Nạp điện\" để tích điện cho tụ từ nguồn E, sau đó gạt sang \"Phóng điện\" để xem dòng điện phóng làm sáng bóng đèn rồi tắt dần theo đồ thị hàm mũ.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "sw",
+     "label": "Khóa chuyển mạch K",
+     "value": "charge",
+     "type": "select",
+     "options": [
+      {
+       "value": "charge",
+       "label": "Vị trí 1: Nạp điện từ nguồn E"
+      },
+      {
+       "value": "discharge",
+       "label": "Vị trí 2: Phóng điện qua tải R"
+      }
+     ]
+    },
+    {
+     "key": "E",
+     "label": "Suất điện động E",
+     "min": 3,
+     "max": 24,
+     "step": 1,
+     "value": 12,
+     "unit": "V"
+    },
+    {
+     "key": "R",
+     "label": "Điện trở tải R",
+     "min": 1,
+     "max": 10,
+     "step": 0.5,
+     "value": 3,
+     "unit": "kΩ"
+    },
+    {
+     "key": "C",
+     "label": "Điện dung C",
+     "min": 0.2,
+     "max": 2,
+     "step": 0.1,
+     "value": 0.8,
+     "unit": "mF"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/dien-mach-dc.webp",
+   "id": "dien-mach-dc",
+   "num": 15,
+   "domain": "dien-tu",
+   "group": "mach-tu",
+   "grade": 11,
+   "title": "Bộ lắp ráp Mạch điện DC & Định luật Ôm",
+   "subtitle": "Tự kéo thả pin, dây dẫn, điện trở, công tắc, ampe kế, vôn kế trực quan (Tiếng Việt)",
+   "badge": "PhET HTML5 • Lắp mạch thật",
+   "formulas": [
+    "I = U/R, I = dfracmathcalERN + r, UN = mathcalE - Ir"
+   ],
+   "guide": "Kéo thả pin, bóng đèn, điện trở, dây dẫn và đồng hồ đo (Ampe kế mắc nối tiếp, Vôn kế mắc song song) để khảo sát Định luật Ôm cho đoạn mạch và toàn mạch kín.",
+   "engine": "phet",
+   "controls": []
+  },
+  {
+   "thumb": "assets/media/sims/tu-cam-ung-lenz.webp",
+   "id": "tu-cam-ung-lenz",
+   "num": 16,
+   "domain": "dien-tu",
+   "group": "mach-tu",
+   "grade": 12,
+   "title": "Cảm ứng điện từ & Định luật Lenz",
+   "subtitle": "Di chuyển nam châm qua ống dây, quan sát từ thông Φ, dòng cảm ứng & điện kế G",
+   "badge": "Kéo thả • Định luật Lenz",
+   "formulas": [
+    "Phi = NBScosα, ec = -ΔPhi/Δ t"
+   ],
+   "guide": "Kéo thanh nam châm trực tiếp sang trái/phải qua lòng ống dây (hoặc bật \"Tự động dao động\") để quan sát kim điện kế G lệch ngược chiều khi đưa vào và rút ra!",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "autoMove",
+     "label": "Tự động di chuyển nam châm",
+     "value": true,
+     "type": "toggle"
+    },
+    {
+     "key": "turns",
+     "label": "Số vòng dây N",
+     "min": 3,
+     "max": 12,
+     "step": 1,
+     "value": 7,
+     "unit": "vòng"
+    },
+    {
+     "key": "speed",
+     "label": "Tốc độ di chuyển",
+     "min": 0.4,
+     "max": 2.5,
+     "step": 0.1,
+     "value": 1.2,
+     "unit": "x"
+    },
+    {
+     "key": "flip",
+     "label": "Đảo cực N – S",
+     "value": false,
+     "type": "toggle"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/tu-may-phat-bien-ap.webp",
+   "id": "tu-may-phat-bien-ap",
+   "num": 17,
+   "domain": "dien-tu",
+   "group": "mach-tu",
+   "grade": 12,
+   "title": "Máy phát điện xoay chiều & Máy biến áp",
+   "subtitle": "Khung dây quay trong từ trường B tạo e(t) hình sin & nguyên lí tăng/hạ áp",
+   "badge": "Dòng xoay chiều • Máy biến áp",
+   "formulas": [
+    "e(t) = ω NBS·sin(ω t), U₁/U₂ = N₁/N₂"
+   ],
+   "guide": "Tăng tốc độ quay khung dây hoặc số vòng dây để thấy biên độ và tần số suất điện động xoay chiều tăng đồng thời. Chuyển sang chế độ Máy biến áp để thử tăng áp/hạ áp.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "mode",
+     "label": "Mô hình",
+     "value": "gen",
+     "type": "select",
+     "options": [
+      {
+       "value": "gen",
+       "label": "Máy phát điện xoay chiều 1 pha"
+      },
+      {
+       "value": "trans",
+       "label": "Máy biến áp lí tưởng (N₁/N₂)"
+      }
+     ]
+    },
+    {
+     "key": "freq",
+     "label": "Tần số quay f",
+     "min": 0.5,
+     "max": 3,
+     "step": 0.25,
+     "value": 1,
+     "unit": "Hz"
+    },
+    {
+     "key": "N1",
+     "label": "Số vòng N₁ (hoặc khung)",
+     "min": 50,
+     "max": 400,
+     "step": 25,
+     "value": 100,
+     "unit": "vòng"
+    },
+    {
+     "key": "N2",
+     "label": "Số vòng thứ cấp N₂",
+     "min": 50,
+     "max": 600,
+     "step": 25,
+     "value": 250,
+     "unit": "vòng"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/co-tong-hop-luc.webp",
+   "id": "co-tong-hop-luc",
+   "num": 18,
+   "domain": "co-hoc",
+   "group": "dong-luc-hoc",
+   "grade": 10,
+   "title": "Tổng hợp & Phân tích lực (Hình bình hành)",
+   "subtitle": "Kéo thả đầu mũi tên F₁, F₂ trực tiếp hoặc đổi góc α để xác định hợp lực F",
+   "badge": "2D • Kéo thả vectơ",
+   "formulas": [
+    "F = F₁ + F₂",
+    "F = √F₁² + F₂² + 2F₁ F₂cosα"
+   ],
+   "guide": "Kéo trực tiếp đầu mút 2 vectơ lực trên canvas (hoặc chỉnh thanh trượt) để kiểm chứng trường hợp cùng chiều (α = 0°), vuông góc (α = 90°) và ngược chiều (α = 180°).",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "F1",
+     "label": "Độ lớn lực F₁",
+     "min": 10,
+     "max": 100,
+     "step": 5,
+     "value": 60,
+     "unit": "N"
+    },
+    {
+     "key": "F2",
+     "label": "Độ lớn lực F₂",
+     "min": 10,
+     "max": 100,
+     "step": 5,
+     "value": 50,
+     "unit": "N"
+    },
+    {
+     "key": "alpha",
+     "label": "Góc hợp bởi (F₁, F₂)",
+     "min": 0,
+     "max": 180,
+     "step": 5,
+     "value": 60,
+     "unit": "°"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/co-mat-phang-nghieng.webp",
+   "id": "co-mat-phang-nghieng",
+   "num": 19,
+   "domain": "co-hoc",
+   "group": "dong-luc-hoc",
+   "grade": 10,
+   "title": "Chuyển động trên mặt phẳng nghiêng & Ma sát",
+   "subtitle": "Phân tích P, N, Fms, góc ma sát giới hạn & đo gia tốc qua 2 cổng quang",
+   "badge": "Phân tích lực • Cổng quang",
+   "formulas": [
+    "a = g(sinα - μ·cosα)",
+    "Điều kiện trượt: tanα > μ"
+   ],
+   "guide": "Tăng dần góc nghiêng α để tìm góc bắt đầu trượt (tan α = μ). Quan sát đầy đủ các thành phần lực Pₓ, Pᵧ, phản lực N, ma sát Fms và tốc độ khi vật đi qua 2 cổng quang.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "angle",
+     "label": "Góc nghiêng α",
+     "min": 5,
+     "max": 55,
+     "step": 1,
+     "value": 25,
+     "unit": "°"
+    },
+    {
+     "key": "mu",
+     "label": "Hệ số ma sát μ",
+     "min": 0,
+     "max": 0.8,
+     "step": 0.02,
+     "value": 0.2,
+     "unit": ""
+    },
+    {
+     "key": "m",
+     "label": "Khối lượng m",
+     "min": 0.5,
+     "max": 5,
+     "step": 0.5,
+     "value": 2,
+     "unit": "kg"
+    },
+    {
+     "key": "showDecomp",
+     "label": "Phân tích Px, Py",
+     "value": true,
+     "type": "toggle"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/co-nem-xien.webp",
+   "id": "co-nem-xien",
+   "num": 20,
+   "domain": "co-hoc",
+   "group": "dong-luc-hoc",
+   "grade": 10,
+   "title": "Chuyển động ném ngang & Ném xiên",
+   "subtitle": "Vẽ quỹ đạo parabol, vectơ vₓ – vᵧ, đo tầm xa L và độ cao cực đại H",
+   "badge": "Quỹ đạo parabol • So sánh góc",
+   "formulas": [
+    "H_max = h₀ + v₀²sin²α/2g, L = v₀cosα· tbay"
+   ],
+   "guide": "Thử nghiệm góc bắn α = 30°, 45°, 60° (khi h₀ = 0) để thấy góc 45° cho tầm xa lớn nhất và hai góc phụ nhau (30° và 60°) có cùng tầm xa! Đặt α = 0°, h₀ > 0 cho chuyển động ném ngang.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "v0",
+     "label": "Vận tốc bắn v₀",
+     "min": 10,
+     "max": 35,
+     "step": 1,
+     "value": 22,
+     "unit": "m/s"
+    },
+    {
+     "key": "alpha",
+     "label": "Góc ném α",
+     "min": 0,
+     "max": 85,
+     "step": 5,
+     "value": 45,
+     "unit": "°"
+    },
+    {
+     "key": "h0",
+     "label": "Độ cao ban đầu h₀",
+     "min": 0,
+     "max": 20,
+     "step": 1,
+     "value": 0,
+     "unit": "m"
+    },
+    {
+     "key": "showVel",
+     "label": "Hiện vectơ v, vx, vy",
+     "value": true,
+     "type": "toggle"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/co-bao-toan-co-nang.webp",
+   "id": "co-bao-toan-co-nang",
+   "num": 21,
+   "domain": "co-hoc",
+   "group": "nang-luong-ap-suat",
+   "grade": 10,
+   "title": "Bảo toàn & Chuyển hóa cơ năng (Đường trượt)",
+   "subtitle": "Quan sát Wđ, Wt, Nhiệt năng Q và tổng Cơ năng W khi bật/tắt ma sát",
+   "badge": "Biểu đồ năng lượng trực tiếp",
+   "formulas": [
+    "W = W_đ + Wt = 1/2mv² + mgh = hằng số (μ = 0)"
+   ],
+   "guide": "Khi ma sát μ = 0, vật luôn leo lên đúng độ cao ban đầu h₀ ở bờ bên kia và tổng W không đổi. Tăng ma sát μ để thấy cơ năng dần chuyển hóa thành nhiệt năng Q.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "h0",
+     "label": "Độ cao thả ban đầu h₀",
+     "min": 1.5,
+     "max": 6,
+     "step": 0.5,
+     "value": 5,
+     "unit": "m"
+    },
+    {
+     "key": "m",
+     "label": "Khối lượng m",
+     "min": 1,
+     "max": 10,
+     "step": 1,
+     "value": 4,
+     "unit": "kg"
+    },
+    {
+     "key": "mu",
+     "label": "Ma sát mặt trượt μ",
+     "min": 0,
+     "max": 0.12,
+     "step": 0.01,
+     "value": 0,
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/co-ap-suat-chat-long.webp",
+   "id": "co-ap-suat-chat-long",
+   "num": 22,
+   "domain": "co-hoc",
+   "group": "nang-luong-ap-suat",
+   "grade": 10,
+   "title": "Áp suất chất lỏng & Tia nước phun thành bình",
+   "subtitle": "Khảo sát p = p₀ + ρgh theo độ sâu và quỹ đạo tia nước phun ở 3 độ sâu",
+   "badge": "Áp kế & Tia nước Torricelli",
+   "formulas": [
+    "p = p₀ + ρ g h, v = √2ghlỗ"
+   ],
+   "guide": "Đổi mực chất lỏng H và loại chất lỏng (Nước / Dầu / Thủy ngân) để quan sát áp suất tăng tuyến tính theo độ sâu và tia nước ở lỗ giữa (h = H/2) phun xa nhất!",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "H",
+     "label": "Chiều cao mực chất lỏng H",
+     "min": 1.2,
+     "max": 4,
+     "step": 0.2,
+     "value": 3,
+     "unit": "m"
+    },
+    {
+     "key": "rho",
+     "label": "Chất lỏng",
+     "value": 1000,
+     "type": "select",
+     "options": [
+      {
+       "value": 800,
+       "label": "Dầu hỏa (ρ = 800 kg/m³)"
+      },
+      {
+       "value": 1000,
+       "label": "Nước tinh khiết (ρ = 1000 kg/m³)"
+      },
+      {
+       "value": 1030,
+       "label": "Nước biển (ρ = 1030 kg/m³)"
+      },
+      {
+       "value": 13600,
+       "label": "Thủy ngân (ρ = 13600 kg/m³)"
+      }
+     ]
+    },
+    {
+     "key": "openHoles",
+     "label": "Mở 3 vòi phun thành bình",
+     "value": true,
+     "type": "toggle"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/co-archimedes.webp",
+   "id": "co-archimedes",
+   "num": 23,
+   "domain": "co-hoc",
+   "group": "nang-luong-ap-suat",
+   "grade": 10,
+   "title": "Lực đẩy Archimedes & Điều kiện vật chìm, nổi",
+   "subtitle": "So sánh trọng lượng P với lực đẩy FA khi đổi khối lượng riêng vật & chất lỏng",
+   "badge": "Chìm – Nổi – Lơ lửng",
+   "formulas": [
+    "FA = ρcl g Vchìm, P = ρvật g V"
+   ],
+   "guide": "Thay đổi khối lượng riêng của vật ρ_vật so với chất lỏng ρ_cl để quan sát trực tiếp: ρ_vật < ρ_cl (vật nổi, chìm một phần), ρ_vật = ρ_cl (lơ lửng), ρ_vật > ρ_cl (vật chìm xuống đáy).",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "rhoObj",
+     "label": "Khối lượng riêng vật ρ_vật",
+     "min": 300,
+     "max": 2700,
+     "step": 50,
+     "value": 650,
+     "unit": "kg/m³"
+    },
+    {
+     "key": "rhoFluid",
+     "label": "Chất lỏng",
+     "value": 1000,
+     "type": "select",
+     "options": [
+      {
+       "value": 800,
+       "label": "Dầu (800 kg/m³)"
+      },
+      {
+       "value": 1000,
+       "label": "Nước ngọt (1000 kg/m³)"
+      },
+      {
+       "value": 1200,
+       "label": "Nước muối bão hòa (1200 kg/m³)"
+      }
+     ]
+    },
+    {
+     "key": "vol",
+     "label": "Thể tích vật V",
+     "min": 1,
+     "max": 5,
+     "step": 0.5,
+     "value": 2,
+     "unit": "dm³"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/nhiet-chuyen-the.webp",
+   "id": "nhiet-chuyen-the",
+   "num": 24,
+   "domain": "nhiet-hoc",
+   "group": "nhiet-khi",
+   "grade": 12,
+   "title": "Đồ thị chuyển thể của nước đá & Cấu trúc chất",
+   "subtitle": "Gia nhiệt từ −20°C 120°C: xem phân tử rắn/lỏng/khí & 2 thềm nhiệt độ không đổi",
+   "badge": "Động học phân tử & Đồ thị T(t)",
+   "formulas": [
+    "Q = mcΔ T, Qnc = λ m, Qhh = Lm"
+   ],
+   "guide": "Quan sát mô hình phân tử bên trái song song với đồ thị nhiệt độ T(t) bên phải: trong suốt quá trình nóng chảy (0°C) và sôi (100°C), nhiệt độ giữ nguyên vì nhiệt lượng dùng để phá vỡ liên kết phân tử.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "power",
+     "label": "Công suất bếp đun P",
+     "min": 200,
+     "max": 1200,
+     "step": 100,
+     "value": 600,
+     "unit": "W"
+    },
+    {
+     "key": "mass",
+     "label": "Khối lượng nước đá m",
+     "min": 0.2,
+     "max": 1.5,
+     "step": 0.1,
+     "value": 0.5,
+     "unit": "kg"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/nhiet-khi-li-tuong.webp",
+   "id": "nhiet-khi-li-tuong",
+   "num": 25,
+   "domain": "nhiet-hoc",
+   "group": "nhiet-khi",
+   "grade": 12,
+   "title": "Khí lí tưởng: Định luật Boyle, Charles & Đẳng quá trình",
+   "subtitle": "Xi-lanh phân tử khí va chạm đàn hồi + đồ thị trạng thái p–V thời gian thực",
+   "badge": "Boyle • Charles • pV/T = const",
+   "formulas": [
+    "pV/T = nR = hằng số, pV = const (T = const)"
+   ],
+   "guide": "Chọn đẳng quá trình rồi thay đổi thể tích V (đẩy pít-tông) hoặc nhiệt độ tuyệt đối T (K) để quan sát mật độ va chạm thành bình và điểm trạng thái trượt chính xác trên đường đẳng nhiệt / đẳng áp / đẳng tích.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "proc",
+     "label": "Đẳng quá trình",
+     "value": "boyle",
+     "type": "select",
+     "options": [
+      {
+       "value": "boyle",
+       "label": "Đẳng nhiệt — Định luật Boyle (T = const)"
+      },
+      {
+       "value": "charles",
+       "label": "Đẳng áp — Định luật Charles (p = const)"
+      },
+      {
+       "value": "isochoric",
+       "label": "Đẳng tích (V = const)"
+      }
+     ]
+    },
+    {
+     "key": "V",
+     "label": "Thể tích xi-lanh V",
+     "min": 1,
+     "max": 5,
+     "step": 0.2,
+     "value": 2.5,
+     "unit": "lít"
+    },
+    {
+     "key": "T",
+     "label": "Nhiệt độ tuyệt đối T",
+     "min": 200,
+     "max": 600,
+     "step": 20,
+     "value": 300,
+     "unit": "K"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/nhiet-brown.webp",
+   "id": "nhiet-brown",
+   "num": 26,
+   "domain": "nhiet-hoc",
+   "group": "nhiet-khi",
+   "grade": 12,
+   "title": "Chuyển động Brown & Động học phân tử chất khí",
+   "subtitle": "Hạt phấn hoa bị phân tử nước va chạm hỗn loạn, quỹ đạo zíc-zắc phụ thuộc nhiệt độ T",
+   "badge": "Vi mô • Quỹ đạo gấp khúc",
+   "formulas": [
+    "E_đ = 3/2kB T, vrms = √3kB T/m"
+   ],
+   "guide": "Tăng nhiệt độ T để thấy các phân tử chuyển động nhiệt càng nhanh, va chạm mạnh hơn khiến hạt phấn hoa (màu vàng) đổi hướng liên tục và dịch chuyển rộng hơn.",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "T",
+     "label": "Nhiệt độ dung dịch T",
+     "min": 220,
+     "max": 550,
+     "step": 15,
+     "value": 300,
+     "unit": "K"
+    },
+    {
+     "key": "count",
+     "label": "Số phân tử va chạm",
+     "min": 40,
+     "max": 140,
+     "step": 10,
+     "value": 90,
+     "unit": "hạt"
+    },
+    {
+     "key": "showTrail",
+     "label": "Vẽ quỹ đạo hạt Brown",
+     "value": true,
+     "type": "toggle"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/hn-rutherford.webp",
+   "id": "hn-rutherford",
+   "num": 27,
+   "domain": "hat-nhan",
+   "group": "hat-nhan-group",
+   "grade": 12,
+   "title": "Thí nghiệm tán xạ hạt Alpha của Rutherford",
+   "subtitle": "Bắn chùm hạt α vào hạt nhân vàng: chứng minh nguyên tử có cấu trúc rỗng",
+   "badge": "Tán xạ Alpha • Cấu trúc nguyên tử",
+   "formulas": [
+    "FC = k2Z e²/r², d_min = 2kZe²/E_α"
+   ],
+   "guide": "Quan sát chùm hạt α đi qua vùng hạt nhân vàng (Z = 79): hầu hết đi thẳng gần như không lệch, chỉ các hạt bay rất sát hạt nhân mới bị đẩy lệch góc lớn hoặc bật ngược lại!",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "Z",
+     "label": "Điện tích hạt nhân Z",
+     "min": 20,
+     "max": 92,
+     "step": 4,
+     "value": 79,
+     "unit": "e"
+    },
+    {
+     "key": "energy",
+     "label": "Động năng hạt α",
+     "min": 3,
+     "max": 10,
+     "step": 0.5,
+     "value": 5.5,
+     "unit": "MeV"
+    },
+    {
+     "key": "rate",
+     "label": "Cường độ chùm tia",
+     "min": 1,
+     "max": 4,
+     "step": 1,
+     "value": 2,
+     "unit": "x"
+    }
+   ]
+  },
+  {
+   "thumb": "assets/media/sims/hn-phong-xa.webp",
+   "id": "hn-phong-xa",
+   "num": 28,
+   "domain": "hat-nhan",
+   "group": "hat-nhan-group",
+   "grade": 12,
+   "title": "Định luật Phóng xạ & Chu kì bán rã T₁/₂",
+   "subtitle": "Mô phỏng phân rã ngẫu nhiên 400 hạt nhân đồng bộ đường cong N(t) = N₀·2^(−t/T)",
+   "badge": "Ngẫu nhiên • Chu kì bán rã T",
+   "formulas": [
+    "N(t) = N₀ · 2^-t/T = N₀ e^-λ t, λ = ln 2/T"
+   ],
+   "guide": "Quan sát quá trình phân rã mang tính ngẫu nhiên ở từng hạt nhưng tuân chặt quy luật thống kê: sau mỗi chu kì T, số hạt nhân mẹ còn lại đúng bằng một nửa (50% 25% 12,5%).",
+   "engine": "canvas",
+   "controls": [
+    {
+     "key": "halfLife",
+     "label": "Chu kì bán rã T₁/₂",
+     "min": 2,
+     "max": 12,
+     "step": 1,
+     "value": 5,
+     "unit": "s (mô phỏng)"
+    },
+    {
+     "key": "isotope",
+     "label": "Đồng vị tham chiếu",
+     "value": "c14",
+     "type": "select",
+     "options": [
+      {
+       "value": "c14",
+       "label": "Cacbon-14 (Định tuổi cổ vật, T = 5730 năm)"
+      },
+      {
+       "value": "i131",
+       "label": "Iôt-131 (Y học hạt nhân, T = 8 ngày)"
+      },
+      {
+       "value": "po210",
+       "label": "Pôlôni-210 (Phóng xạ α, T = 138 ngày)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

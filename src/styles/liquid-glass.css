@@ -1,0 +1,379 @@
+/* ==========================================================================
+   TeenSchools Liquid Glass, Glassmorphism, Bento Grid & SOK CSS Primitives
+   Ported & unified under single :root token system (no scattered raw hex).
+   ========================================================================== */
+
+@layer components {
+/* 1. Innovation-style Liquid Glass Shell + Specular Rim Mask */
+.liquid-glass {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--surface-glass);
+  border: 1px solid var(--border-glass);
+  box-shadow: var(--shadow-glass);
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-sat));
+}
+
+.liquid-glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.25px;
+  background: linear-gradient(
+    168deg,
+    var(--rim-highlight) 0%,
+    rgba(255, 255, 255, 0.08) 28%,
+    rgba(255, 255, 255, 0) 50%,
+    rgba(255, 255, 255, 0.06) 76%,
+    var(--rim-highlight) 100%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* 2. CodeFronts Double-Bezel Concentric Tray (Rule 13 Clean Slate) */
+.glass-tray {
+  position: relative;
+  padding: 6px;
+  border-radius: var(--radius-tray);
+  background: var(--surface-tray);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-tray);
+}
+
+.glass-core {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background: var(--surface-glass);
+  border: 1px solid var(--border-glass);
+  box-shadow: inset 0 1px 0 var(--rim-highlight);
+}
+
+/* 3. Hover Refraction & 3D Tilt Card (liquid-glass-card-with-hover-refraction + course-skill-learning-card) */
+.glass-refract-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background: var(--surface-glass);
+  border: 1px solid var(--border-glass);
+  box-shadow: var(--shadow-glass);
+  transform: perspective(1000px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transform-style: preserve-3d;
+  transition: transform var(--dur-base) var(--ease-spring), border-color var(--dur-fast) var(--ease-fluid);
+}
+
+.glass-refract-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(
+    260px 260px at var(--mx, 50%) var(--my, 50%),
+    var(--accent-soft),
+    transparent 65%
+  );
+  opacity: var(--spotlight, 0);
+  transition: opacity var(--dur-fast) var(--ease-fluid);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.glass-refract-card:hover {
+  --spotlight: 1;
+  border-color: var(--accent);
+}
+
+/* 4. Glossy Liquid Glass Button (liquid-glass-button-with-glossy-highlight) */
+.btn-glass {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.625rem 1.25rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--fg);
+  background: var(--surface-raised);
+  border: 1px solid var(--border-glass);
+  box-shadow: inset 0 1px 0 var(--rim-highlight), 0 8px 20px -12px rgba(0, 0, 0, 0.5);
+  transition: transform var(--dur-fast) var(--ease-spring), background-color var(--dur-fast) var(--ease-fluid), border-color var(--dur-fast) var(--ease-fluid);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-glass:hover {
+  transform: translateY(-1px);
+  border-color: var(--accent);
+}
+
+.btn-glass:active {
+  transform: scale(0.98) translateY(0);
+}
+
+.btn-glass-accent {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: transparent;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 12px 28px -12px var(--accent-soft);
+}
+
+.btn-glass-accent:hover {
+  filter: brightness(1.06);
+  border-color: transparent;
+}
+
+.btn-icon-only {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-glass);
+  border: 1px solid var(--border-glass);
+  color: var(--fg);
+  cursor: pointer;
+  transition: transform var(--dur-fast) var(--ease-spring), border-color var(--dur-fast) var(--ease-fluid), color var(--dur-fast) var(--ease-fluid);
+}
+
+.btn-icon-only:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.btn-icon-only:active {
+  transform: scale(0.95);
+}
+
+/* 5. Apple-style 12-Col Bento Grid (apple-style-product-feature-showcase + mobile collapse) */
+.bento-grid-12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 1024px) {
+  .bento-grid-12 {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .bento-grid-12 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .bento-grid-12 > * {
+    grid-column: 1 / -1 !important;
+  }
+}
+
+/* 6. Liquid Glass Form Controls & Slider (liquid-glass-input-form-fields + liquid-glass-slider-range-input) */
+.glass-input,
+.glass-select,
+.glass-textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.65rem 0.9rem;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border-glass);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  transition: border-color var(--dur-fast) var(--ease-fluid), box-shadow var(--dur-fast) var(--ease-fluid);
+}
+
+.glass-input::placeholder,
+.glass-textarea::placeholder {
+  color: var(--fg-dim);
+}
+
+.glass-input:focus,
+.glass-select:focus,
+.glass-textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.glass-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--border-glass);
+  outline: none;
+}
+
+.glass-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: var(--accent);
+  border: 2px solid var(--bg);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+}
+
+/* 7. Skeleton Shimmer (liquid-glass-loading-skeleton) */
+@keyframes glass-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.glass-skeleton {
+  border-radius: var(--radius-md);
+  background: linear-gradient(
+    90deg,
+    var(--surface) 25%,
+    var(--surface-raised) 50%,
+    var(--surface) 75%
+  );
+  background-size: 200% 100%;
+  animation: glass-shimmer 1.6s infinite linear;
+}
+
+/* 8. Liquid Glass Accordion (liquid-glass-accordion-component) */
+.glass-accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--dur-base) var(--ease-spring);
+}
+.glass-accordion-panel[data-open="true"] {
+  grid-template-rows: 1fr;
+}
+.glass-accordion-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+
+/* 9. Neon Left Rail Sticky TOC (neon-left-rail) */
+.neon-left-rail-item {
+  position: relative;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--border);
+  transition: border-color var(--dur-fast) var(--ease-fluid), color var(--dur-fast) var(--ease-fluid);
+}
+.neon-left-rail-item[data-active="true"] {
+  border-left-color: var(--accent);
+  color: var(--accent);
+}
+
+/* 10. Focal SVG Refraction Layer (Planetary Pulse / SVG Displacement Map) */
+.refract-focal-backdrop {
+  filter: url(#liquid-glass-refraction);
+}
+
+/* 11. Fallbacks for Reduced Transparency & Reduced Motion (Accessibility + 60fps safety) */
+@supports not ((backdrop-filter: blur(4px)) or (-webkit-backdrop-filter: blur(4px))) {
+  .liquid-glass,
+  .glass-core,
+  .glass-refract-card {
+    background: var(--bg-elevated);
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .liquid-glass,
+  .glass-core,
+  .glass-refract-card {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: var(--bg-elevated);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .refract-focal-backdrop {
+    filter: none;
+  }
+  .glass-refract-card {
+    transform: none !important;
+  }
+}
+
+/* 12. 3D Solar System & Pixel Corgi host integration rules (clean tokens, no emoji slop) */
+.ts-solar-stage {
+  position: relative;
+  width: 100%;
+  height: clamp(360px, 50dvh, 520px);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.ts-solar-canvas-wrap {
+  position: absolute;
+  inset: 0;
+}
+
+.ts-solar-labels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.ts-planet-chip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--fg);
+  background: var(--surface-glass);
+  border: 1px solid var(--border-glass);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px -10px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color var(--dur-fast) var(--ease-fluid), transform var(--dur-fast) var(--ease-spring);
+}
+
+.ts-planet-chip:hover,
+.ts-planet-chip.is-active {
+  border-color: var(--accent);
+}
+
+.ts-planet-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  background: var(--chip-accent, var(--accent));
+}
+}

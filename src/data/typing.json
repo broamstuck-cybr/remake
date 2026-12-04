@@ -1,0 +1,114 @@
+[
+  {
+    "id": "tech_4",
+    "title": "Cấu Trúc Dữ Liệu & Giải Thuật",
+    "category": "tech",
+    "text": "Cấu trúc dữ liệu và giải thuật là nền móng của khoa học máy tính. Tối ưu hóa độ phức tạp thời gian và không gian giúp hệ thống xử lý hàng tỷ giao dịch mượt mà trong nháy mắt.",
+    "_category_req": "quote"
+  },
+  {
+    "id": "tech_3",
+    "title": "Bảo Mật & An Toàn Số",
+    "category": "tech",
+    "text": "Trong không gian mạng kết nối toàn cầu, an toàn thông tin và bảo mật dữ liệu là ưu tiên hàng đầu. Một lập trình viên giỏi luôn đặt sự tin cậy và quyền riêng tư của người dùng lên trên hết.",
+    "_category_req": "code"
+  },
+  {
+    "id": "stem_2",
+    "title": "Bảo Toàn Năng Lượng",
+    "category": "stem",
+    "text": "Năng lượng không tự nhiên sinh ra và cũng không tự nhiên mất đi, nó chỉ chuyển hóa từ dạng này sang dạng khác hoặc truyền từ vật này sang vật khác trong một hệ kín.",
+    "_category_req": "all"
+  },
+  {
+    "id": "tech_1",
+    "title": "Trí Tuệ Nhân Tạo & Tương Lai",
+    "category": "tech",
+    "text": "Trí tuệ nhân tạo đang tái định hình mọi lĩnh vực từ y tế, giáo dục đến kỹ thuật phần mềm. Nắm vững tư duy thuật toán và lập trình sẽ là chìa khóa vàng giúp thế hệ trẻ kiến tạo tương lai số.",
+    "_category_req": "science"
+  },
+  {
+    "id": "vn_1",
+    "title": "Sức Mạnh Của Tri Thức",
+    "category": "vietnamese",
+    "text": "Tri thức là sức mạnh lớn nhất mà con người sở hữu. Học tập không chỉ để vượt qua các kỳ thi, mà là hành trình bồi đắp tư duy, mở rộng tầm nhìn và chuẩn bị hành trang vững vàng bước vào kỷ nguyên số.",
+    "_category_req": "vietnamese"
+  },
+  {
+    "id": "vn_3",
+    "title": "Ý Chí Kiên Cường",
+    "category": "vietnamese",
+    "text": "Ngọc càng mài càng sáng, vàng càng luyện càng trong. Khó khăn thử thách không sinh ra để đánh gục chúng ta, mà để nhắc nhở rằng ta có đủ bản lĩnh và sự bền bỉ để vươn tới đỉnh cao.",
+    "_category_req": "physics"
+  },
+  {
+    "id": "vn_4",
+    "title": "Lòng Biết Ơn Và Trách Nhiệm",
+    "category": "vietnamese",
+    "text": "Biết ơn cội nguồn, kính trọng thầy cô và yêu thương gia đình là nền tảng đạo đức của mỗi học sinh. Hãy sống với tinh thần trách nhiệm, sẵn sàng cống hiến để xây dựng quê hương đất nước giàu mạnh.",
+    "_category_req": "python"
+  },
+  {
+    "id": "vn_5",
+    "title": "Học Hỏi Suốt Đời",
+    "category": "vietnamese",
+    "text": "Thế giới biến đổi không ngừng và biển học thì vô tận. Người ngừng học hỏi sẽ sớm tụt hậu. Hãy duy trì sự tò mò trong sáng, luôn đặt câu hỏi và tìm kiếm câu trả lời mỗi ngày.",
+    "_category_req": "science"
+  },
+  {
+    "id": "vn_2",
+    "title": "Khát Vọng Tuổi Trẻ",
+    "category": "vietnamese",
+    "text": "Tuổi trẻ là mùa xuân của cuộc đời, là khoảng thời gian rực rỡ nhất để nuôi dưỡng ước mơ và dấn thân vượt qua giới hạn. Đừng ngại thử thách, bởi mỗi vấp ngã hôm nay là bệ phóng cho thành công ngày mai.",
+    "_category_req": "science"
+  },
+  {
+    "id": "en_1",
+    "title": "Steve Jobs on Innovation",
+    "category": "english",
+    "text": "Innovation distinguishes between a leader and a follower. Your time is limited, so do not waste it living someone else's life. Stay hungry, stay foolish, and never stop dreaming.",
+    "_category_req": "quote"
+  },
+  {
+    "id": "en_3",
+    "title": "The Future of Artificial Intelligence",
+    "category": "english",
+    "text": "Artificial intelligence is not about replacing human creativity, but amplifying it. When machines handle computational speed, human empathy and critical thinking create extraordinary breakthroughs.",
+    "_category_req": "quote"
+  },
+  {
+    "id": "en_2",
+    "title": "Education is Power",
+    "category": "english",
+    "text": "Education is the most powerful weapon which you can use to change the world. It inspires curiosity, builds character, and empowers students to shape a brighter future for all.",
+    "_category_req": "python"
+  },
+  {
+    "id": "tech_2",
+    "title": "Nghệ Thuật Lập Trình",
+    "category": "tech",
+    "text": "Lập trình không chỉ là việc gõ các dòng mã lệnh, mà là nghệ thuật biến những ý tưởng trừu tượng thành sản phẩm hữu ích giải quyết bài toán thực tế của hàng triệu người dùng.",
+    "_category_req": "code"
+  },
+  {
+    "id": "stem_1",
+    "title": "Định Luật Vạn Vật Hấp Dẫn",
+    "category": "stem",
+    "text": "Mọi vật trong vũ trụ đều hút lẫn nhau với một lực tỉ lệ thuận với tích khối lượng của chúng và tỉ lệ nghịch với bình phương khoảng cách giữa hai tâm của các vật thể đó.",
+    "_category_req": "science"
+  },
+  {
+    "id": "stem_4",
+    "title": "Phản Ứng Hóa Học & Năng Lượng",
+    "category": "stem",
+    "text": "Sự biến đổi liên kết hóa học giữa các nguyên tử giải phóng hoặc hấp thụ năng lượng, tạo nên các chất mới phục vụ đời sống con người và thúc đẩy công nghiệp xanh.",
+    "_category_req": "code"
+  },
+  {
+    "id": "tech_5",
+    "title": "Điện Toán Đám Mây",
+    "category": "tech",
+    "text": "Điện toán đám mây cho phép truy cập tài nguyên máy tính linh hoạt mọi lúc mọi nơi. Khả năng mở rộng quy mô tức thì giúp các startup công nghệ tăng tốc đột phá không giới hạn.",
+    "_category_req": "science"
+  }
+]

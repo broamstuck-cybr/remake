@@ -1,0 +1,54 @@
+{
+  "title": "Khung Khoa Học Sư Phạm & Trách Nhiệm AI",
+  "mission": "Chuyển đổi từ chọn nghề theo cảm tính sang lộ trình hướng nghiệp cá nhân hóa dựa trên dữ liệu đa chiều và khung năng lực số.",
+  "formula": "Fit-Score = 0.40 × Học_thuật + 0.35 × RIASEC + 0.25 × Năng_lực_số",
+  "pillars": [
+    {
+      "id": "riasec",
+      "title": "Thuyết Holland RIASEC",
+      "summary": "Mô hình hóa 6 thiên hướng nghề nghiệp (R, I, A, S, E, C) đối chiếu trực tiếp với môi trường học tập và làm việc."
+    },
+    {
+      "id": "onet",
+      "title": "Chuẩn O*NET 29.0",
+      "summary": "Bản địa hóa 60 tiêu chí năng lực nghề nghiệp của Bộ Lao động Hoa Kỳ cho lứa tuổi THPT Việt Nam (15–18 tuổi)."
+    },
+    {
+      "id": "gdpt",
+      "title": "GDPT 2018 & TT 74/2026",
+      "summary": "Ánh xạ trực tiếp 24 lĩnh vực cấp I và 170 ngành cấp IV (mã 7 chữ số) theo tổ hợp môn thi tốt nghiệp."
+    },
+    {
+      "id": "zones",
+      "title": "Kiến Trúc 3 Vùng & Growth Mindset",
+      "summary": "Phân tầng nguyện vọng theo xác suất trúng tuyển: An toàn (≥ 90%), Mục tiêu (70–89%), Thách thức (< 70%)."
+    }
+  ],
+  "metrics": [
+    {
+      "label": "Độ tin cậy Cronbach's Alpha",
+      "value": "0.884"
+    },
+    {
+      "label": "Thời gian hoàn thành trung bình",
+      "value": "7 phút 42 giây"
+    },
+    {
+      "label": "Tỷ lệ tương khớp thực nghiệm",
+      "value": "91.2%"
+    }
+  ],
+  "responsibleAi": [
+    "Minh bạch trọng số: Công bố rõ tỷ lệ đóng góp 40/35/25 của điểm số, sở thích và kỹ năng số.",
+    "Không khóa cứng tương lai: Kết quả chỉ gợi mở vùng mục tiêu, khuyến khích tư duy phát triển.",
+    "Không lưu dữ liệu nhạy cảm: Toàn bộ bài khảo sát trên bản web chạy và tính ngay tại trình duyệt."
+  ],
+  "references": [
+    "Holland, J. L. (1997). Making vocational choices: A theory of vocational personalities and work environments.",
+    "U.S. Department of Labor (2025). O*NET 29.0 Content Model & Interest Profiler.",
+    "Bộ GD&ĐT Việt Nam (2018). Thông tư 32/2018/TT-BGDĐT Chương trình Giáo dục phổ thông.",
+    "Bộ GD&ĐT Việt Nam (2026). Thông tư 74/2026/TT-BGDĐT Danh mục ngành đào tạo đại học cấp IV.",
+    "Dweck, C. S. (2006). Mindset: The New Psychology of Success.",
+    "UNESCO (2021). Recommendation on the Ethics of Artificial Intelligence."
+  ]
+}

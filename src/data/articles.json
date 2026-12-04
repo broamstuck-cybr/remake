@@ -1,0 +1,326 @@
+[
+ {
+  "id": 1,
+  "title": "Hiện tượng Sấm Sét và Hiệu ứng Lồng Faraday trong Đời Sống",
+  "category": "Điện & Từ Học",
+  "desc": "Giải mã hiện tượng giông sét kỳ thú: Tại sao ngồi trong ô tô khi sấm sét lại an toàn tuyệt đối? Thí nghiệm trực quan chứng minh điện trường tĩnh và ứng dụng lồng Faraday trong viễn thông.",
+  "duration": "04:15",
+  "video": "https://www.facebook.com/reel/1581613250249757",
+  "cover": "assets/media/articles/reel-1.webp"
+ },
+ {
+  "id": 8,
+  "title": "Trời Nóng 38°C: Mở Cửa Tủ Lạnh Suốt 1 Giờ Phòng Mát Hay Nóng Hơn?",
+  "category": "Thí Nghiệm Đời Sống",
+  "desc": "Trời nóng 38°C, nếu mở cửa tủ lạnh suốt 1 giờ thì căn phòng sẽ mát hơn hay nóng hơn? Giải mã nguyên lý hoạt động của máy lạnh và nhiệt động lực học.",
+  "duration": "00:10",
+  "video": "https://www.facebook.com/reel/1362519889281870",
+  "cover": "assets/media/articles/reel-8.webp"
+ },
+ {
+  "id": 9,
+  "title": "Nhảy Khỏi Xe Đang Chạy: Bạn Sẽ Ngã Về Phía Trước Hay Phía Sau?",
+  "category": "Cơ Học & Động Lực",
+  "desc": "90% mọi người trả lời sai câu hỏi về Quán tính này! Nếu rời khỏi một chiếc xe đang chạy, cơ thể bạn sẽ ngã về phía trước hay phía sau?",
+  "duration": "00:10",
+  "video": "https://www.facebook.com/reel/1877054416598462",
+  "cover": "assets/media/articles/reel-9.webp"
+ },
+ {
+  "id": 10,
+  "title": "Không Phải Lốp Cao Su — Lồng Faraday Mới Bảo Vệ Bạn Khi Sét Đánh!",
+  "category": "Điện & Từ Học",
+  "desc": "Thứ bảo vệ người ngồi trong ô tô khi bị sét đánh không phải lốp cao su mà là hiệu ứng Lồng Faraday và kỹ năng xử lý an toàn đúng cách.",
+  "duration": "",
+  "video": "https://www.facebook.com/reel/27762173343377086",
+  "cover": "assets/media/articles/reel-10.webp"
+ },
+ {
+  "id": 11,
+  "title": "Những Nguyên Tắc Vàng Phòng Tránh Sét Đánh Khi Ở Ngoài Trời",
+  "category": "Điện & Từ Học",
+  "desc": "Không ai nghĩ mình sẽ gặp sét đánh cho đến khi cơn dông xuất hiện. Ghi nhớ ngay những nguyên tắc an toàn Vật lý đơn giản để bảo vệ bản thân và gia đình.",
+  "duration": "00:24",
+  "video": "https://www.facebook.com/reel/1877755359873069",
+  "cover": "assets/media/articles/reel-11.webp"
+ },
+ {
+  "id": 12,
+  "title": "Chạm Vào Dây Điện 220.000V Nhưng Không Bị Giật: Có Thật Không?",
+  "category": "Điện & Từ Học",
+  "desc": "Điều gì quyết định dòng điện chạy qua cơ thể? Giải mã bí ẩn chạm vào dây điện cao thế 220.000V mà vẫn không bị điện giật.",
+  "duration": "00:20",
+  "video": "https://www.facebook.com/reel/1522221166253467",
+  "cover": "assets/media/articles/reel-12.webp"
+ },
+ {
+  "id": 13,
+  "title": "Vì Sao Chim Đứng Trên Dây Điện Cao Thế Hàng Nghìn Vôn Vẫn An Toàn?",
+  "category": "Điện & Từ Học",
+  "desc": "Một chú chim có thể đậu bình thản trên đường dây điện cao thế hàng nghìn vôn trong khi con người lại gặp nguy hiểm. Lý do Vật lý thực sự là gì?",
+  "duration": "00:12",
+  "video": "https://www.facebook.com/reel/2095102171443300",
+  "cover": "assets/media/articles/reel-13.webp"
+ },
+ {
+  "id": 14,
+  "title": "Bạn Đoán Xem: Lốp Xe Đạp, Xe Máy Hay Ô Tô Căng Hơn?",
+  "category": "Áp Suất & Chất Lưu",
+  "desc": "90% mọi người đoán sai câu hỏi về áp suất khí nén (PSI)! Giữa xe đạp, xe máy và ô tô, lốp phương tiện nào thực sự có áp suất căng hơn?",
+  "duration": "",
+  "video": "https://www.facebook.com/reel/2024824048427154",
+  "cover": "assets/media/articles/reel-14.webp"
+ },
+ {
+  "id": 15,
+  "title": "Quán Tính Khi Xe Phanh Gấp: Vì Sao Dây An Toàn Cứu Mạng Bạn?",
+  "category": "Cơ Học & Động Lực",
+  "desc": "Chỉ mất chưa đến 1 giây để quán tính biến tình huống bình thường thành nguy hiểm khi xe phanh gấp. Giải thích cơ chế dây an toàn và túi khí ô tô.",
+  "duration": "",
+  "video": "https://www.facebook.com/reel/1544282623885274",
+  "cover": "assets/media/articles/reel-15.webp"
+ },
+ {
+  "id": 16,
+  "title": "Xe Không Hỏng Phanh Nhưng Vẫn Lao Khỏi Khúc Cua — Tại Sao?",
+  "category": "Cơ Học & Động Lực",
+  "desc": "Chiếc xe không hề bị hỏng phanh nhưng vẫn văng ra khỏi khúc cua! Phân tích lực hướng tâm, ma sát nghỉ và góc nghiêng siêu đỉnh của xe đua MotoGP.",
+  "duration": "",
+  "video": "https://www.facebook.com/reel/4309733006007364",
+  "cover": "assets/media/articles/reel-16.webp"
+ },
+ {
+  "id": 17,
+  "title": "Vì Sao Chiếc Ly Thủy Tinh Vỡ Tan Dù Không Ai Chạm Vào?",
+  "category": "Sóng Âm & Dao Động",
+  "desc": "Thủ phạm không phải lực tác động mạnh mà là hiện tượng Cộng hưởng âm học! Xem cách những rung động nhỏ đúng tần số tạo nên sức mạnh đáng kinh ngạc.",
+  "duration": "00:10",
+  "video": "https://www.facebook.com/reel/1520474032265501",
+  "cover": "assets/media/articles/reel-17.webp"
+ },
+ {
+  "id": 18,
+  "title": "Sét Đánh Trúng Ô Tô: Điều Gì Thực Sự Bảo Vệ Người Bên Trong?",
+  "category": "Điện & Từ Học",
+  "desc": "90% mọi người trả lời sai! Sét vừa đánh trúng chiếc xe, người bên trong vẫn an toàn — nhưng thứ bảo vệ họ lại không phải lốp cao su.",
+  "duration": "00:18",
+  "video": "https://www.facebook.com/reel/1724495411911048",
+  "cover": "assets/media/articles/reel-18.webp"
+ },
+ {
+  "id": 19,
+  "title": "Không Phải Cơn Mưa Tạo Ra Cầu Vồng! Bí Mật Ánh Sáng Mặt Trời",
+  "category": "Quang Học & Sóng",
+  "desc": "Giải mã hiện tượng tán sắc và khúc xạ ánh sáng trong giọt nước mưa tạo nên cầu vồng rực rỡ — và câu hỏi thú vị: cầu vồng có thực sự chỉ gồm 7 màu?",
+  "duration": "00:12",
+  "video": "https://www.facebook.com/reel/27157864900547906",
+  "cover": "assets/media/articles/reel-19.webp"
+ },
+ {
+  "id": 20,
+  "title": "Trời Mưa Trú Dưới Gốc Cây: Vì Sao Là Lựa Chọn Nguy Hiểm Nhất?",
+  "category": "Điện & Từ Học",
+  "desc": "Trời mưa thì trú dưới gốc cây nghe tưởng hợp lý, nhưng lại tiềm ẩn nguy cơ sét đánh cực lớn. Cùng giải thích nguyên nhân theo Vật lý điện trường.",
+  "duration": "",
+  "video": "https://www.facebook.com/reel/1569241554824881",
+  "cover": "assets/media/articles/reel-20.webp"
+ },
+ {
+  "id": 21,
+  "title": "Lời Dặn Cha Ông: Đừng Trú Mưa Dưới Gốc Cây Khi Trời Dông",
+  "category": "Điện & Từ Học",
+  "desc": "Phía sau lời dặn quen thuộc của cha ông khi trời dông sét là câu chuyện thú vị về hiện tượng phóng điện trong khí quyển và điện áp bước.",
+  "duration": "",
+  "video": "https://www.facebook.com/reel/1531678265062718",
+  "cover": "assets/media/articles/reel-21.webp"
+ },
+ {
+  "id": 22,
+  "title": "Giải Mã Hiện Tượng Điện Giật: Nguyên Nhân Không Nằm Ở Con Chim!",
+  "category": "Điện & Từ Học",
+  "desc": "Tiếp nối chuỗi video về điện cao thế: Nguyên nhân chim không bị giật không nằm ở đôi chân con chim mà ở hiệu điện thế giữa hai điểm tiếp xúc.",
+  "duration": "00:11",
+  "video": "https://www.facebook.com/reel/1012552151753097",
+  "cover": "assets/media/articles/reel-22.webp"
+ },
+ {
+  "id": 23,
+  "title": "Dao Động Tắt Dần & Bộ Giảm Xóc Ô Tô Khi Đi Qua Ổ Gà",
+  "category": "Sóng Âm & Dao Động",
+  "desc": "Nếu không có hiện tượng dao động tắt dần và hệ thống giảm xóc, mỗi ổ gà trên đường sẽ trở thành cơn ác mộng đối với người ngồi trong xe!",
+  "duration": "00:50",
+  "video": "https://www.facebook.com/reel/2203428757080628",
+  "cover": "assets/media/articles/reel-23.webp"
+ },
+ {
+  "id": 24,
+  "title": "Em Bé Chơi Xích Đu Dạy Cả Một Chương Dao Động Điều Hòa!",
+  "category": "Sóng Âm & Dao Động",
+  "desc": "Nhìn tưởng đơn giản nhưng phía sau chiếc xích đu là đầy đủ các khái niệm cốt lõi của Vật lý 11: Biên độ, Chu kỳ và Tần số dao động.",
+  "duration": "",
+  "video": "https://www.facebook.com/reel/2663098534149839",
+  "cover": "assets/media/articles/reel-24.webp"
+ },
+ {
+  "id": 25,
+  "title": "Cây Cầu Khổng Lồ Tự Rung Đến Sụp Đổ Vì Hiện Tượng Cộng Hưởng",
+  "category": "Sóng Âm & Dao Động",
+  "desc": "Khi tần số ngoại lực trùng với tần số dao động riêng của hệ, hiện tượng Cộng hưởng cơ có thể đánh sập cả một cây cầu treo khổng lồ.",
+  "duration": "00:10",
+  "video": "https://www.facebook.com/reel/1666542727911489",
+  "cover": "assets/media/articles/reel-25.webp"
+ },
+ {
+  "id": 26,
+  "title": "Sự Kỳ Diệu Của Con Lắc Đơn Trong Lịch Sử Khoa Học",
+  "category": "Sóng Âm & Dao Động",
+  "desc": "Một chuyển động đung đưa đơn giản nhưng con lắc đơn đã mở ra những phát minh vĩ đại từ đồng hồ quả lắc đến đo gia tốc trọng trường Trái Đất.",
+  "duration": "",
+  "video": "https://www.facebook.com/reel/2221472845314160",
+  "cover": "assets/media/articles/reel-26.webp"
+ },
+ {
+  "id": 27,
+  "title": "Đôi Khi Thắng Cuộc Không Phải Là Người Có Lợi Thế",
+  "category": "Thí Nghiệm Đời Sống",
+  "desc": "Tình huống tư duy và góc nhìn thực tế thú vị ngay tại lớp học Vật lý của Thầy Kiểm: Đôi khi thắng cuộc không phải là người lợi thế.",
+  "duration": "01:02",
+  "video": "https://www.facebook.com/reel/1913149469644883",
+  "cover": "assets/media/articles/reel-27.webp"
+ },
+ {
+  "id": 28,
+  "title": "Chuyển Động Ném Xiên — Hiểu Bản Chất & Ứng Dụng Thực Tiễn",
+  "category": "Cơ Học & Động Lực",
+  "desc": "Cùng Thầy Kiểm tìm hiểu chuyển động ném xiên, phân tích quỹ đạo parabol và những ứng dụng thực tế thú vị trong đời sống và thể thao.",
+  "duration": "",
+  "video": "https://www.facebook.com/reel/1642280633508399",
+  "cover": "assets/media/articles/reel-28.webp"
+ },
+ {
+  "id": 29,
+  "title": "Quả Táo Rơi & Khám Phá Bí Mật Vũ Trụ Của Isaac Newton",
+  "category": "Cơ Học & Động Lực",
+  "desc": "Từ câu chuyện kinh điển về quả táo rơi đến Định luật Vạn vật hấp dẫn giúp nhân loại giải mã chuyển động của các hành tinh trong vũ trụ.",
+  "duration": "00:10",
+  "video": "https://www.facebook.com/reel/1021340627516128",
+  "cover": "assets/media/articles/reel-29.webp"
+ },
+ {
+  "id": 30,
+  "title": "Đường Tròn Lượng Giác — 'Vũ Khí Bí Mật' Giải Nhanh Vật Lý",
+  "category": "Sóng Âm & Dao Động",
+  "desc": "Hướng dẫn làm chủ Đường tròn lượng giác — công cụ giải siêu tốc mọi bài toán thời gian, quãng đường và pha trong Dao động điều hòa.",
+  "duration": "06:26",
+  "video": "https://www.facebook.com/reel/3325145384352549",
+  "cover": "assets/media/articles/reel-30.webp"
+ },
+ {
+  "id": 31,
+  "title": "Tại Sao Camera Giao Thông Biết Chính Xác Tốc Độ Của Xe?",
+  "category": "Quang Học & Sóng",
+  "desc": "Máy đứng yên, xe chạy rất nhanh nhưng hệ thống vẫn đo chính xác từng km/h trong tích tắc! Khám phá nguyên lý Hiệu ứng Doppler và sóng radar.",
+  "duration": "00:23",
+  "video": "https://www.facebook.com/reel/1596323212156479",
+  "cover": "assets/media/articles/reel-31.webp"
+ },
+ {
+  "id": 32,
+  "title": "Nghe Một Phút, Nhớ Cả Đời: Bài RAP Dao Động Điều Hòa",
+  "category": "Sóng Âm & Dao Động",
+  "desc": "Biến toàn bộ kiến thức trọng tâm chương Dao động điều hòa thành một bản RAP sôi động, dễ thuộc, dễ nhớ cho học sinh THPT.",
+  "duration": "01:15",
+  "video": "https://www.facebook.com/reel/4450083928604238",
+  "cover": "assets/media/articles/reel-32.webp"
+ },
+ {
+  "id": 33,
+  "title": "Bài RAP Vật Lý Được Tạo Nên Từ Hàng Trăm Bình Luận Học Sinh",
+  "category": "Sóng Âm & Dao Động",
+  "desc": "Hàng trăm bình luận của các bạn học sinh và người yêu Vật lý đã cùng nhau tạo nên bản RAP khoa học cực cuốn cùng Thầy Kiểm.",
+  "duration": "02:40",
+  "video": "https://www.facebook.com/reel/2483832172038919",
+  "cover": "assets/media/articles/reel-33.webp"
+ },
+ {
+  "id": 34,
+  "title": "Nghe RAP 'Một Phút Nhớ Luôn' — Học Vật Lý Siêu Cuốn",
+  "category": "Sóng Âm & Dao Động",
+  "desc": "Cuối tuần thư giãn cùng bản RAP 'Một phút nhớ luôn' giúp học sinh thuộc nhanh công thức và tư duy vòng tròn lượng giác.",
+  "duration": "",
+  "video": "https://www.facebook.com/reel/1310145154118759",
+  "cover": "assets/media/articles/reel-34.webp"
+ },
+ {
+  "id": 35,
+  "title": "Thử Thách 15 Giây Tập Trung: Mẹo Ghi Nhớ Kiến Thức Lâu Hơn",
+  "category": "Thí Nghiệm Đời Sống",
+  "desc": "Chỉ với 15 giây tập trung hoàn toàn vào một vấn đề, bạn có thể giúp não bộ ghi nhớ kiến thức Vật lý sâu và lâu hơn bình thường.",
+  "duration": "",
+  "video": "https://www.facebook.com/reel/925771507227752",
+  "cover": "assets/media/articles/reel-35.webp"
+ },
+ {
+  "id": 36,
+  "title": "Khi Thầy Vật Lý Tự Tay Độ Loa Máy Tính Chỉ Hết 75K",
+  "category": "Điện & Từ Học",
+  "desc": "Ứng dụng kiến thức điện – âm học thực tế: Thầy giáo Vật lý tự chế, độ lại bộ loa máy tính siêu tiết kiệm chỉ với 75.000 đồng.",
+  "duration": "",
+  "video": "https://www.facebook.com/reel/959652950397179",
+  "cover": "assets/media/articles/reel-36.webp"
+ },
+ {
+  "id": 37,
+  "title": "Bí Mật Phía Sau Cú Giật Lùi Của Khẩu Súng (Bảo Toàn Động Lượng)",
+  "category": "Cơ Học & Động Lực",
+  "desc": "Đạn bay về phía trước, vậy lực nào đã đẩy khẩu súng giật lùi lại phía sau? Giải thích siêu dễ hiểu bằng Định luật III Newton và Bảo toàn động lượng.",
+  "duration": "00:59",
+  "video": "https://www.facebook.com/reel/943272048690527",
+  "cover": "assets/media/articles/reel-37.webp"
+ },
+ {
+  "id": 38,
+  "title": "Bài Toán 'Bất Khả Thi': Đổi Centimet (cm) Ra Giây (s)?",
+  "category": "Thí Nghiệm Đời Sống",
+  "desc": "Thầy treo thưởng cho học sinh nào đổi được đơn vị độ dài (cm) sang đơn vị thời gian (s)! Bài học hài hước nhưng cực thấm về thứ nguyên đại lượng Vật lý.",
+  "duration": "",
+  "video": "https://www.facebook.com/reel/2851101855228251",
+  "cover": "assets/media/articles/reel-38.webp"
+ },
+ {
+  "id": 39,
+  "title": "Phân Tích Cú Vụt Côn Nhị Khúc Dưới Góc Nhìn Vật Lý Phổ Thông",
+  "category": "Cơ Học & Động Lực",
+  "desc": "Giải quyết bài toán thực tế về cú vụt của vận động viên Côn Nhị Khúc bằng kiến thức chuyển động quay, vận tốc dài và động lượng Vật lý phổ thông.",
+  "duration": "04:50",
+  "video": "https://www.facebook.com/reel/1999979934239512",
+  "cover": "assets/media/articles/reel-39.webp"
+ },
+ {
+  "id": 40,
+  "title": "Vận Dụng Vật Lý Vào Võ Thuật Cùng 'Tom và Jerry'",
+  "category": "Thí Nghiệm Đời Sống",
+  "desc": "Cuối tuần thư giãn xem Hắc công tử và Bạch công tử vận dụng các quy luật Vật lý vào những pha võ thuật hài hước.",
+  "duration": "",
+  "video": "https://www.facebook.com/reel/1054215270415679",
+  "cover": "assets/media/articles/reel-40.webp"
+ },
+ {
+  "id": 41,
+  "title": "Chú Mèo Trên Cầu Trượt: Bạn Thấy Định Luật Vật Lý Nào?",
+  "category": "Cơ Học & Động Lực",
+  "desc": "Quan sát tình huống thú vị của chú mèo nhỏ trên mặt phẳng nghiêng cầu trượt và gọi tên các định luật ma sát, trọng lực đang tác dụng.",
+  "duration": "",
+  "video": "https://www.facebook.com/reel/1531154598397448",
+  "cover": "assets/media/articles/reel-41.webp"
+ },
+ {
+  "id": 42,
+  "title": "Khoảnh Khắc Vui Nhộn Cùng Thầy Kiểm Ngoài Giờ Lên Lớp",
+  "category": "Thí Nghiệm Đời Sống",
+  "desc": "Một khoảnh khắc đời thường hài hước, gần gũi ngoài giờ giảng dạy trên kênh Thầy Kiểm - Vật lý và Đời sống.",
+  "duration": "",
+  "video": "https://www.facebook.com/reel/996033513299552",
+  "cover": "assets/media/articles/reel-42.webp"
+ }
+]

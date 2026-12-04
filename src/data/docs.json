@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "title": "Chuyên Đề Khảo Sát Hàm Số & Ứng Dụng Đạo Hàm",
+    "topic": "Toán học",
+    "grade": "Lớp 12",
+    "format": "DOCX",
+    "size": "1.45 MB",
+    "downloads": 1440,
+    "desc": "Trọn bộ lý thuyết trọng tâm, các dạng bài toán cực trị, tiệm cận, đồ thị và bài toán thực tế có lời giải chi tiết ôn thi tốt nghiệp THPT."
+  },
+  {
+    "id": 2,
+    "title": "Phương Pháp Tọa Độ Trong Không Gian Oxyz (Toán 12)",
+    "topic": "Toán học",
+    "grade": "Lớp 12",
+    "format": "DOCX",
+    "size": "2.10 MB",
+    "downloads": 998,
+    "desc": "Hệ thống hóa công thức phương trình mặt phẳng, đường thẳng, mặt cầu và kỹ thuật giải nhanh hình học không gian giải tích."
+  },
+  {
+    "id": 3,
+    "title": "Chuyên Đề Tổ Hợp, Xác Suất & Thống Kê Ứng Dụng",
+    "topic": "Toán học",
+    "grade": "Lớp 11-12",
+    "format": "DOCX",
+    "size": "890 KB",
+    "downloads": 778,
+    "desc": "Phân dạng bài toán đếm, nhị thức Newton, biến cố và quy tắc tính xác suất thực nghiệm bám sát chương trình GDPT 2018."
+  },
+  {
+    "id": 4,
+    "title": "Đề Thi Mẫu & Ma Trận Chuẩn Vật Lý 10",
+    "topic": "Vật lý",
+    "grade": "Lớp 10",
+    "format": "DOCX",
+    "size": "23.4 KB",
+    "downloads": 2171,
+    "desc": "Tài liệu ôn tập trắc nghiệm Vật lý phân hóa theo 4 mức độ nhận thức (Nhận biết, Thông hiểu, Vận dụng, Vận dụng cao) hỗ trợ kiểm tra định kỳ."
+  },
+  {
+    "id": 5,
+    "title": "Chuyên Đề Dao Động Cơ & Sóng Cơ Học Chuyên Sâu",
+    "topic": "Vật lý",
+    "grade": "Lớp 11",
+    "format": "DOCX",
+    "size": "1.80 MB",
+    "downloads": 1137,
+    "desc": "Tổng hợp phương pháp giải bài toán con lắc lò xo, con lắc đơn, giao thoa sóng và bài toán đồ thị dao động trong đề thi THPT."
+  },
+  {
+    "id": 6,
+    "title": "Vật Lý Hiện Đại: Lượng Tử Ánh Sáng & Hạt Nhân Nguyên Tử",
+    "topic": "Vật lý",
+    "grade": "Lớp 12",
+    "format": "DOCX",
+    "size": "1.25 MB",
+    "downloads": 861,
+    "desc": "Cẩm nang lý thuyết, công thức tính nhanh hiện tượng quang điện, phản ứng hạt nhân, năng lượng liên kết và độ hụt khối."
+  },
+  {
+    "id": 7,
+    "title": "Giáo Trình Lập Trình Python 3 Chuẩn GDPT THPT",
+    "topic": "Tin học",
+    "grade": "Lớp 10-12",
+    "format": "DOCX",
+    "size": "3.40 MB",
+    "downloads": 3216,
+    "desc": "Từ cú pháp căn bản, biến, vòng lặp, hàm, cấu trúc List/Dict đến giải quyết các bài toán thuật toán và phân tích dữ liệu thực tế."
+  },
+  {
+    "id": 8,
+    "title": "Cấu Trúc Dữ Liệu & Giải Thuật Bồi Dưỡng Olympic Tin Học",
+    "topic": "Tin học",
+    "grade": "Olympic",
+    "format": "DOCX",
+    "size": "2.80 MB",
+    "downloads": 1908,
+    "desc": "Chuyên đề Đệ quy, Quy hoạch động, Đồ thị BFS/DFS, Sắp xếp và Cây tìm kiếm nhị phân cho học sinh giỏi Tin học THPT."
+  },
+  {
+    "id": 9,
+    "title": "Cẩm Nang Cơ Sở Dữ Liệu SQL & An Toàn Thông Tin Mạng",
+    "topic": "Tin học",
+    "grade": "Lớp 11",
+    "format": "DOCX",
+    "size": "1.60 MB",
+    "downloads": 968,
+    "desc": "Hướng dẫn thiết kế bảng CSDL quan hệ, truy vấn SQL SELECT/JOIN và nguyên lý an toàn bảo mật dữ liệu số cho học sinh cấp 3."
+  },
+  {
+    "id": 10,
+    "title": "Bộ 60 Câu Hỏi Khảo Sát RIASEC Chuẩn Hóa",
+    "topic": "Hướng nghiệp",
+    "grade": "THPT",
+    "format": "DOCX",
+    "size": "38.4 KB",
+    "downloads": 4518,
+    "desc": "Bản khảo sát 60 tiêu chí đánh giá năng lực nghề nghiệp chuẩn O*NET Hoa Kỳ phân loại 6 nhóm tính cách Holland."
+  },
+  {
+    "id": 11,
+    "title": "Kịch Bản & Thuật Toán Dự Phóng Tuyển Sinh EduFit AI",
+    "topic": "Hướng nghiệp",
+    "grade": "THPT",
+    "format": "DOCX",
+    "size": "43.2 KB",
+    "downloads": 2818,
+    "desc": "Tài liệu kịch bản phát triển hệ thống khảo thí và dự phóng tuyển sinh tích hợp Trí tuệ Nhân tạo."
+  }
+]

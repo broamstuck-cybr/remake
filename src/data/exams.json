@@ -1,0 +1,563 @@
+{
+  "exams": [
+    {
+      "id": 172,
+      "subject": "Toán học",
+      "grade": 10,
+      "semester": "ALL",
+      "target": "7-8",
+      "duration": 30,
+      "questions": 18,
+      "minutes": 30,
+      "title": "Ôn tập giữa học kỳ 1 - toán học 10 (đề 2)",
+      "topic": "chuyên đề tổng hợp",
+      "grade_hint": 10,
+      "subject_hint": "Toán"
+    },
+    {
+      "id": 171,
+      "subject": "Toán học",
+      "grade": 10,
+      "semester": "ALL",
+      "target": "7-8",
+      "duration": 30,
+      "questions": 18,
+      "minutes": 30,
+      "title": "Ôn tập giữa học kỳ 1 - toán học 10 (đề 1)",
+      "topic": "chuyên đề tổng hợp",
+      "grade_hint": 10,
+      "subject_hint": "Toán"
+    },
+    {
+      "id": 159,
+      "subject": "Vật lý",
+      "grade": 10,
+      "semester": "ALL",
+      "target": "7-8",
+      "duration": 30,
+      "questions": 18,
+      "minutes": 30,
+      "title": "Đề ôn tập giữa học kỳ 1 - vật lý 10 (đề 1)",
+      "topic": "chuyên đề tổng hợp",
+      "grade_hint": 10,
+      "subject_hint": "Vật lý"
+    },
+    {
+      "id": 158,
+      "subject": 2,
+      "grade": 10,
+      "semester": "ALL",
+      "target": "7-8",
+      "duration": 30,
+      "questions": 18,
+      "minutes": 30,
+      "title": "Đề ôn tập 5 kiểm tra giữa kì i năm học 2026 – 2027 (khối 11)",
+      "topic": "chuyên đề tổng hợp",
+      "grade_hint": 11,
+      "subject_hint": "Vật lý"
+    },
+    {
+      "id": 145,
+      "subject": "Toán học",
+      "grade": 10,
+      "semester": "ALL",
+      "target": "7-8",
+      "duration": 45,
+      "questions": 18,
+      "minutes": 45,
+      "title": "Đề 1- luyện đề 8 điểm - toán 10 - trắc nghiệm",
+      "topic": "chuyên đề tổng hợp",
+      "grade_hint": 10,
+      "subject_hint": "Toán"
+    },
+    {
+      "id": 144,
+      "subject": "Vật lý",
+      "grade": 10,
+      "semester": "ALL",
+      "target": "7-8",
+      "duration": 20,
+      "questions": 20,
+      "minutes": 20,
+      "title": "Đề 5- luyện đề 8 điểm - vật lý 10 - trắc nghiệm",
+      "topic": "chuyên đề tổng hợp",
+      "grade_hint": 10,
+      "subject_hint": "Vật lý"
+    },
+    {
+      "id": 143,
+      "subject": "Vật lý",
+      "grade": 10,
+      "semester": "ALL",
+      "target": "7-8",
+      "duration": 20,
+      "questions": 20,
+      "minutes": 20,
+      "title": "Đề 4 - luyện đề 8 điểm - vật lý 10 - trắc nghiệm",
+      "topic": "chuyên đề tổng hợp",
+      "grade_hint": 10,
+      "subject_hint": "Vật lý"
+    },
+    {
+      "id": 142,
+      "subject": "Vật lý",
+      "grade": 10,
+      "semester": "ALL",
+      "target": "7-8",
+      "duration": 20,
+      "questions": 20,
+      "minutes": 20,
+      "title": "Đề 3 - luyện đề 8 điểm - vật lý 10 - trắc nghiệm",
+      "topic": "chuyên đề tổng hợp",
+      "grade_hint": 10,
+      "subject_hint": "Vật lý"
+    },
+    {
+      "id": 141,
+      "subject": "Vật lý",
+      "grade": 10,
+      "semester": "ALL",
+      "target": "7-8",
+      "duration": 20,
+      "questions": 20,
+      "minutes": 20,
+      "title": "Đề 2 - luyện đề 8 điểm - vật lý 10 - trắc nghiệm",
+      "topic": "chuyên đề tổng hợp",
+      "grade_hint": 10,
+      "subject_hint": "Vật lý"
+    },
+    {
+      "id": 140,
+      "subject": "Vật lý",
+      "grade": 10,
+      "semester": "ALL",
+      "target": "7-8",
+      "duration": 20,
+      "questions": 20,
+      "minutes": 20,
+      "title": "Đề 1 - luyện đề 8 điểm - vật lý 10 - trắc nghiệm",
+      "topic": "chuyên đề tổng hợp",
+      "grade_hint": 10,
+      "subject_hint": "Vật lý"
+    },
+    {
+      "id": 125,
+      "subject": 6,
+      "grade": 10,
+      "semester": "ALL",
+      "target": "7-8",
+      "duration": 4560,
+      "questions": 60,
+      "minutes": 0,
+      "title": "VL10-bộ 60 câu hỏi ôn giữa kỳ - mục tiêu 8 điểm",
+      "topic": "chuyên đề tổng hợp",
+      "grade_hint": 10,
+      "subject_hint": "Vật lý"
+    },
+    {
+      "id": 120,
+      "subject": "Vật lý",
+      "grade": 10,
+      "semester": "ALL",
+      "target": "7-8",
+      "duration": 45,
+      "questions": 18,
+      "minutes": 45,
+      "title": "Để 2 ôn tập giữa kỳ 1 - vật lý 12, 2026-2027",
+      "topic": "chuyên đề tổng hợp",
+      "grade_hint": 12,
+      "subject_hint": "Vật lý"
+    },
+    {
+      "id": 118,
+      "subject": "Vật lý",
+      "grade": 10,
+      "semester": "ALL",
+      "target": "7-8",
+      "duration": 45,
+      "questions": 18,
+      "minutes": 45,
+      "title": "Đề 1 ôn tập giữa kỳ 1 - vật lý 12, 2026-2027",
+      "topic": "chuyên đề tổng hợp",
+      "grade_hint": 12,
+      "subject_hint": "Vật lý"
+    },
+    {
+      "id": 116,
+      "subject": "Vật lý",
+      "grade": 10,
+      "semester": "ALL",
+      "target": "7-8",
+      "duration": 45,
+      "questions": 18,
+      "minutes": 45,
+      "title": "Đề minh họa giữa kỳ 1 - vật lý 12, 2026-2027",
+      "topic": "chuyên đề tổng hợp",
+      "grade_hint": 12,
+      "subject_hint": "Vật lý"
+    },
+    {
+      "id": 114,
+      "subject": "Vật lý",
+      "grade": 10,
+      "semester": "ALL",
+      "target": "7-8",
+      "duration": 45,
+      "questions": 18,
+      "minutes": 45,
+      "title": "Đề 1 ôn tập giữa kỳ 1 - vật lý 12, 2026-2027 (Đề số 2)",
+      "topic": "chuyên đề tổng hợp",
+      "grade_hint": 12,
+      "subject_hint": "Vật lý"
+    }
+  ],
+  "subjects": {
+    "1": "Toán",
+    "2": "Vật lý",
+    "6": "Tin học"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "subject": "Toán",
+      "grade": 10,
+      "name": "Chương I: Mệnh đề và tập hợp"
+    },
+    {
+      "id": 2,
+      "subject": "Toán",
+      "grade": 10,
+      "name": "Chương II: Bất phương trình và hệ bất phương trình bậc nhất hai ẩn"
+    },
+    {
+      "id": 3,
+      "subject": "Toán",
+      "grade": 10,
+      "name": "Chương III: Hệ thức lượng trong tam giác"
+    },
+    {
+      "id": 4,
+      "subject": "Toán",
+      "grade": 10,
+      "name": "Chương IV: Vectơ"
+    },
+    {
+      "id": 5,
+      "subject": "Toán",
+      "grade": 10,
+      "name": "Chương V: Các số đặc trưng của mẫu số liệu không ghép nhóm"
+    },
+    {
+      "id": 6,
+      "subject": "Toán",
+      "grade": 10,
+      "name": "Chương VI: Hàm số, đồ thị và ứng dụng"
+    },
+    {
+      "id": 7,
+      "subject": "Toán",
+      "grade": 10,
+      "name": "Chương VII: Phương pháp tọa độ trong mặt phẳng"
+    },
+    {
+      "id": 8,
+      "subject": "Toán",
+      "grade": 10,
+      "name": "Chương VIII: Đại số tổ hợp"
+    },
+    {
+      "id": 9,
+      "subject": "Toán",
+      "grade": 10,
+      "name": "Chương IX: Tính xác suất theo định nghĩa cổ điển"
+    },
+    {
+      "id": 10,
+      "subject": "Toán",
+      "grade": 11,
+      "name": "Chương I: Hàm số lượng giác và phương trình lượng giác"
+    },
+    {
+      "id": 11,
+      "subject": "Toán",
+      "grade": 11,
+      "name": "Chương II: Dãy số. Cấp số cộng và cấp số nhân"
+    },
+    {
+      "id": 12,
+      "subject": "Toán",
+      "grade": 11,
+      "name": "Chương III: Các số đặc trưng đo xu thế trung tâm của mẫu số liệu ghép nhóm"
+    },
+    {
+      "id": 13,
+      "subject": "Toán",
+      "grade": 11,
+      "name": "Chương IV: Quan hệ song song trong không gian"
+    },
+    {
+      "id": 14,
+      "subject": "Toán",
+      "grade": 11,
+      "name": "Chương V: Giới hạn. Hàm số liên tục"
+    },
+    {
+      "id": 15,
+      "subject": "Toán",
+      "grade": 11,
+      "name": "Chương VI: Hàm số mũ và hàm số lôgarit"
+    },
+    {
+      "id": 16,
+      "subject": "Toán",
+      "grade": 11,
+      "name": "Chương VII: Đạo hàm"
+    },
+    {
+      "id": 17,
+      "subject": "Toán",
+      "grade": 11,
+      "name": "Chương VIII: Quan hệ vuông góc trong không gian"
+    },
+    {
+      "id": 18,
+      "subject": "Toán",
+      "grade": 11,
+      "name": "Chương IX: Xác suất"
+    },
+    {
+      "id": 19,
+      "subject": "Toán",
+      "grade": 12,
+      "name": "Chương I: Ứng dụng đạo hàm để khảo sát và vẽ đồ thị của hàm số"
+    },
+    {
+      "id": 20,
+      "subject": "Toán",
+      "grade": 12,
+      "name": "Chương II: Tọa độ của vectơ trong không gian"
+    },
+    {
+      "id": 21,
+      "subject": "Toán",
+      "grade": 12,
+      "name": "Chương III: Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm"
+    },
+    {
+      "id": 22,
+      "subject": "Toán",
+      "grade": 12,
+      "name": "Chương IV: Nguyên hàm và tích phân"
+    },
+    {
+      "id": 23,
+      "subject": "Toán",
+      "grade": 12,
+      "name": "Chương V: Phương pháp tọa độ trong không gian (Oxyz)"
+    },
+    {
+      "id": 24,
+      "subject": "Toán",
+      "grade": 12,
+      "name": "Chương VI: Xác suất có điều kiện"
+    },
+    {
+      "id": 25,
+      "subject": "Vật lý",
+      "grade": 10,
+      "name": "Chương I: Mở đầu"
+    },
+    {
+      "id": 26,
+      "subject": "Vật lý",
+      "grade": 10,
+      "name": "Chương II: Động học"
+    },
+    {
+      "id": 27,
+      "subject": "Vật lý",
+      "grade": 10,
+      "name": "Chương III: Động lực học"
+    },
+    {
+      "id": 28,
+      "subject": "Vật lý",
+      "grade": 10,
+      "name": "Chương IV: Năng lượng, công, công suất"
+    },
+    {
+      "id": 29,
+      "subject": "Vật lý",
+      "grade": 10,
+      "name": "Chương V: Động lượng"
+    },
+    {
+      "id": 30,
+      "subject": "Vật lý",
+      "grade": 10,
+      "name": "Chương VI: Chuyển động tròn"
+    },
+    {
+      "id": 31,
+      "subject": "Vật lý",
+      "grade": 10,
+      "name": "Chương VII: Biến dạng của vật rắn. Áp suất chất lỏng"
+    },
+    {
+      "id": 32,
+      "subject": "Vật lý",
+      "grade": 11,
+      "name": "Chương I: Dao động"
+    },
+    {
+      "id": 33,
+      "subject": "Vật lý",
+      "grade": 11,
+      "name": "Chương II: Sóng"
+    },
+    {
+      "id": 34,
+      "subject": "Vật lý",
+      "grade": 11,
+      "name": "Chương III: Điện trường"
+    },
+    {
+      "id": 35,
+      "subject": "Vật lý",
+      "grade": 11,
+      "name": "Chương IV: Dòng điện. Mạch điện"
+    },
+    {
+      "id": 36,
+      "subject": "Vật lý",
+      "grade": 12,
+      "name": "Chương I: Vật lí nhiệt"
+    },
+    {
+      "id": 37,
+      "subject": "Vật lý",
+      "grade": 12,
+      "name": "Chương II: Khí lí tưởng"
+    },
+    {
+      "id": 38,
+      "subject": "Vật lý",
+      "grade": 12,
+      "name": "Chương III: Từ trường"
+    },
+    {
+      "id": 39,
+      "subject": "Vật lý",
+      "grade": 12,
+      "name": "Chương IV: Hạt nhân nguyên tử"
+    },
+    {
+      "id": 40,
+      "subject": "Tin học",
+      "grade": 10,
+      "name": "Chủ đề 1: Máy tính và xã hội tri thức"
+    },
+    {
+      "id": 41,
+      "subject": "Tin học",
+      "grade": 10,
+      "name": "Chủ đề 2: Mạng máy tính và Internet"
+    },
+    {
+      "id": 42,
+      "subject": "Tin học",
+      "grade": 10,
+      "name": "Chủ đề 3: Đạo đức, pháp luật và văn hóa trong môi trường số"
+    },
+    {
+      "id": 43,
+      "subject": "Tin học",
+      "grade": 10,
+      "name": "Chủ đề 4: Ứng dụng tin học"
+    },
+    {
+      "id": 44,
+      "subject": "Tin học",
+      "grade": 10,
+      "name": "Chủ đề 5: Giải quyết vấn đề với sự trợ giúp của máy tính (Lập trình Python)"
+    },
+    {
+      "id": 45,
+      "subject": "Tin học",
+      "grade": 10,
+      "name": "Chủ đề 6: Hướng nghiệp với Tin học"
+    },
+    {
+      "id": 46,
+      "subject": "Tin học",
+      "grade": 11,
+      "name": "Chủ đề 1: Máy tính và xã hội tri thức (Hệ điều hành & Phần mềm)"
+    },
+    {
+      "id": 47,
+      "subject": "Tin học",
+      "grade": 11,
+      "name": "Chủ đề 2: Tổ chức lưu trữ, tìm kiếm và chia sẻ thông tin"
+    },
+    {
+      "id": 48,
+      "subject": "Tin học",
+      "grade": 11,
+      "name": "Chủ đề 3: Đạo đức, pháp luật và văn hóa trong môi trường số"
+    },
+    {
+      "id": 49,
+      "subject": "Tin học",
+      "grade": 11,
+      "name": "Chủ đề 4: Ứng dụng tin học (Thiết kế đồ họa & CSDL)"
+    },
+    {
+      "id": 50,
+      "subject": "Tin học",
+      "grade": 11,
+      "name": "Chủ đề 5: Giải quyết vấn đề với sự trợ giúp của máy tính (CSDL và SQL/Access)"
+    },
+    {
+      "id": 51,
+      "subject": "Tin học",
+      "grade": 11,
+      "name": "Chủ đề 6: Nghề nghiệp với Tin học"
+    },
+    {
+      "id": 52,
+      "subject": "Tin học",
+      "grade": 12,
+      "name": "Chủ đề 1: Máy tính và xã hội tri thức (Trí tuệ nhân tạo - AI)"
+    },
+    {
+      "id": 53,
+      "subject": "Tin học",
+      "grade": 12,
+      "name": "Chủ đề 2: Mạng máy tính và Internet (An toàn mạng)"
+    },
+    {
+      "id": 54,
+      "subject": "Tin học",
+      "grade": 12,
+      "name": "Chủ đề 3: Đạo đức, pháp luật và văn hóa trong môi trường số"
+    },
+    {
+      "id": 55,
+      "subject": "Tin học",
+      "grade": 12,
+      "name": "Chủ đề 4: Ứng dụng tin học (Thiết kế trang web với HTML/CSS)"
+    },
+    {
+      "id": 56,
+      "subject": "Tin học",
+      "grade": 12,
+      "name": "Chủ đề 5: Giải quyết vấn đề với sự trợ giúp của máy tính (Thuật toán và Học máy)"
+    },
+    {
+      "id": 57,
+      "subject": "Tin học",
+      "grade": 12,
+      "name": "Chủ đề 6: Hướng nghiệp với Tin học"
+    }
+  ]
+}

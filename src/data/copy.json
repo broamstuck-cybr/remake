@@ -1,0 +1,68 @@
+{
+  "homeFeatures": [
+    {
+      "id": "solar-3d",
+      "headline": "Hệ Mặt Trời 3D",
+      "sub": "Xoay góc nhìn và xem quỹ đạo các hành tinh ngay trên trình duyệt."
+    },
+    {
+      "id": "physics-sims",
+      "headline": "28 thí nghiệm ảo",
+      "sub": "Cơ, dao động, sóng, điện từ, nhiệt, hạt nhân, kéo thả để chạy."
+    },
+    {
+      "id": "code-lab",
+      "headline": "Lab Python & Scratch",
+      "sub": "Viết Python 3 hoặc ghép khối lệnh Scratch, chạy ngay trong trình duyệt."
+    },
+    {
+      "id": "edufit-ai",
+      "headline": "EduFit AI hướng nghiệp",
+      "sub": "Khảo sát RIASEC 60 câu, radar sáu trục, dự phóng điểm chuẩn đại học."
+    }
+  ],
+  "examSteps": [
+    {
+      "step": 1,
+      "title": "Chọn môn học và mục tiêu",
+      "desc": "Chọn môn thi, đặt mục tiêu điểm số bạn muốn đạt được."
+    },
+    {
+      "step": 2,
+      "title": "Luyện đề theo chương",
+      "desc": "Làm đề theo từng chương đã học trong sách giáo khoa."
+    },
+    {
+      "step": 3,
+      "title": "Xem lời giải chi tiết",
+      "desc": "Đối chiếu đáp án và lời giải từng câu sau khi làm xong."
+    },
+    {
+      "step": 4,
+      "title": "Theo dõi điểm yếu",
+      "desc": "Xem phần chưa vững để ôn tập lại cho chắc."
+    }
+  ],
+  "states": {
+    "empty_filter": {
+      "title": "Không có dữ liệu phù hợp",
+      "desc": "Thay đổi bộ lọc để xem các kết quả khác.",
+      "cta": "Bỏ lọc"
+    },
+    "empty_search": {
+      "title": "Không tìm thấy kết quả",
+      "desc": "Thử từ khóa khác hoặc kiểm tra chính tả.",
+      "cta": "Xoá từ khóa"
+    },
+    "loading_sim": {
+      "title": "Đang tải mô phỏng",
+      "desc": "Đang chuẩn bị khung thí nghiệm.",
+      "cta": "Chờ giây lát"
+    },
+    "error_retry": {
+      "title": "Chưa tải được dữ liệu",
+      "desc": "Kiểm tra kết nối hoặc mở lại nội dung này.",
+      "cta": "Thử lại"
+    }
+  }
+}

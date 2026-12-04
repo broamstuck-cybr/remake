@@ -1,0 +1,99 @@
+{
+  "student": {
+    "id": "TS-2026-DEMO",
+    "name": "Học viên TeenSchools",
+    "grade": "Khối 10",
+    "className": "Lớp Tin học 10 — Mẫu",
+    "classCode": "TS-DEMO",
+    "teacher": "Thầy Nguyễn Văn Kiểm",
+    "xp": 420,
+    "streakDays": 12
+  },
+  "classes": [
+    {
+      "id": "class-py-10",
+      "code": "TS-DEMO",
+      "title": "Lý thuyết & Thực hành Python K10",
+      "teacher": "Nguyễn Văn Kiểm",
+      "membersCount": 32,
+      "assignments": [
+        {
+          "id": "a1",
+          "title": "Bài 01: Làm quen vào - ra chuẩn trong Python",
+          "due": "Tuần này",
+          "status": "completed",
+          "score": 8.5
+        },
+        {
+          "id": "a2",
+          "title": "Bài 02: Biến, biểu thức & phép chia lấy dư",
+          "due": "Thứ Bảy",
+          "status": "open",
+          "score": null
+        },
+        {
+          "id": "a3",
+          "title": "Bài tập mạch điện DC trên Phòng Mô Phỏng",
+          "due": "Tuần sau",
+          "status": "open",
+          "score": null
+        }
+      ],
+      "attendance": [
+        {
+          "date": "Tuần 1",
+          "status": "Có mặt",
+          "note": "Hoàn thành bài thực hành tại lớp"
+        },
+        {
+          "date": "Tuần 2",
+          "status": "Có mặt",
+          "note": "Tham gia thảo luận nhóm thuật toán"
+        },
+        {
+          "date": "Tuần 3",
+          "status": "Có mặt",
+          "note": "Hoàn thành kiểm tra trắc nghiệm"
+        }
+      ],
+      "members": [
+        "Học viên mẫu 01",
+        "Học viên mẫu 02",
+        "Học viên mẫu 03",
+        "Học viên mẫu 04",
+        "Học viên mẫu 05",
+        "Học viên mẫu 06"
+      ]
+    }
+  ],
+  "studyHeatmap": [
+    2,
+    1,
+    3,
+    0,
+    2,
+    4,
+    3,
+    1,
+    2,
+    2,
+    3,
+    1,
+    0,
+    2,
+    3,
+    4,
+    2,
+    2,
+    3,
+    1,
+    4,
+    2,
+    3,
+    1,
+    4,
+    3,
+    2,
+    5
+  ]
+}

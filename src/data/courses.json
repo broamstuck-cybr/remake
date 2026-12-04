@@ -1,0 +1,239 @@
+{
+  "levels": [
+    {
+      "id": "tieu-hoc",
+      "grade": "Lớp 1–5",
+      "title": "Tiểu học",
+      "focus": "Tư duy trực quan & kéo thả",
+      "summary": "Làm quen logic qua khối lệnh Scratch 3.0, gõ phím 10 ngón và trò chơi toán học.",
+      "links": [
+        "/phong-lab?mode=scratch",
+        "/vua-ban-phim",
+        "/nu-hoang-toan-hoc"
+      ]
+    },
+    {
+      "id": "thcs",
+      "grade": "Lớp 6–9",
+      "title": "Trung học cơ sở",
+      "focus": "Chuyển tiếp sang lập trình văn bản",
+      "summary": "Nắm vững cấu trúc điều khiển Python, thực hành thí nghiệm ảo và rèn phản xạ giải nhanh.",
+      "links": [
+        "/khoa-hoc/python",
+        "/phong-mo-phong",
+        "/dau-truong-vat-ly"
+      ]
+    },
+    {
+      "id": "thpt",
+      "grade": "Lớp 10–12",
+      "title": "Trung học phổ thông",
+      "focus": "Chuẩn GDPT 2018 & Luyện thi Đại học",
+      "summary": "Chinh phục Toán & Vật lý mục tiêu 8+, 17 bài Python thực chiến, CTDL và dự phóng EduFit.",
+      "links": [
+        "/luyen-thi",
+        "/phong-thi",
+        "/edufit"
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "id": "python-co-ban",
+      "num": "01",
+      "title": "Python Cơ Bản",
+      "level": "Lớp 10 · 5 Chương · 17 Bài",
+      "route": "/khoa-hoc/python",
+      "hours": "17 bài thực hành",
+      "tag": "Tin học GDPT 2018",
+      "summary": "17 bài thực hành Python: nhập xuất, rẽ nhánh, danh sách, hàm và gỡ lỗi trên trình duyệt.",
+      "highlights": [
+        "17 bài học chia 5 chương từ cơ bản đến kiểm thử",
+        "5 bài tập phân mức 1–5 kèm test tự động mỗi bài",
+        "Bài kiểm tra kết thúc chuẩn trắc nghiệm & tự luận ngắn"
+      ],
+      "syllabus": [
+        "Chương 1: Nền tảng Python & Vào - Ra (Bài 1–3)",
+        "Chương 2: Cấu trúc điều khiển rẽ nhánh & lặp (Bài 4–6)",
+        "Chương 3: Danh sách & Xâu kí tự (Bài 7–10)",
+        "Chương 4: Hàm & Phạm vi biến (Bài 11–13)",
+        "Chương 5: Gỡ lỗi, Kiểm thử & Tổng hợp (Bài 14–17)"
+      ]
+    },
+    {
+      "id": "toan-thpt",
+      "num": "02",
+      "title": "Toán Học THPT 8+",
+      "level": "Lớp 10 · 11 · 12",
+      "route": "/phong-thi?subject=maths",
+      "hours": "120 câu trọng tâm",
+      "tag": "Mục tiêu 8.0–9.5+",
+      "summary": "120 câu Toán 10–12: đại số, giải tích, hình học, đề trắc nghiệm chấm điểm tức thì.",
+      "highlights": [
+        "Phân tầng câu hỏi Nhận biết — Thông hiểu — Vận dụng cao",
+        "Phòng luyện Toán lớp 10, 11, 12 chấm điểm tức thì",
+        "Giải chi tiết từng bước và mẹo tránh bẫy trắc nghiệm"
+      ],
+      "syllabus": [
+        "Toán 10: Mệnh đề, Tập hợp, Bất phương trình & Vectơ",
+        "Toán 11: Lượng giác, Dãy số, Xác suất & Quan hệ vuông góc",
+        "Toán 12: Khảo sát hàm số, Nguyên hàm Tích phân & Oxyz"
+      ]
+    },
+    {
+      "id": "vat-ly-thpt",
+      "num": "03",
+      "title": "Vật Lý Thực Nghiệm",
+      "level": "Lớp 10 · 11 · 12",
+      "route": "/phong-mo-phong",
+      "hours": "28 mô phỏng · 36 video",
+      "tag": "Vật lý trực quan",
+      "summary": "28 phòng thí nghiệm ảo, 36 video hiện tượng thực tế và ngân hàng luyện thi Vật lý.",
+      "highlights": [
+        "Điều chỉnh tham số thực nghiệm và quan sát đồ thị thời gian thực",
+        "36 video thí nghiệm thực tế gắn liền đời sống",
+        "Ngân hàng 77+ câu lý thuyết & bài tập tính nhanh"
+      ],
+      "syllabus": [
+        "Lý 10: Động học, Động lực học Newton & Bảo toàn cơ năng",
+        "Lý 11: Dao động điều hòa, Sóng cơ, Điện trường & Mạch DC",
+        "Lý 12: Vật lý nhiệt, Khí lí tưởng, Từ trường & Hạt nhân"
+      ]
+    },
+    {
+      "id": "python-dsa",
+      "num": "04",
+      "title": "CTDL & Giải Thuật",
+      "level": "HSG & Olympic Tin học",
+      "route": "/phong-lab?template=lists",
+      "hours": "12 chuyên đề thuật toán",
+      "tag": "Tư duy giải thuật",
+      "summary": "12 chuyên đề: Big-O, mảng cộng dồn, hai con trỏ, ngăn xếp, hàng đợi, quy hoạch động.",
+      "highlights": [
+        "Minh họa từng bước chạy thuật toán trên dữ liệu mẫu",
+        "Bài tập tối ưu thời gian O(n log n) và bộ nhớ",
+        "Bộ mẫu code chuẩn để thử nghiệm ngay trong Python Lab"
+      ],
+      "syllabus": [
+        "Độ phức tạp & Kỹ thuật Tiền xử lý (Prefix Sum, Two Pointers)",
+        "Ngăn xếp, Hàng đợi, Đệ quy & Quay lui",
+        "Tìm kiếm nhị phân, Tham lam & Quy hoạch động cơ bản",
+        "Đồ thị DFS/BFS & Đường đi ngắn nhất"
+      ]
+    },
+    {
+      "id": "scratch-3",
+      "num": "05",
+      "title": "Scratch 3.0 & Tư Duy Khối",
+      "level": "Lớp 1–9 · Sáng tạo game",
+      "route": "/phong-lab?mode=scratch",
+      "hours": "10 dự án rùa vẽ & logic",
+      "tag": "Lập trình trực quan",
+      "summary": "10 dự án Scratch: khối lệnh vẽ hình học, vòng lặp, góc quay và điều kiện rẽ nhánh.",
+      "highlights": [
+        "Sân khấu vẽ hình học tương tác với khối lệnh kéo thả",
+        "Rèn tư duy vòng lặp, góc quay và điều kiện rẽ nhánh",
+        "Chạy trực tiếp không cần cài đặt phần mềm"
+      ],
+      "syllabus": [
+        "Khối chuyển động, bút vẽ và đa giác đều",
+        "Biến số, vòng lặp lặp lại và điều kiện rẽ nhánh",
+        "Dự án đồng hồ, hoa văn đối xứng & mê cung"
+      ]
+    },
+    {
+      "id": "stem-iot",
+      "num": "06",
+      "title": "STEM · Robotics · IoT",
+      "level": "Dự án liên môn",
+      "route": "/phong-mo-phong?domain=dien-tu",
+      "hours": "8 dự án mạch & cảm biến",
+      "tag": "Ứng dụng thực tế",
+      "summary": "8 dự án mạch DC, cảm biến ánh sáng, nhiệt độ, siêu âm và lập trình Python.",
+      "highlights": [
+        "Mô phỏng lắp mạch DC định luật Ohm & mạch song song",
+        "Kết nối nguyên lý Vật lý với lập trình điều khiển nhúng",
+        "Hồ sơ dự án nhóm thực hành tại lớp"
+      ],
+      "syllabus": [
+        "Mạch điện cơ bản, điện trở & đo cường độ dòng điện",
+        "Cảm biến ánh sáng, nhiệt độ & sóng siêu âm",
+        "Tự động hóa thu thập dữ liệu thí nghiệm bằng Python"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "python-course",
+      "num": "01",
+      "group": "HỌC TẬP",
+      "title": "Khóa Python 17 Bài",
+      "metric": "5 chương · 17 bài",
+      "route": "/khoa-hoc/python",
+      "desc": "Giáo trình Python chuẩn GDPT 2018 có code mẫu, 5 mức bài tập và kiểm tra."
+    },
+    {
+      "id": "sim-lab",
+      "num": "02",
+      "group": "HỌC TẬP",
+      "title": "Phòng Mô Phỏng Vật Lý",
+      "metric": "28 thí nghiệm ảo",
+      "route": "/phong-mo-phong",
+      "desc": "Thí nghiệm tương tác Cơ, Dao động, Sóng, Điện từ, Nhiệt và Hạt nhân."
+    },
+    {
+      "id": "code-lab",
+      "num": "03",
+      "group": "HỌC TẬP",
+      "title": "Phòng Lab Python & Scratch",
+      "metric": "IDE Web + Rùa vẽ",
+      "route": "/phong-lab",
+      "desc": "Soạn thảo và chạy Python 3 hoặc khối lệnh Scratch ngay trên trình duyệt."
+    },
+    {
+      "id": "exam-room",
+      "num": "04",
+      "group": "LUYỆN TẬP",
+      "title": "Phòng Thi Trắc Nghiệm",
+      "metric": "197 câu Toán & Lý",
+      "route": "/phong-thi",
+      "desc": "Luyện đề theo khối lớp 10-12 với đồng hồ bấm giờ và chấm đáp án tức thì."
+    },
+    {
+      "id": "physics-arena",
+      "num": "05",
+      "group": "ĐẤU TRƯỜNG",
+      "title": "Vật Lý Vương",
+      "metric": "100 câu · 3 trợ giúp",
+      "route": "/dau-truong-vat-ly",
+      "desc": "Đấu trường Ai Là Triệu Phú Vật lý với 15 mốc điểm và quyền trợ giúp."
+    },
+    {
+      "id": "math-queen",
+      "num": "06",
+      "group": "ĐẤU TRƯỜNG",
+      "title": "Nữ Hoàng Toán Học",
+      "metric": "135 câu · 4 cấp độ",
+      "route": "/nu-hoang-toan-hoc",
+      "desc": "Thử thách phản xạ Toán học theo bậc học với cố vấn Hypatia."
+    },
+    {
+      "id": "typing-king",
+      "num": "07",
+      "group": "ĐẤU TRƯỜNG",
+      "title": "Vua Bàn Phím",
+      "metric": "Gõ 10 ngón · WPM",
+      "route": "/vua-ban-phim",
+      "desc": "Đo tốc độ WPM, độ chính xác và bàn phím phát sáng theo từng ngón tay."
+    },
+    {
+      "id": "edufit-hub",
+      "num": "08",
+      "group": "LUYỆN TẬP",
+      "title": "EduFit AI Hướng Nghiệp",
+      "metric": "61 ĐH · 170 ngành",
+      "route": "/edufit",
+      "desc": "Khảo sát 60 câu RIASEC, radar 6 trục và dự phóng điểm chuẩn đại học."
+    }
+  ]
+}
