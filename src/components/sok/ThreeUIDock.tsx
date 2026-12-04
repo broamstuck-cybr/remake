@@ -64,7 +64,11 @@ export function ThreeUIDock({ onOpenSearch, embedded = false, onExpandNav }: Thr
   const innerDock = (
     <div
       onMouseLeave={() => setHoveredIdx(null)}
-      className="liquid-glass pointer-events-auto flex max-w-full items-center gap-0.5 sm:gap-1 overflow-x-auto rounded-full px-2 py-1 sm:px-2.5 sm:py-1.5 shadow-2xl"
+      className={
+        embedded
+          ? "pointer-events-auto flex max-w-full items-center gap-0.5 sm:gap-1 px-1"
+          : "liquid-glass pointer-events-auto flex max-w-full items-center gap-0.5 sm:gap-1 overflow-x-auto rounded-full px-2 py-1 sm:px-2.5 sm:py-1.5 shadow-2xl"
+      }
     >
       {DOCK_LINKS.map((item, i) => {
         const Icon = item.icon;

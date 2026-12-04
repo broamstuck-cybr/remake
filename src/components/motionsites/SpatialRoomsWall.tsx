@@ -88,7 +88,7 @@ export function SpatialRoomsWall() {
                   const first = tab === "TẤT CẢ" ? rooms[0] : rooms.find((r) => r.group === tab);
                   if (first) setSelectedId(first.id);
                 }}
-                className={`min-h-[38px] rounded-full px-4 text-xs font-semibold tracking-wide transition-colors ${
+                className={`min-h-[38px] rounded-full px-4 text-xs font-semibold tracking-wide whitespace-nowrap transition-colors ${
                   on ? "bg-[var(--accent)] text-[var(--accent-ink)]" : "text-[var(--fg-muted)] hover:text-[var(--fg)]"
                 }`}
               >
@@ -97,7 +97,7 @@ export function SpatialRoomsWall() {
             );
           })}
         </div>
-        <span className="font-mono text-xs text-[var(--fg-muted)] tabular-nums">
+        <span className="font-mono text-xs whitespace-nowrap text-[var(--fg-muted)] tabular-nums">
           {filteredRooms.length} phòng tương tác
         </span>
       </div>
@@ -112,11 +112,11 @@ export function SpatialRoomsWall() {
           <div className="glass-tray h-full">
             <div className="glass-core liquid-glass flex h-full flex-col justify-between p-6 md:p-8">
               <div>
-                <div className="flex items-center justify-between">
-                  <span className="inline-flex items-center gap-2 rounded-full border border-[var(--border-glass)] bg-[var(--surface)] px-3 py-1 font-mono text-[11px] font-semibold text-[var(--accent)]">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="inline-flex items-center gap-2 rounded-full border border-[var(--border-glass)] bg-[var(--surface)] px-3 py-1 font-mono text-[11px] font-semibold whitespace-nowrap text-[var(--accent)]">
                     {activeRoom.num} · {activeRoom.group}
                   </span>
-                  <span className="font-mono text-xs text-[var(--signal)]">{activeRoom.metric}</span>
+                  <span className="font-mono text-xs whitespace-nowrap text-[var(--signal)]">{activeRoom.metric}</span>
                 </div>
 
                 <div className="mt-6 flex h-14 w-14 items-center justify-center rounded-2xl border border-[var(--border-glass)] bg-[var(--accent-soft)] text-[var(--accent)]">

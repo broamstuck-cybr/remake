@@ -1,11 +1,20 @@
-import { useRef, useState, type PointerEvent, type ReactNode } from "react";
-import { MagnifyingGlassPlus } from "@phosphor-icons/react";
-import { motion, useMotionValue, useSpring } from "motion/react";
+import {
+  useEffect,
+  useId,
+  useRef,
+  useState,
+  type KeyboardEvent,
+  type PointerEvent,
+  type ReactNode,
+} from "react";
+import { motion, useMotionValue, useReducedMotion, useSpring, useTransform } from "motion/react";
+import "./magnify.css";
 
 /**
- * Ported & adapted from PinUI `registry/magnify/Magnify.tsx` (MIT):
- * Interactive magnifying lens overlay inspecting an image, diagram, or physics formula.
- * Tracks pointer with spring damping; click toggles elevated zoom level.
+ * Ported from PinUI `registry/magnify/Magnify.tsx` (MIT):
+ * Interactive magnifying glass with realistic metal rim, collar/ferrule/grip
+ * handle, lifting drop shadow, velocity tilt, and a glass lens that carries
+ * a real zoomed copy of the poster specimen directly underneath it.
  */
 export interface MagnifyProps {
   src?: string;
@@ -13,6 +22,53 @@ export interface MagnifyProps {
   formula?: string;
   children?: ReactNode;
   zoom?: number;
+  zoomMax?: number;
+  lensRadius?: number;
+  theme?: "light" | "dark";
+  hint?: boolean;
+}
+
+const W = 500;
+const H = 440;
+const R0 = 56;
+const RIM = 6;
+const REST = { x: 356, y: 292 };
+const HANDLE_ANGLE = 42;
+const TINT = 0.36;
+
+function getSiteTheme(): "light" | "dark" {
+  if (typeof document === "undefined") return "dark";
+  return document.documentElement.dataset.theme === "light" ? "light" : "dark";
+}
+
+function SpecimenContent({
+  src,
+  title,
+  formula,
+  children,
+  magnified,
+  zoomVal,
+}: {
+  src?: string;
+  title: string;
+  formula?: string;
+  children?: ReactNode;
+  magnified: boolean;
+  zoomVal: number;
+}) {
+  return (
+    <div className="pmag__specimen">
+      {src && <img src={src} alt={title} className="pmag__media" draggable={false} />}
+      <div>
+        <span className="pmag__kicker">
+          {magnified ? `Phóng đại ${zoomVal.toFixed(1)}×` : "Soi công thức & chi tiết"}
+        </span>
+        <h3 className="pmag__title">{title}</h3>
+        {formula && <div className="pmag__formula">{formula}</div>}
+        {children && <div className="pmag__extra">{children}</div>}
+      </div>
+    </div>
+  );
 }
 
 export function Magnify({
@@ -20,117 +76,240 @@ export function Magnify({
   title,
   formula,
   children,
-  zoom: baseZoom = 1.65,
+  zoom: zoomRest = 1.75,
+  zoomMax = 2.65,
+  lensRadius = 56,
+  theme,
+  hint = true,
 }: MagnifyProps) {
-  const hostRef = useRef<HTMLDivElement>(null);
+  const reduced = useReducedMotion();
+  const uid = useId().replace(/:/g, "");
+  const frameRef = useRef<HTMLDivElement>(null);
+  const [scale, setScale] = useState(1);
   const [active, setActive] = useState(false);
-  const [boosted, setBoosted] = useState(false);
+  const [zoomed, setZoomed] = useState(false);
+  const [siteTheme, setSiteTheme] = useState<"light" | "dark">(() => theme ?? getSiteTheme());
 
-  const rawX = useMotionValue(120);
-  const rawY = useMotionValue(80);
-  const lensX = useSpring(rawX, { stiffness: 300, damping: 28 });
-  const lensY = useSpring(rawY, { stiffness: 300, damping: 28 });
-  const [coords, setCoords] = useState({ x: 50, y: 50 });
+  const activeTheme = theme ?? siteTheme;
+  const dark = activeTheme === "dark";
 
-  const activeZoom = boosted ? baseZoom + 0.65 : baseZoom;
+  useEffect(() => {
+    if (theme) return;
+    const sync = () => setSiteTheme(getSiteTheme());
+    window.addEventListener("ts:theme-change", sync);
+    const mo = new MutationObserver(sync);
+    mo.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+    return () => {
+      window.removeEventListener("ts:theme-change", sync);
+      mo.disconnect();
+    };
+  }, [theme]);
+
+  const tx = useMotionValue(REST.x);
+  const ty = useMotionValue(REST.y);
+  const spring = { stiffness: 260, damping: 28, mass: 0.9 };
+  const x = useSpring(tx, spring);
+  const y = useSpring(ty, spring);
+
+  const k = lensRadius / R0;
+  const zoomSpring = useSpring(zoomRest, { stiffness: 200, damping: 22 });
+  const innerZoom = useTransform(() => zoomSpring.get() / k);
+  const innerX = useTransform(() => R0 - x.get() * innerZoom.get());
+  const innerY = useTransform(() => R0 - y.get() * innerZoom.get());
+  const tilt = useTransform(() => (reduced ? 0 : Math.max(-8, Math.min(8, x.getVelocity() / 140))));
+
+  useEffect(() => {
+    const el = frameRef.current;
+    if (!el) return;
+    const ro = new ResizeObserver(([e]) => {
+      if (e.contentRect.width > 0) setScale(e.contentRect.width / W);
+    });
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
+  useEffect(() => {
+    zoomSpring.set(zoomed ? zoomMax : zoomRest);
+  }, [zoomed, zoomRest, zoomMax, zoomSpring]);
+
+  const clamp = (v: number, max: number) => Math.max(0, Math.min(max, v));
 
   const onMove = (e: PointerEvent<HTMLDivElement>) => {
-    const rect = hostRef.current?.getBoundingClientRect();
-    if (!rect) return;
-    const x = Math.max(0, Math.min(rect.width, e.clientX - rect.left));
-    const y = Math.max(0, Math.min(rect.height, e.clientY - rect.top));
-    rawX.set(x);
-    rawY.set(y);
-    setCoords({
-      x: (x / Math.max(1, rect.width)) * 100,
-      y: (y / Math.max(1, rect.height)) * 100,
-    });
+    if (!frameRef.current) return;
+    const r = frameRef.current.getBoundingClientRect();
     setActive(true);
+    tx.set(clamp((e.clientX - r.left) / scale, W));
+    ty.set(clamp((e.clientY - r.top) / scale, H));
   };
 
-  const renderSubject = (magnified: boolean) => (
-    <div className="flex h-full w-full flex-col justify-between p-5">
-      {src && (
-        <img
-          src={src}
-          alt={title}
-          className="mb-3 h-36 w-full rounded-xl object-cover"
-          draggable={false}
-        />
-      )}
-      <div>
-        <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.15em] text-[var(--accent)]">
-          {magnified ? `Phóng đại ${activeZoom.toFixed(1)}x` : "Soi chi tiết"}
-        </span>
-        <h3 className="mt-1 text-base font-bold text-[var(--fg)]">{title}</h3>
-        {formula && (
-          <div className="mt-2 rounded-xl border border-[var(--border-glass)] bg-[var(--surface-raised)] px-3.5 py-2.5 font-mono text-sm font-semibold text-[var(--signal)]">
-            {formula}
-          </div>
-        )}
-        {children && <div className="mt-2 text-xs text-[var(--fg-muted)]">{children}</div>}
-      </div>
-    </div>
-  );
+  const rest = () => {
+    setActive(false);
+    setZoomed(false);
+    tx.set(REST.x);
+    ty.set(REST.y);
+  };
+
+  const onKey = (e: KeyboardEvent<HTMLDivElement>) => {
+    const step = e.shiftKey ? 30 : 12;
+    const moves: Record<string, [number, number]> = {
+      ArrowLeft: [-step, 0],
+      ArrowRight: [step, 0],
+      ArrowUp: [0, -step],
+      ArrowDown: [0, step],
+    };
+    const m = moves[e.key];
+    if (m) {
+      e.preventDefault();
+      setActive(true);
+      tx.set(clamp(tx.get() + m[0], W));
+      ty.set(clamp(ty.get() + m[1], H));
+    } else if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      setZoomed((z) => !z);
+    } else if (e.key === "Escape") {
+      rest();
+    }
+  };
+
+  const lensOuter = (R0 + RIM) * 2;
+  const currentZoom = zoomed ? zoomMax : zoomRest;
 
   return (
-    <div
-      ref={hostRef}
-      role="button"
-      tabIndex={0}
-      aria-label={`Kính lúp soi công thức: ${title}. Di chuột để soi, bấm để đổi độ phóng đại.`}
-      onPointerMove={onMove}
-      onPointerEnter={onMove}
-      onPointerLeave={() => setActive(false)}
-      onClick={() => setBoosted((v) => !v)}
-      onKeyDown={(e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          setActive((v) => !v);
-          setBoosted((v) => !v);
-        }
-      }}
-      className="liquid-glass relative cursor-crosshair overflow-hidden rounded-3xl select-none"
-    >
-      <div className="relative z-0">{renderSubject(false)}</div>
+    <div className="pmag" data-theme={activeTheme}>
+      <div
+        ref={frameRef}
+        role="button"
+        aria-label={`Kính lúp soi công thức: ${title}. Di chuột hoặc dùng phím mũi tên để soi; bấm để phóng đại.`}
+        tabIndex={0}
+        className="pmag__frame"
+        onPointerMove={onMove}
+        onPointerDown={onMove}
+        onPointerLeave={rest}
+        onClick={() => setZoomed((z) => !z)}
+        onKeyDown={onKey}
+      >
+        <div className="pmag__canvas" style={{ transform: `scale(${scale})` }}>
+          {/* Paper + fractal grain + sheen */}
+          <div className="pmag__paper pmag__fade">
+            <svg className="pmag__grain" aria-hidden="true">
+              <filter id={`${uid}-grain`}>
+                <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" />
+                <feColorMatrix
+                  values={
+                    dark
+                      ? "0 0 0 0 0.9  0 0 0 0 0.88  0 0 0 0 0.82  0 0 0 0.9 0"
+                      : "0 0 0 0 0.35  0 0 0 0 0.32  0 0 0 0 0.25  0 0 0 0.9 0"
+                  }
+                />
+              </filter>
+              <rect width="100%" height="100%" filter={`url(#${uid}-grain)`} />
+            </svg>
+            <div className="pmag__sheen" />
+          </div>
 
-      {/* Magnifying Glass Hint Pill */}
-      <div className="pointer-events-none absolute right-3 bottom-3 z-10 inline-flex items-center gap-1.5 rounded-full border border-[var(--border-glass)] bg-[var(--surface-glass)] px-2.5 py-1 text-[10px] font-semibold text-[var(--fg-muted)] backdrop-blur-md">
-        <MagnifyingGlassPlus size={13} className="text-[var(--accent)]" />
-        <span>{boosted ? `${activeZoom.toFixed(1)}x` : "Soi công thức"}</span>
+          <SpecimenContent
+            src={src}
+            title={title}
+            formula={formula}
+            magnified={false}
+            zoomVal={currentZoom}
+          >
+            {children}
+          </SpecimenContent>
+
+          {/* Physical Magnifying Glass */}
+          <motion.div className="pmag__lens" style={{ x, y }}>
+            <motion.div style={{ scale: k }}>
+              <motion.div
+                style={{ rotate: tilt }}
+                animate={
+                  active
+                    ? { scale: 1.04 }
+                    : !reduced
+                      ? { scale: [1, 1.015, 1], transition: { duration: 3.2, repeat: Infinity, ease: "easeInOut" } }
+                      : { scale: 1 }
+                }
+                transition={{ type: "spring", stiffness: 300, damping: 20 }}
+              >
+                {/* Drop shadow on paper, lifts while held */}
+                <motion.div
+                  className="pmag__abs"
+                  animate={{
+                    x: active ? 16 : 9,
+                    y: active ? 20 : 12,
+                    opacity: (active ? 0.22 : 0.32) * (dark ? 1.6 : 1),
+                    filter: active ? "blur(9px)" : "blur(5px)",
+                  }}
+                  transition={{ type: "spring", stiffness: 200, damping: 22 }}
+                >
+                  <div
+                    className="pmag__abs pmag__shadow"
+                    style={{
+                      width: lensOuter,
+                      height: lensOuter,
+                      left: -lensOuter / 2,
+                      top: -lensOuter / 2,
+                      borderRadius: "50%",
+                    }}
+                  />
+                  <div className="pmag__abs" style={{ transform: `rotate(${HANDLE_ANGLE}deg)`, transformOrigin: "0 0" }}>
+                    <div
+                      className="pmag__abs pmag__shadow"
+                      style={{ width: 125, height: 15, left: R0 + RIM - 4, top: -7.5, borderRadius: 999 }}
+                    />
+                  </div>
+                </motion.div>
+
+                {/* Handle: steel collar, ferrule, black grip */}
+                <div className="pmag__abs" style={{ transform: `rotate(${HANDLE_ANGLE}deg)`, transformOrigin: "0 0" }}>
+                  <div className="pmag__abs pmag__collar" style={{ left: R0 + RIM - 3, top: -5, width: 30, height: 10 }} />
+                  <div className="pmag__abs pmag__ferrule" style={{ left: R0 + RIM + 22, top: -7, width: 10, height: 14 }} />
+                  <div className="pmag__abs pmag__grip" style={{ left: R0 + RIM + 31, top: -8, width: 92, height: 16 }} />
+                </div>
+
+                {/* Conic metallic rim */}
+                <div
+                  className="pmag__abs pmag__rim"
+                  style={{ width: lensOuter, height: lensOuter, left: -lensOuter / 2, top: -lensOuter / 2 }}
+                />
+
+                {/* Glass lens carrying zoomed copy */}
+                <div className="pmag__abs pmag__glass" style={{ width: R0 * 2, height: R0 * 2, left: -R0, top: -R0 }}>
+                  <motion.div
+                    className="pmag__abs"
+                    style={{ x: innerX, y: innerY, scale: innerZoom, originX: 0, originY: 0, width: W, height: H }}
+                  >
+                    <div className="pmag__paper pmag__fade" />
+                    <SpecimenContent
+                      src={src}
+                      title={title}
+                      formula={formula}
+                      magnified={true}
+                      zoomVal={currentZoom}
+                    >
+                      {children}
+                    </SpecimenContent>
+                  </motion.div>
+                  <div
+                    className="pmag__abs pmag__tint"
+                    style={{
+                      background: `radial-gradient(circle at 34% 28%, rgba(255,255,255,.55), rgba(255,255,255,0) 26%), radial-gradient(circle at 50% 50%, rgba(190,214,190,${TINT * 0.26}) 55%, rgba(120,150,120,${TINT}) 100%)`,
+                      boxShadow: `inset 0 0 10px 2px rgba(50,70,50,${TINT * 1.2}), inset 0 0 2px rgba(0,0,0,.6)`,
+                    }}
+                  />
+                  <div className="pmag__abs pmag__glint" />
+                </div>
+              </motion.div>
+            </motion.div>
+          </motion.div>
+        </div>
       </div>
 
-      {/* Interactive Lens */}
-      <motion.div
-        aria-hidden="true"
-        initial={false}
-        animate={{ opacity: active ? 1 : 0, scale: active ? 1 : 0.7 }}
-        transition={{ type: "spring", stiffness: 320, damping: 24 }}
-        style={{
-          x: lensX,
-          y: lensY,
-          translateX: "-50%",
-          translateY: "-50%",
-        }}
-        className="pointer-events-none absolute top-0 left-0 z-20 h-32 w-32 overflow-hidden rounded-full border-2 border-[var(--accent)] bg-[var(--bg-elevated)] shadow-2xl"
-      >
-        <div
-          className="h-full w-full"
-          style={{
-            transform: `scale(${activeZoom})`,
-            transformOrigin: `${coords.x}% ${coords.y}%`,
-          }}
-        >
-          {renderSubject(true)}
-        </div>
-        <div
-          className="pointer-events-none absolute inset-0 rounded-full"
-          style={{
-            background:
-              "radial-gradient(circle at 32% 28%, rgba(255,255,255,0.28), transparent 45%)",
-          }}
-        />
-      </motion.div>
+      {hint && (
+        <p className="pmag__hint">
+          Di chuột để soi · Bấm để phóng đại ({currentZoom.toFixed(1)}×)
+        </p>
+      )}
     </div>
   );
 }

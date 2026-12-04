@@ -99,10 +99,10 @@ export function CoursesPage() {
                   <div className="flex h-full min-h-[258px] flex-col justify-between pr-8">
                     <div>
                       <div className="flex flex-wrap items-center gap-2">
-                        <span className="rounded-full border border-[var(--border-glass)] bg-[var(--accent-soft)] px-2.5 py-0.5 font-mono text-[11px] font-bold text-[var(--accent)] tabular-nums">
+                        <span className="rounded-full border border-[var(--border-glass)] bg-[var(--accent-soft)] px-2.5 py-0.5 font-mono text-[11px] font-bold whitespace-nowrap text-[var(--accent)] tabular-nums">
                           {course.num}
                         </span>
-                        <span className="rounded-full border border-[var(--border-glass)] bg-[var(--surface)] px-2.5 py-0.5 text-[11px] font-medium text-[var(--signal)]">
+                        <span className="rounded-full border border-[var(--border-glass)] bg-[var(--surface)] px-2.5 py-0.5 text-[11px] font-medium whitespace-nowrap text-[var(--signal)]">
                           {course.tag}
                         </span>
                       </div>
@@ -116,9 +116,9 @@ export function CoursesPage() {
                       </p>
                     </div>
 
-                    <div className="mt-6 flex items-center justify-between border-t border-[var(--border)] pt-4">
-                      <span className="inline-flex items-center gap-1.5 font-mono text-xs text-[var(--fg-muted)]">
-                        <Clock size={14} />
+                    <div className="mt-6 flex items-center justify-between gap-2 border-t border-[var(--border)] pt-4">
+                      <span className="inline-flex items-center gap-1.5 font-mono text-xs whitespace-nowrap text-[var(--fg-muted)]">
+                        <Clock size={14} className="shrink-0" />
                         {course.hours}
                       </span>
                       <Link

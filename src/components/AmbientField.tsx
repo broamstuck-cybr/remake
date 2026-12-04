@@ -118,13 +118,30 @@ export function AmbientField() {
         />
       </div>
 
-      {/* Global SVG Filters for Focal Liquid Glass Refraction (Planetary Pulse + CodeFronts) */}
+      {/* Global SVG Filters for Focal Liquid Glass Chromatic Dispersion (Planetary Pulse + CodeFronts) */}
       <svg aria-hidden="true" focusable="false" width="0" height="0" className="pointer-events-none fixed opacity-0">
         <defs>
-          <filter id="liquid-glass-refraction" x="-20%" y="-20%" width="140%" height="140%" colorInterpolationFilters="sRGB">
-            <feTurbulence type="fractalNoise" baseFrequency="0.012 0.015" numOctaves="2" seed="9" result="noise" />
-            <feDisplacementMap in="SourceGraphic" in2="noise" scale="16" xChannelSelector="R" yChannelSelector="G" result="disp" />
-            <feGaussianBlur in="disp" stdDeviation="0.4" />
+          <filter id="liquid-glass-refraction" x="-30%" y="-30%" width="160%" height="160%" colorInterpolationFilters="sRGB">
+            <feTurbulence type="fractalNoise" baseFrequency="0.012 0.015" numOctaves="3" result="noise" />
+            <feColorMatrix
+              in="SourceAlpha"
+              type="matrix"
+              result="boosted_alpha"
+              values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 100 0"
+            />
+            <feGaussianBlur in="boosted_alpha" stdDeviation="45" result="blurred_alpha" />
+            <feComponentTransfer in="blurred_alpha" result="edge_mask">
+              <feFuncA type="linear" slope="-1.3" intercept="1" />
+            </feComponentTransfer>
+            <feComposite in="noise" in2="edge_mask" operator="arithmetic" k1="1" k2="0" k3="0" k4="0" result="masked_noise" />
+            <feDisplacementMap in="SourceGraphic" in2="masked_noise" scale="65" xChannelSelector="R" yChannelSelector="G" result="red_displaced" />
+            <feColorMatrix in="red_displaced" type="matrix" result="red" values="1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0" />
+            <feDisplacementMap in="SourceGraphic" in2="masked_noise" scale="56" xChannelSelector="R" yChannelSelector="G" result="green_displaced" />
+            <feColorMatrix in="green_displaced" type="matrix" result="green" values="0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0" />
+            <feDisplacementMap in="SourceGraphic" in2="masked_noise" scale="47" xChannelSelector="R" yChannelSelector="G" result="blue_displaced" />
+            <feColorMatrix in="blue_displaced" type="matrix" result="blue" values="0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0" />
+            <feBlend in="red" in2="green" mode="screen" result="rg" />
+            <feBlend in="rg" in2="blue" mode="screen" result="chromatic_dispersion" />
           </filter>
           <filter id="lg-warp-filter" x="-15%" y="-15%" width="130%" height="130%">
             <feTurbulence type="fractalNoise" baseFrequency="0.014 0.022" numOctaves="2" seed="7" result="warpNoise" />

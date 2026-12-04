@@ -52,6 +52,29 @@ const LEVEL_ROUTE_LABELS: Record<string, string> = {
   "/edufit": "EduFit AI",
 };
 
+const FEATURE_ACCENTS: Record<string, { pill: string; badge: string; tint: string }> = {
+  "solar-3d": {
+    pill: "3D WebGL2",
+    badge: "Thiên văn & Quỹ đạo",
+    tint: "radial-gradient(90% 100% at 15% 15%, rgba(232,180,84,0.22), transparent 65%)",
+  },
+  "physics-sims": {
+    pill: "28 Thí nghiệm",
+    badge: "Vật lý Trực quan",
+    tint: "radial-gradient(90% 100% at 85% 20%, rgba(56,189,248,0.22), transparent 65%)",
+  },
+  "code-lab": {
+    pill: "Python + Scratch",
+    badge: "Chạy WebAssembly",
+    tint: "radial-gradient(90% 100% at 20% 85%, rgba(104,196,176,0.22), transparent 65%)",
+  },
+  "edufit-ai": {
+    pill: "61 Trường ĐH",
+    badge: "RIASEC · TT 74/2026",
+    tint: "radial-gradient(90% 100% at 85% 80%, rgba(224,101,27,0.22), transparent 65%)",
+  },
+};
+
 const STORY_CHAPTERS = [
   { id: "story-intro", num: "01", label: "Hệ sinh thái 3D" },
   { id: "story-levels", num: "02", label: "Lộ trình lớp" },
@@ -279,25 +302,43 @@ export function HomePage() {
           {copyData.homeFeatures.map((feat, idx) => {
             const Icon = FEATURE_ICONS[feat.id] ?? Atom;
             const route = FEATURE_ROUTES[feat.id] ?? "/phong-hoc";
+            const accent = FEATURE_ACCENTS[feat.id] ?? FEATURE_ACCENTS["solar-3d"];
             return (
               <GlowBorderCard
                 key={feat.id}
-                className={`${BENTO_SPANS[idx] ?? "lg:col-span-6"} flex flex-col justify-between p-6 md:p-8`}
+                className={`${BENTO_SPANS[idx] ?? "lg:col-span-6"} glass-refract-card group flex flex-col justify-between p-6 md:p-8`}
               >
-                <div className="flex items-start justify-between gap-4">
-                  <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-[var(--border-glass)] bg-[var(--accent-soft)] text-[var(--accent)]">
-                    <Icon size={24} weight="light" />
-                  </span>
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 opacity-75 transition-opacity duration-300 group-hover:opacity-100"
+                  style={{ background: accent.tint }}
+                />
+
+                <div
+                  className="relative z-10 flex items-start justify-between gap-4"
+                  style={{ transform: "translateZ(24px)" }}
+                >
+                  <div className="flex flex-wrap items-center gap-2.5">
+                    <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-[var(--border-glass)] bg-[var(--accent-soft)] text-[var(--accent)]">
+                      <Icon size={24} weight="light" />
+                    </span>
+                    <span className="inline-flex items-center rounded-full border border-[var(--border-glass)] bg-[var(--surface-glass)] px-3 py-1 font-mono text-[11px] font-bold tracking-wider whitespace-nowrap text-[var(--accent)]">
+                      {accent.pill}
+                    </span>
+                    <span className="hidden text-xs font-medium whitespace-nowrap text-[var(--fg-muted)] sm:inline">
+                      {accent.badge}
+                    </span>
+                  </div>
                   <Link
                     to={route}
                     aria-label={`Mở ${feat.headline}`}
-                    className="btn-icon-only"
+                    className="btn-icon-only shrink-0"
                   >
                     <ArrowUpRight size={18} weight="bold" />
                   </Link>
                 </div>
 
-                <div className="mt-8">
+                <div className="relative z-10 mt-8" style={{ transform: "translateZ(18px)" }}>
                   <h3 className="text-xl font-bold tracking-tight text-[var(--fg)] md:text-2xl">
                     {feat.headline}
                   </h3>

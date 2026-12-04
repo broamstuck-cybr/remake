@@ -1,0 +1,245 @@
+/* ===========================================================================
+   Copy Paste Pad (PinUI).
+
+   A 3-D machined aluminium macro pad paired with a code display card and a
+   glass toast that confirms copy/run actions, following [data-theme].
+=========================================================================== */
+
+.pcpp {
+  --pcpp-page: #f2c300;
+  --pcpp-card: #ffffff;
+  --pcpp-card-border: rgba(16, 20, 31, 0.1);
+  --pcpp-surface: rgb(255 255 255 / 0.86);
+  --pcpp-border: rgb(9 9 11 / 0.08);
+  --pcpp-text: #10141f;
+  --pcpp-text-2: #3f4656;
+  --pcpp-text-3: #687387;
+  --pcpp-ring: rgb(184 122 20 / 0.4);
+  --pcpp-shadow: 0 1px 1px rgb(9 9 11 / 0.04), 0 8px 22px -6px rgb(16 24 48 / 0.14);
+  --pcpp-key-bg: #f6f5f0;
+  --pcpp-key-lip: #d2cfc6;
+  --pcpp-code-bg: #f8f9fc;
+
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 20px;
+  border: 1px solid var(--pcpp-card-border);
+  background: var(--pcpp-card);
+  color: var(--pcpp-text);
+  box-shadow: var(--pcpp-shadow);
+  font-family: var(--font-sans, "Montserrat", ui-sans-serif, system-ui, sans-serif);
+  -webkit-font-smoothing: antialiased;
+  outline: none;
+  transition: background-color 0.45s ease, border-color 0.45s ease;
+}
+
+[data-theme="dark"] .pcpp,
+.pcpp[data-theme="dark"] {
+  --pcpp-page: #0f0f11;
+  --pcpp-card: #0e1422;
+  --pcpp-card-border: rgba(255, 255, 255, 0.13);
+  --pcpp-surface: rgb(18 24 39 / 0.82);
+  --pcpp-border: rgb(255 255 255 / 0.1);
+  --pcpp-text: #f3efe6;
+  --pcpp-text-2: #cfd5e3;
+  --pcpp-text-3: #8e98ad;
+  --pcpp-ring: rgb(232 180 84 / 0.45);
+  --pcpp-shadow: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 14px 32px -10px rgb(0 0 0 / 0.72);
+  --pcpp-key-bg: #1c2436;
+  --pcpp-key-lip: #090d16;
+  --pcpp-code-bg: #080c16;
+}
+
+.pcpp:focus-visible {
+  box-shadow: 0 0 0 2px var(--pcpp-ring);
+}
+
+.pcpp__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--pcpp-border);
+  background: var(--pcpp-surface);
+}
+
+.pcpp__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.pcpp__lang {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border-glass, var(--pcpp-border));
+  background: var(--accent-soft, rgba(232, 180, 84, 0.15));
+  color: var(--accent, #e8b454);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.pcpp__title {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--pcpp-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pcpp__padKeys {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px;
+  border-radius: 14px;
+  border: 1px solid var(--pcpp-border);
+  background: var(--pcpp-code-bg);
+}
+
+.pcpp__keycap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 9px;
+  border: 1px solid var(--pcpp-border);
+  background: var(--pcpp-key-bg);
+  color: var(--pcpp-text);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 2px 0 0 var(--pcpp-key-lip);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.2s ease;
+}
+
+.pcpp__keycap:hover {
+  border-color: var(--accent, #e8b454);
+}
+
+.pcpp__keycap:active {
+  transform: translateY(2px);
+  box-shadow: 0 0 0 0 var(--pcpp-key-lip);
+}
+
+.pcpp__keycap--cmd {
+  min-width: 34px;
+  color: var(--pcpp-text-3);
+  cursor: default;
+}
+
+.pcpp__keycap--cmd:active {
+  transform: none;
+  box-shadow: 0 2px 0 0 var(--pcpp-key-lip);
+}
+
+.pcpp__keycap--run {
+  border-color: transparent;
+  background: var(--accent, #e8b454);
+  color: var(--accent-ink, #0a0c12);
+  box-shadow: 0 2px 0 0 rgba(0, 0, 0, 0.28);
+}
+
+.pcpp__stageWrap {
+  position: relative;
+  width: 100%;
+  height: 196px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--pcpp-border);
+  background: var(--pcpp-page);
+  transition: background-color 1.1s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.pcpp--standalone .pcpp__stageWrap {
+  height: auto;
+  aspect-ratio: 16 / 10;
+  max-height: 60vh;
+  border-bottom: 0;
+}
+
+.pcpp__stage {
+  position: absolute;
+  inset: 0;
+}
+
+.pcpp__stage canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  opacity: 0;
+  outline: none;
+  touch-action: none;
+  transition: opacity 0.8s ease;
+}
+
+.pcpp__stage[data-ready] canvas {
+  opacity: 1;
+}
+
+.pcpp__glass {
+  border: 1px solid var(--pcpp-border);
+  background: var(--pcpp-surface);
+  box-shadow: var(--pcpp-shadow);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  backdrop-filter: blur(14px) saturate(1.4);
+  transition: background-color 0.5s ease, border-color 0.5s ease, color 0.5s ease;
+}
+
+.pcpp__toast {
+  position: absolute;
+  left: 50%;
+  bottom: 12px;
+  z-index: 3;
+  padding: 6px 12px;
+  border-radius: 999px;
+  color: var(--pcpp-text);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 8px) scale(0.98);
+  transition: opacity 0.25s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pcpp__toast[data-show] {
+  opacity: 1;
+  transform: translate(-50%, 0) scale(1);
+}
+
+.pcpp__pre {
+  margin: 0;
+  padding: 14px 16px;
+  overflow-x: auto;
+  background: var(--pcpp-code-bg);
+  color: var(--pcpp-text);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pcpp,
+  .pcpp__stageWrap,
+  .pcpp__glass,
+  .pcpp__toast,
+  .pcpp__stage canvas {
+    transition: none;
+  }
+}

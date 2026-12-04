@@ -1,9 +1,11 @@
-import type { ReactNode } from "react";
-import { motion } from "motion/react";
+import { useId, type CSSProperties, type ReactNode } from "react";
+import "./storybook-hero.css";
 
 /**
- * Ported & adapted from PinUI `storybook-hero/StorybookHero.tsx` (MIT):
- * Two-tier display header with masked word-by-word rise animation and warm editorial framing.
+ * Storybook Hero — ported from PinUI `blocx/storybook-hero/StorybookHero.tsx` (MIT).
+ *
+ * Editorial header with paper grain film, masked word-by-word rise reveal
+ * (`sbh__word` / `sbh__wordInner`), and un-blurring subtitle + aside slot.
  */
 export interface StorybookHeroProps {
   kicker?: string;
@@ -12,64 +14,35 @@ export interface StorybookHeroProps {
   children?: ReactNode;
 }
 
-const EASE_OUT = [0.22, 1, 0.36, 1] as const;
-
 export function StorybookHero({ kicker, title, subtitle, children }: StorybookHeroProps) {
-  const words = title.trim().split(/\s+/);
+  const titleId = useId();
+  const words = title.trim().split(/\s+/).filter(Boolean);
 
   return (
-    <section aria-label={title} className="relative mx-auto w-full max-w-7xl py-6">
+    <section className="relative mx-auto w-full max-w-7xl py-4" aria-labelledby={titleId}>
       <div className="glass-tray">
-        <div className="glass-core liquid-glass relative overflow-hidden p-6 md:p-10">
-          {/* Subtle warm radial glow */}
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -top-24 left-1/2 h-64 w-96 -translate-x-1/2 rounded-full opacity-35"
-            style={{
-              background: "radial-gradient(closest-side, var(--accent-soft), transparent)",
-            }}
-          />
+        <div className="sbh">
+          <div className="sbh__grain" aria-hidden="true" />
+          <div className="sbh__glow" aria-hidden="true" />
 
-          <div className="relative z-10 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-            <div className="max-w-3xl">
-              {kicker && (
-                <motion.p
-                  initial={{ opacity: 0, y: -8 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5, ease: EASE_OUT }}
-                  className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[var(--accent)]"
-                >
-                  {kicker}
-                </motion.p>
-              )}
+          <div className="sbh__content">
+            <div className="sbh__main">
+              {kicker && <p className="sbh__kicker">{kicker}</p>}
 
-              <h1 className="font-display-serif mt-3 flex flex-wrap gap-x-[0.25em] gap-y-1 text-3xl leading-[1.2] font-semibold tracking-tight text-[var(--fg)] sm:text-4xl lg:text-5xl">
-                {words.map((w, i) => (
-                  <motion.span
-                    key={`${w}-${i}`}
-                    className="inline-block"
-                    initial={{ opacity: 0.92, y: 6 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.22, ease: EASE_OUT, delay: Math.min(i * 0.015, 0.08) }}
-                  >
-                    {w}
-                  </motion.span>
+              <h1 id={titleId} className="sbh__title">
+                {words.map((word, i) => (
+                  <span key={`${word}-${i}`} className="sbh__word">
+                    <span className="sbh__wordInner" style={{ "--i": i } as CSSProperties}>
+                      {word}
+                    </span>
+                  </span>
                 ))}
               </h1>
 
-              {subtitle && (
-                <motion.p
-                  initial={{ opacity: 0.9, y: 4 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.22, ease: EASE_OUT, delay: 0.06 }}
-                  className="mt-3 max-w-[60ch] text-sm leading-relaxed text-[var(--fg-muted)] md:text-base"
-                >
-                  {subtitle}
-                </motion.p>
-              )}
+              {subtitle && <p className="sbh__sub">{subtitle}</p>}
             </div>
 
-            {children && <div className="relative z-10 shrink-0">{children}</div>}
+            {children && <div className="sbh__aside">{children}</div>}
           </div>
         </div>
       </div>

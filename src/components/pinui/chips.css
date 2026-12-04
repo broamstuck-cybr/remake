@@ -1,0 +1,210 @@
+/* ===========================================================================
+   Chips (PinUI) — 3D extruded filter chips with real press depth (--lift).
+
+   Each chip has a hard bottom lip `--lift` px deep; pressing drives the chip
+   down by exactly that travel while `--lift` shrinks to match and `.pchips__ground`
+   squashes beneath it. Selected chips stay pressed in and inverted.
+=========================================================================== */
+
+.pchips {
+  --corner: 14px;
+  --cast: 0.28;
+  --shade: 1;
+
+  --pchips-face-top: #ffffff;
+  --pchips-face-bottom: #f3f1ed;
+  --pchips-ink: #10141f;
+  --pchips-lip: #d4d0c8;
+  --pchips-sheen: rgb(255 255 255 / 0.92);
+  --pchips-edge-line: rgb(16 20 31 / 0.08);
+  --pchips-cast-rgb: 20 24 38;
+  --pchips-dot: #b87a14;
+  --pchips-count-bg: rgb(16 20 31 / 0.06);
+  --pchips-count-fg: #4b5568;
+  --pchips-on-top: #e8b454;
+  --pchips-on-bottom: #c98d24;
+  --pchips-on-ink: #0a0c12;
+  --pchips-on-lip: #8c5c0c;
+  --pchips-on-dot: #0a0c12;
+  --pchips-on-count-bg: rgb(10 12 18 / 0.16);
+  --pchips-on-count-fg: #0a0c12;
+  --pchips-focus: #b87a14;
+
+  container-type: inline-size;
+  width: 100%;
+  font-family: var(--font-sans, "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif);
+  -webkit-font-smoothing: antialiased;
+}
+
+[data-theme="dark"] .pchips,
+.pchips[data-theme="dark"] {
+  --pchips-face-top: #1d2538;
+  --pchips-face-bottom: #131928;
+  --pchips-ink: #f3efe6;
+  --pchips-lip: #090d16;
+  --pchips-sheen: rgb(255 255 255 / 0.1);
+  --pchips-edge-line: rgb(0 0 0 / 0.45);
+  --pchips-cast-rgb: 0 0 0;
+  --pchips-dot: #e8b454;
+  --pchips-count-bg: rgb(255 255 255 / 0.08);
+  --pchips-count-fg: #a6aec0;
+  --pchips-on-top: #f2c265;
+  --pchips-on-bottom: #d99f38;
+  --pchips-on-ink: #0a0c12;
+  --pchips-on-lip: #8f6215;
+  --pchips-on-dot: #0a0c12;
+  --pchips-on-count-bg: rgb(10 12 18 / 0.18);
+  --pchips-on-count-fg: #0a0c12;
+  --pchips-focus: #e8b454;
+}
+
+.pchips__list {
+  /* the press travel; Chips.tsx reads it back via getComputedStyle */
+  --pchips-edge: 4px;
+
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.pchips__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 5px;
+}
+
+/* ---- the 3D chip -------------------------------------------------------- */
+
+.pchips__chip {
+  --lift: 4px;
+  --lip-color: var(--pchips-lip);
+
+  position: relative;
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 8px 13px 8px 11px;
+  border: 0;
+  border-radius: var(--corner);
+  background: linear-gradient(180deg, var(--pchips-face-top) 0%, var(--pchips-face-bottom) 100%);
+  color: var(--pchips-ink);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  will-change: transform;
+  box-shadow:
+    inset 0 1px 0 var(--pchips-sheen),
+    0 var(--lift) 0 0 var(--lip-color),
+    0 calc(var(--lift) + 1px) 0 0 var(--pchips-edge-line),
+    0 calc(var(--lift) + 6px * var(--shade)) calc(12px * var(--shade)) -4px
+      rgb(var(--pchips-cast-rgb) / var(--cast));
+  transition:
+    box-shadow 0.16s ease,
+    background 0.24s ease,
+    color 0.24s ease;
+}
+
+@media (hover: hover) {
+  .pchips__chip {
+    cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 16 16' shape-rendering='crispEdges'><path fill='%23fff' d='M5 2h2v5H5zM8 6h4v7H8zM7 6h1v7H7zM4 8h1v3H4zM5 7h2v6H5z'/><path fill='%23000' d='M5 1h2v1H5zM4 2h1v5H4zM7 2h1v4H7zM8 5h2v1H8zM10 6h2v1h-2zM3 7h1v4H3zM12 7h1v6h-1zM4 11h1v2H4zM5 13h7v1H5z'/></svg>") 6 2, pointer;
+  }
+}
+
+.pchips__chip:focus-visible {
+  outline: 2px solid var(--pchips-focus);
+  outline-offset: 3px;
+}
+
+.pchips__chip[data-selected="true"] {
+  --lip-color: var(--pchips-on-lip);
+  background: linear-gradient(180deg, var(--pchips-on-top) 0%, var(--pchips-on-bottom) 100%);
+  color: var(--pchips-on-ink);
+}
+
+.pchips__icon {
+  display: block;
+  flex: none;
+  width: 12px;
+  height: 12px;
+  color: var(--pchips-dot);
+}
+
+.pchips__chip[data-selected="true"] .pchips__icon {
+  color: var(--pchips-on-dot);
+}
+
+/* soft ground shadow, squashed while held down */
+.pchips__ground {
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  bottom: -7px;
+  z-index: -1;
+  height: 10px;
+  border-radius: 50%;
+  background: rgb(var(--pchips-cast-rgb) / calc(0.2 * var(--shade)));
+  filter: blur(6px);
+  pointer-events: none;
+}
+
+.pchips__label {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.pchips__count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--pchips-count-bg);
+  color: var(--pchips-count-fg);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 10.5px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.pchips__chip[data-selected="true"] .pchips__count {
+  background: var(--pchips-on-count-bg);
+  color: var(--pchips-on-count-fg);
+}
+
+@container (max-width: 520px) {
+  .pchips__list {
+    --pchips-edge: 3px;
+  }
+
+  .pchips__row {
+    gap: 8px;
+  }
+
+  .pchips__chip {
+    --lift: 3px;
+    gap: 6px;
+    padding: 7px 11px 7px 9px;
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pchips__chip {
+    transition: none;
+  }
+}

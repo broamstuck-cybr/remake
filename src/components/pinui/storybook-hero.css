@@ -1,0 +1,196 @@
+/* Storybook Hero (Ported from PinUI blocx/storybook-hero).
+   Warm editorial header with paper grain, masked word-by-word rise reveal,
+   and Vietnamese diacritic-safe padding. Supports dark & light TeenSchools themes. */
+
+.sbh *,
+.sbh *::before,
+.sbh *::after {
+  box-sizing: border-box;
+}
+
+.sbh {
+  --sbh-bg: var(--surface-glass, rgba(16, 22, 36, 0.56));
+  --sbh-brown: var(--fg, #f3efe6);
+  --sbh-ink: var(--fg, #f3efe6);
+  --sbh-accent: var(--accent, #e8b454);
+  --sbh-muted: var(--fg-muted, #a6aec0);
+  --sbh-border: var(--border-glass, rgba(255, 255, 255, 0.15));
+  --sbh-grain-opacity: 0.18;
+  --sbh-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  overflow: hidden;
+  overflow: clip;
+  border-radius: 26px;
+  border: 1px solid var(--sbh-border);
+  background: var(--sbh-bg);
+  color: var(--sbh-ink);
+  box-shadow: var(--shadow-glass, 0 24px 54px -22px rgba(2, 4, 10, 0.78));
+  backdrop-filter: blur(var(--glass-blur, 20px)) saturate(var(--glass-sat, 165%));
+  -webkit-backdrop-filter: blur(var(--glass-blur, 20px)) saturate(var(--glass-sat, 165%));
+  font-family: var(--font-sans, "Montserrat", ui-sans-serif, system-ui, sans-serif);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+[data-theme="light"] .sbh,
+[data-theme="paper"] .sbh {
+  --sbh-bg: #eae1d3;
+  --sbh-brown: #562b00;
+  --sbh-ink: #452200;
+  --sbh-accent: #8a4b08;
+  --sbh-muted: rgba(69, 34, 0, 0.72);
+  --sbh-border: rgba(86, 43, 0, 0.14);
+  --sbh-grain-opacity: 0.48;
+  box-shadow: 0 22px 48px -24px rgba(60, 30, 0, 0.2);
+}
+
+.sbh__grain {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: var(--sbh-grain-opacity);
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .34 0 0 0 0 .17 0 0 0 0 0 .09 0 0 0 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.sbh__glow {
+  position: absolute;
+  top: -6rem;
+  left: 50%;
+  z-index: 0;
+  width: 26rem;
+  height: 16rem;
+  transform: translateX(-50%);
+  border-radius: 9999px;
+  pointer-events: none;
+  opacity: 0.36;
+  background: radial-gradient(closest-side, var(--accent-soft, rgba(232, 180, 84, 0.22)), transparent);
+}
+
+.sbh__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: clamp(24px, 3.6vw, 44px);
+}
+
+@media (min-width: 1024px) {
+  .sbh__content {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+.sbh__main {
+  max-width: 48rem;
+}
+
+.sbh__kicker {
+  margin: 0 0 12px;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--sbh-accent);
+  animation: sbh-fadeDown 0.7s var(--sbh-ease-out) 0.05s both;
+}
+
+.sbh__title {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.28em;
+  row-gap: 0.08em;
+  font-family: var(--font-display, "Playfair Display", Georgia, serif);
+  font-size: clamp(30px, 4vw, 52px);
+  font-weight: 600;
+  line-height: 1.22;
+  letter-spacing: -0.025em;
+  color: var(--sbh-brown);
+}
+
+/* Generous top & bottom padding inside clip mask so tall Vietnamese diacritics (Ấ, Ệ, Ở, Ứ) never clip */
+.sbh__word {
+  display: inline-block;
+  padding: 0.2em 0.06em 0.2em;
+  margin: -0.2em -0.06em -0.2em;
+  overflow: clip;
+  vertical-align: top;
+}
+
+.sbh__wordInner {
+  display: inline-block;
+  white-space: nowrap;
+  animation: sbh-wordUp 0.85s var(--sbh-ease-out) both;
+  animation-delay: calc(0.12s + var(--i) * 0.055s);
+}
+
+.sbh__sub {
+  max-width: 58ch;
+  margin: 14px 0 0;
+  font-size: clamp(14px, 1.3vw, 16px);
+  line-height: 1.6;
+  color: var(--sbh-muted);
+  text-wrap: pretty;
+  animation: sbh-fadeUp 0.85s var(--sbh-ease-out) 0.35s both;
+}
+
+.sbh__aside {
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+  animation: sbh-fadeUp 0.85s var(--sbh-ease-out) 0.42s both;
+}
+
+/* ---------- Keyframes ---------- */
+
+@keyframes sbh-fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes sbh-fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+    filter: blur(5px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: blur(0);
+  }
+}
+
+@keyframes sbh-wordUp {
+  from {
+    transform: translateY(110%) rotate(3deg);
+  }
+  to {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sbh__kicker,
+  .sbh__wordInner,
+  .sbh__sub,
+  .sbh__aside {
+    animation: none;
+  }
+}

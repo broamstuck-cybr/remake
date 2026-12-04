@@ -1,0 +1,289 @@
+/* CareMetric Footer (Ported from PinUI blocx/caremetric-footer).
+   Rounded panel rising into place, left-to-right underline links,
+   and giant architectural mark bleeding softly off the bottom edge. */
+
+.cmf-page {
+  --cmf-panel: var(--surface-glass, rgba(16, 22, 36, 0.72));
+  --cmf-ink: var(--fg, #f3efe6);
+  --cmf-ink-60: var(--fg-muted, #a6aec0);
+  --cmf-accent: var(--signal, #68c4b0);
+  --cmf-border: var(--border-glass, rgba(255, 255, 255, 0.14));
+  --cmf-font: var(--font-sans, "Montserrat", ui-sans-serif, system-ui, sans-serif);
+
+  position: relative;
+  width: 100%;
+  margin-top: 64px;
+  color: var(--cmf-ink);
+  font-family: var(--cmf-font);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[data-theme="light"] .cmf-page,
+[data-theme="paper"] .cmf-page {
+  --cmf-panel: #f1f2ef;
+  --cmf-ink: #0d2800;
+  --cmf-ink-60: rgba(13, 40, 0, 0.65);
+  --cmf-accent: #087805;
+  --cmf-border: rgba(13, 40, 0, 0.1);
+}
+
+.cmf-page *,
+.cmf-page *::before,
+.cmf-page *::after {
+  box-sizing: border-box;
+}
+
+.cmf {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  overflow: hidden;
+  overflow: clip;
+}
+
+/* ---------- panel ---------- */
+
+.cmf__panel {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: clamp(32px, 5vw, 72px) clamp(32px, 5vw, 72px) 0 0;
+  border-top: 1px solid var(--cmf-border);
+  border-left: 1px solid var(--cmf-border);
+  border-right: 1px solid var(--cmf-border);
+  background: var(--cmf-panel);
+  backdrop-filter: blur(var(--glass-blur, 20px)) saturate(var(--glass-sat, 165%));
+  -webkit-backdrop-filter: blur(var(--glass-blur, 20px)) saturate(var(--glass-sat, 165%));
+}
+
+.cmf__hue {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(60% 80% at 15% 100%, rgba(104, 196, 176, 0.14), transparent 70%),
+    radial-gradient(50% 70% at 85% 20%, rgba(232, 180, 84, 0.1), transparent 70%);
+}
+
+[data-theme="light"] .cmf__hue,
+[data-theme="paper"] .cmf__hue {
+  background:
+    radial-gradient(65% 85% at 12% 100%, rgba(10, 188, 5, 0.16), transparent 70%),
+    radial-gradient(50% 60% at 85% 10%, rgba(13, 40, 0, 0.05), transparent 70%);
+}
+
+/* ---------- stage ---------- */
+
+.cmf__stage {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: clamp(36px, 5vw, 64px) clamp(20px, 4vw, 48px) 0;
+}
+
+.cmf__top {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 40px;
+}
+
+@media (min-width: 1024px) {
+  .cmf__top {
+    grid-template-columns: minmax(260px, 4fr) minmax(0, 8fr);
+    gap: 56px;
+  }
+}
+
+.cmf__brand-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.cmf__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--cmf-ink);
+  text-decoration: none;
+  width: fit-content;
+}
+
+.cmf__brand-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--accent, #e8b454);
+  color: var(--accent-ink, #0a0c12);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cmf__desc {
+  max-width: 34ch;
+  margin: 12px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--cmf-ink-60);
+}
+
+.cmf__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cmf__cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 24px;
+}
+
+@media (min-width: 640px) {
+  .cmf__cols {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.cmf__heading {
+  margin: 0;
+  color: var(--cmf-ink-60);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.cmf__list {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.cmf__link {
+  position: relative;
+  display: inline-block;
+  color: var(--cmf-ink);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.25s ease;
+}
+
+/* quiet underline that draws from the left */
+.cmf__link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 1.5px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cmf__link:hover {
+  color: var(--cmf-accent);
+}
+
+.cmf__link:hover::after {
+  transform: scaleX(1);
+}
+
+.cmf__link:focus-visible,
+.cmf__brand:focus-visible {
+  outline: 2px solid var(--cmf-accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.cmf__meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--cmf-border);
+}
+
+.cmf__copy {
+  margin: 0;
+  color: var(--cmf-ink-60);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.cmf__standard {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 12px;
+  color: var(--cmf-ink-60);
+  white-space: nowrap;
+}
+
+/* giant architectural mark bleeding off the bottom edge */
+.cmf__mark-wrap {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 16px;
+  margin-bottom: -18px;
+  pointer-events: none;
+  user-select: none;
+  overflow: hidden;
+}
+
+.cmf__blobs {
+  width: clamp(54px, 7vw, 96px);
+  height: auto;
+  flex-shrink: 0;
+  opacity: 0.14;
+}
+
+.cmf__mark-shape {
+  fill: var(--cmf-ink);
+}
+
+.cmf__wordmark {
+  margin: 0;
+  font-family: var(--font-display, "Playfair Display", Georgia, serif);
+  font-size: clamp(2.8rem, 9.5vw, 7.2rem);
+  font-weight: 700;
+  line-height: 0.88;
+  letter-spacing: -0.03em;
+  color: var(--cmf-ink);
+  opacity: 0.06;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cmf__link,
+  .cmf__link::after {
+    transition: none;
+  }
+}

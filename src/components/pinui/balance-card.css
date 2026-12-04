@@ -1,0 +1,467 @@
+/* ===========================================================================
+   Balance Card (PinUI registry/balance-card)
+   ---------------------------------------------------------------------------
+   Every value the component needs is a token on the root element. The
+   component ships its own dark palette on purpose: it is a card, not a page,
+   and it should look the same wherever it is dropped.
+=========================================================================== */
+
+.pbal {
+  --pbal-card: #070707;
+  --pbal-chip: #2b2b2b;
+  --pbal-soft: #242424;
+  --pbal-accent: #0a84ff;
+  --pbal-up: #31d158;
+  --pbal-sheet: #141414;
+  --pbal-well: #111111;
+
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  container-type: inline-size;
+  font-family: var(--font-sans, "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif);
+  color: #ffffff;
+  text-align: left;
+}
+
+.pbal *,
+.pbal *::before,
+.pbal *::after {
+  box-sizing: border-box;
+}
+
+.pbal :where(button) {
+  margin: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.pbal :focus-visible {
+  outline: 2px solid var(--pbal-accent);
+  outline-offset: 3px;
+  border-radius: 999px;
+}
+
+.pbal__tnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/* --- the card ------------------------------------------------------------ */
+
+.pbal__card {
+  position: relative;
+  padding: 24px 22px 20px;
+  border-radius: 32px;
+  background: var(--pbal-card);
+  border: 1px solid rgb(255 255 255 / 0.08);
+  box-shadow: 0 14px 32px -16px rgb(0 0 0 / 0.55);
+}
+
+.pbal__glow {
+  position: absolute;
+  inset: -1px;
+  overflow: hidden;
+  border-radius: inherit;
+  opacity: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    320px circle at var(--pbal-mx, 50%) var(--pbal-my, 0%),
+    rgb(10 132 255 / 0.18),
+    transparent 60%
+  );
+}
+
+.pbal__inner {
+  position: relative;
+}
+
+.pbal__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pbal__label {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: rgb(255 255 255 / 0.52);
+}
+
+.pbal__amount {
+  display: flex;
+  align-items: baseline;
+  margin: 8px 0 0;
+  font-size: clamp(26px, 8.5cqw, 36px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.pbal__sign {
+  margin-right: 3px;
+}
+
+/* --- currency / unit selector -------------------------------------------- */
+
+.pbal__currency {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.pbal__currencyBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px 11px 16px;
+  border-radius: 999px;
+  background: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1;
+  color: #000000;
+  white-space: nowrap;
+}
+
+.pbal__chev {
+  flex: none;
+  width: 17px;
+  height: 17px;
+}
+
+.pbal__menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  z-index: 20;
+  width: 148px;
+  transform-origin: top right;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.pbal__sheet {
+  position: relative;
+  padding: 6px;
+  border-radius: 18px;
+  background: var(--pbal-sheet);
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.1),
+    0 12px 28px -12px rgb(0 0 0 / 0.7);
+}
+
+.pbal__goo {
+  position: absolute;
+  inset: 6px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.pbal__blob {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 38px;
+  border-radius: 999px;
+  background: #ffffff;
+  opacity: 0;
+}
+
+.pbal__list {
+  position: relative;
+  z-index: 10;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pbal__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #ffffff;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.pbal__row--on {
+  color: #000000;
+}
+
+.pbal__rowSign {
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0.45;
+}
+
+/* --- trend chip ----------------------------------------------------------- */
+
+.pbal__chipRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.pbal__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  background: var(--pbal-chip);
+  white-space: nowrap;
+}
+
+.pbal__arrow {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  color: var(--pbal-up);
+}
+
+.pbal__pct {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--pbal-up);
+  white-space: nowrap;
+}
+
+.pbal__since {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  color: rgb(255 255 255 / 0.9);
+  white-space: nowrap;
+}
+
+/* --- actions -------------------------------------------------------------- */
+
+.pbal__actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.pbal__action {
+  padding: 15px 12px;
+  border-radius: 999px;
+  background: var(--pbal-soft);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.pbal__action--accent {
+  position: relative;
+  overflow: hidden;
+  background: var(--pbal-accent);
+}
+
+.pbal__ripple {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.3);
+  pointer-events: none;
+}
+
+/* --- drawer --------------------------------------------------------------- */
+
+.pbal__drawer {
+  height: 0;
+  overflow: hidden;
+}
+
+.pbal__drawerInner {
+  padding-top: 14px;
+}
+
+.pbal__well {
+  padding: 12px;
+  border-radius: 20px;
+  background: var(--pbal-well);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.07);
+}
+
+.pbal__wellTitle {
+  margin: 0;
+  padding: 0 4px;
+  font-size: 12px;
+  font-weight: 500;
+  color: rgb(255 255 255 / 0.55);
+}
+
+.pbal__presets {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.pbal__preset {
+  padding: 10px 4px;
+  border-radius: 12px;
+  background: var(--pbal-soft);
+  font-size: 12px;
+  font-weight: 700;
+  color: rgb(255 255 255 / 0.85);
+  white-space: nowrap;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.pbal__preset--on {
+  background: #ffffff;
+  color: #000000;
+}
+
+.pbal__confirmRow {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.pbal__cancel {
+  flex: 1;
+  padding: 10px 8px;
+  border-radius: 999px;
+  background: var(--pbal-soft);
+  font-size: 13px;
+  font-weight: 700;
+  color: rgb(255 255 255 / 0.75);
+  white-space: nowrap;
+}
+
+.pbal__confirm {
+  flex: 1.6;
+  padding: 10px 12px;
+  border-radius: 999px;
+  background: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  color: #000000;
+  white-space: nowrap;
+}
+
+.pbal__confirm:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+/* --- optional caller footer ----------------------------------------------- */
+
+.pbal__footer {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid rgb(255 255 255 / 0.1);
+}
+
+/* --- toast ---------------------------------------------------------------- */
+
+.pbal__toast {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 16px;
+  z-index: 30;
+  display: flex;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.pbal__toastBody {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  color: #000000;
+  white-space: nowrap;
+  box-shadow: 0 10px 22px -12px rgb(0 0 0 / 0.8);
+}
+
+.pbal__toastTick {
+  width: 14px;
+  height: 14px;
+}
+
+.pbal__defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+/* --- sound toggle / credit ------------------------------------------------ */
+
+.pbal__credit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.pbal__creditText {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1;
+  color: rgb(255 255 255 / 0.45);
+}
+
+.pbal__sfx {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  color: rgb(255 255 255 / 0.45);
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.pbal__sfx svg {
+  display: block;
+  width: 14px;
+  height: 14px;
+}
+
+@media (hover: hover) {
+  .pbal__sfx:hover {
+    background: rgb(255 255 255 / 0.08);
+    color: rgb(255 255 255 / 0.85);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pbal__glow {
+    display: none;
+  }
+}

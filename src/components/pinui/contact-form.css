@@ -1,0 +1,457 @@
+/* Contact Form (Ported from PinUI blocx/contact-form).
+   Architectural dashed guide rails + raised pins, word-masked title rise,
+   high-contrast form tiles with shake validation, and corner-handle CTA button. */
+
+.cf-page {
+  --cf-paper: var(--surface-glass, rgba(16, 22, 36, 0.56));
+  --cf-tile-bg: #080b12;
+  --cf-tile-ink: #ffffff;
+  --cf-tile-muted: rgba(255, 255, 255, 0.65);
+  --cf-tile-border: rgba(255, 255, 255, 0.28);
+  --cf-ink: var(--fg, #f3efe6);
+  --cf-error: #ff8a80;
+  --cf-guide: rgba(255, 255, 255, 0.18);
+  --cf-fill-bg: #ffffff;
+  --cf-fill-ink: #080b12;
+  --cf-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --cf-family: var(--font-sans, "Montserrat", ui-sans-serif, system-ui, sans-serif);
+
+  position: relative;
+  width: 100%;
+  border-radius: 26px;
+  border: 1px solid var(--border-glass, rgba(255, 255, 255, 0.14));
+  background: var(--cf-paper);
+  color: var(--cf-ink);
+  font-family: var(--cf-family);
+  overflow: hidden;
+  backdrop-filter: blur(var(--glass-blur, 20px)) saturate(var(--glass-sat, 165%));
+  -webkit-backdrop-filter: blur(var(--glass-blur, 20px)) saturate(var(--glass-sat, 165%));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[data-theme="light"] .cf-page,
+[data-theme="paper"] .cf-page {
+  --cf-paper: #ffffff;
+  --cf-tile-bg: #090b10;
+  --cf-tile-ink: #ffffff;
+  --cf-tile-muted: rgba(255, 255, 255, 0.62);
+  --cf-tile-border: rgba(255, 255, 255, 0.38);
+  --cf-ink: #090b10;
+  --cf-guide: rgba(0, 0, 0, 0.16);
+  --cf-fill-bg: #ffffff;
+  --cf-fill-ink: #090b10;
+}
+
+.cf-page *,
+.cf-page *::before,
+.cf-page *::after {
+  box-sizing: border-box;
+}
+
+.cf {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(28px, 4vw, 44px) clamp(20px, 4vw, 40px);
+}
+
+/* ---------- guides ---------- */
+
+.cf__rail {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.cf__rail--h {
+  left: 0;
+  right: 0;
+  top: 76px;
+  height: 1px;
+  background: repeating-linear-gradient(90deg, var(--cf-guide) 0 8px, transparent 8px 16px);
+  transform-origin: 0 50%;
+}
+
+.cf__rail--l,
+.cf__rail--r {
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: repeating-linear-gradient(180deg, var(--cf-guide) 0 8px, transparent 8px 16px);
+  transform-origin: 50% 0;
+}
+
+.cf__rail--l {
+  left: 20px;
+}
+
+.cf__rail--r {
+  right: 20px;
+}
+
+.cf__pin {
+  position: absolute;
+  z-index: 1;
+  top: 76px;
+  width: 16px;
+  height: 16px;
+  margin-top: -8px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 3px 4px rgba(0, 0, 0, 0.2), inset 0 -1px 4px rgba(0, 0, 0, 0.22);
+  pointer-events: none;
+}
+
+.cf__pin::after {
+  content: "";
+  position: absolute;
+  inset: 25%;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #dcdcdc, #8f8f8f);
+}
+
+.cf__pin--l {
+  left: 12.5px;
+}
+
+.cf__pin--r {
+  right: 12.5px;
+}
+
+.cf__stage {
+  position: relative;
+  z-index: 2;
+}
+
+/* ---------- headline ---------- */
+
+.cf__kicker {
+  margin: 0 0 6px;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent, #e8b454);
+}
+
+.cf__title {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.28em;
+  row-gap: 0.08em;
+  margin: 0 0 28px;
+  font-family: var(--font-display, "Playfair Display", Georgia, serif);
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 600;
+  line-height: 1.24;
+  letter-spacing: -0.02em;
+  color: var(--cf-ink);
+}
+
+.cf__word-mask {
+  display: inline-block;
+  overflow: hidden;
+  padding: 0.18em 0.04em;
+  margin: -0.18em -0.04em;
+}
+
+.cf__word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+/* ---------- form tiles ---------- */
+
+.cf__form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .cf__form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .cf__span-2 {
+    grid-column: span 2;
+  }
+}
+
+.cf__tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 14px 16px 16px;
+  border-radius: 14px;
+  background: var(--cf-tile-bg);
+  color: var(--cf-tile-ink);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.cf__tile-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cf__label {
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: text;
+  transition: color 0.3s ease, transform 0.35s var(--cf-ease);
+}
+
+.cf__tile:focus-within .cf__label {
+  color: #ffffff;
+  transform: translateX(3px);
+}
+
+.cf__input,
+.cf__select,
+.cf__textarea {
+  width: 100%;
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--cf-tile-border);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+  color: #ffffff;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.45;
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.cf__select {
+  cursor: pointer;
+}
+
+.cf__select option {
+  background: #0b101b;
+  color: #ffffff;
+}
+
+.cf__textarea {
+  resize: vertical;
+  min-height: 82px;
+}
+
+.cf__input::placeholder,
+.cf__textarea::placeholder {
+  color: var(--cf-tile-muted);
+  font-size: 13px;
+  opacity: 1;
+  transition: opacity 0.25s ease;
+}
+
+.cf__input:hover,
+.cf__select:hover,
+.cf__textarea:hover {
+  border-color: rgba(255, 255, 255, 0.65);
+}
+
+.cf__input:focus,
+.cf__select:focus,
+.cf__textarea:focus {
+  border-color: #ffffff;
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.14);
+}
+
+.cf__input:focus::placeholder,
+.cf__textarea:focus::placeholder {
+  opacity: 0.45;
+}
+
+.cf__tile.is-invalid .cf__input,
+.cf__tile.is-invalid .cf__textarea {
+  border-color: var(--cf-error);
+}
+
+.cf__error {
+  color: var(--cf-error);
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* ---------- the button ---------- */
+
+.cf__submit {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 60px;
+  margin-top: 4px;
+  padding: 0 20px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 14px;
+  background: var(--cf-tile-bg);
+  color: #ffffff;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  overflow: visible;
+  transition: color 0.4s var(--cf-ease);
+}
+
+.cf__submit[aria-disabled="true"] {
+  cursor: default;
+}
+
+.cf__submit:focus-visible {
+  outline: 2px solid var(--accent, #e8b454);
+  outline-offset: 6px;
+}
+
+.cf__fill {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: var(--cf-fill-bg);
+  box-shadow: inset 0 0 0 1px var(--cf-tile-bg);
+  clip-path: inset(100% 0 0 0);
+  transition: clip-path 0.55s var(--cf-ease);
+}
+
+.cf__submit-face {
+  display: block;
+  grid-area: 1 / 1;
+}
+
+.cf__roll {
+  display: grid;
+  height: 1.3em;
+  overflow: hidden;
+  line-height: 1.3;
+}
+
+.cf__roll-line {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  grid-area: 1 / 1;
+  white-space: nowrap;
+  transition: transform 0.55s var(--cf-ease);
+}
+
+.cf__roll-line + .cf__roll-line {
+  transform: translateY(115%);
+}
+
+.cf__arrow {
+  width: 18px;
+  height: 18px;
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: transform 0.55s var(--cf-ease) 0.06s, opacity 0.3s ease 0.06s;
+}
+
+.cf__sending,
+.cf__sent {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.cf__dots {
+  display: inline-flex;
+  gap: 4px;
+  margin-left: 2px;
+}
+
+.cf__dots span {
+  display: block;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.cf__check {
+  width: 20px;
+  height: 20px;
+}
+
+/* corner selection handles that spread on hover */
+.cf__corner {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border: 1.5px solid var(--cf-ink);
+  background: var(--bg, #ffffff);
+  transition: transform 0.45s var(--cf-ease);
+}
+
+.cf__corner--tl { top: -5px; left: -5px; }
+.cf__corner--tr { top: -5px; right: -5px; }
+.cf__corner--bl { bottom: -5px; left: -5px; }
+.cf__corner--br { bottom: -5px; right: -5px; }
+
+@media (hover: hover) {
+  .cf__submit.is-idle:hover {
+    color: var(--cf-fill-ink);
+  }
+  .cf__submit.is-idle:hover .cf__fill {
+    clip-path: inset(0 0 0 0);
+  }
+  .cf__submit.is-idle:hover .cf__roll-line:first-child {
+    transform: translateY(-115%);
+  }
+  .cf__submit.is-idle:hover .cf__roll-line + .cf__roll-line {
+    transform: translateY(0);
+  }
+  .cf__submit.is-idle:hover .cf__arrow {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  .cf__submit.is-idle:hover .cf__corner--tl { transform: translate(-4px, -4px); }
+  .cf__submit.is-idle:hover .cf__corner--tr { transform: translate(4px, -4px); }
+  .cf__submit.is-idle:hover .cf__corner--bl { transform: translate(-4px, 4px); }
+  .cf__submit.is-idle:hover .cf__corner--br { transform: translate(4px, 4px); }
+}
+
+.cf__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .cf__rail,
+  .cf__pin {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cf__label,
+  .cf__input,
+  .cf__input::placeholder,
+  .cf__submit,
+  .cf__fill,
+  .cf__roll-line,
+  .cf__arrow,
+  .cf__corner {
+    transition: none;
+  }
+}

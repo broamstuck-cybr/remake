@@ -1,0 +1,259 @@
+/* ===========================================================================
+   Liquid Tabs (PinUI).
+
+   The card's body and its active tab are two shapes under one goo filter, so
+   the tab reads as part of the card; the strip behind the other tabs sits
+   outside the filter, under both. Supports both light and dark TeenSchools
+   themes via [data-theme].
+=========================================================================== */
+
+.pltabs {
+  --pltabs-card: #ffffff;
+  --pltabs-strip: #e6e9f0;
+  --pltabs-text: #10141f;
+  --pltabs-tab-idle: #4b5568;
+  --pltabs-muted: #687387;
+  --pltabs-faint: #8e98ab;
+  --pltabs-divider: rgba(16, 20, 31, 0.09);
+  --pltabs-border: rgba(16, 20, 31, 0.08);
+  --pltabs-hover: rgba(16, 20, 31, 0.045);
+  --pltabs-ring: rgba(184, 122, 20, 0.45);
+  --pltabs-badge-bg: rgba(16, 20, 31, 0.07);
+  --pltabs-badge-active-bg: rgba(184, 122, 20, 0.14);
+  --pltabs-badge-active-fg: #9a6209;
+  --pltabs-accent-line: #b87a14;
+  --pltabs-card-shadow: drop-shadow(0 1px 1px rgb(0 0 0 / 0.04)) drop-shadow(0 10px 24px rgb(16 24 48 / 0.09));
+
+  position: relative;
+  width: 100%;
+  color: var(--pltabs-text);
+  font-family: var(--font-sans, "Montserrat", ui-sans-serif, system-ui, sans-serif);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+[data-theme="dark"] .pltabs,
+.pltabs[data-theme="dark"] {
+  --pltabs-card: #121827;
+  --pltabs-strip: #0a0f1c;
+  --pltabs-text: #f3efe6;
+  --pltabs-tab-idle: #a6aec0;
+  --pltabs-muted: #8e98ad;
+  --pltabs-faint: #737d92;
+  --pltabs-divider: rgba(255, 255, 255, 0.09);
+  --pltabs-border: rgba(255, 255, 255, 0.1);
+  --pltabs-hover: rgba(255, 255, 255, 0.06);
+  --pltabs-ring: rgba(232, 180, 84, 0.5);
+  --pltabs-badge-bg: rgba(255, 255, 255, 0.08);
+  --pltabs-badge-active-bg: rgba(232, 180, 84, 0.18);
+  --pltabs-badge-active-fg: #e8b454;
+  --pltabs-accent-line: #e8b454;
+  --pltabs-card-shadow: drop-shadow(0 1px 0 rgb(255 255 255 / 0.05)) drop-shadow(0 14px 30px rgb(0 0 0 / 0.55));
+}
+
+.pltabs__defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+/* surfaces cross-fade when the theme flips */
+.pltabs__strip,
+.pltabs__body,
+.pltabs__bodyFill,
+.pltabs__blob {
+  transition: background-color 0.35s ease;
+}
+
+.pltabs__strip {
+  position: absolute;
+  top: 6px;
+  right: 0;
+  left: 0;
+  background: var(--pltabs-strip);
+}
+
+.pltabs--stripOnly .pltabs__strip {
+  bottom: 0;
+}
+
+.pltabs__surface {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  filter: var(--pltabs-card-shadow);
+}
+
+.pltabs__gooLayer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.pltabs__body {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: var(--pltabs-card);
+}
+
+.pltabs__bodyFill {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: var(--pltabs-card);
+}
+
+.pltabs__blob {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: var(--pltabs-card);
+}
+
+/* ── tabs ── */
+
+.pltabs__bar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: stretch;
+}
+
+.pltabs__tabs {
+  display: flex;
+  align-items: stretch;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+}
+
+.pltabs__tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.pltabs__tab {
+  position: relative;
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  min-width: 78px;
+  padding: 0 18px;
+  border: 0;
+  background: none;
+  color: var(--pltabs-tab-idle);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  cursor: pointer;
+  outline: none;
+  user-select: none;
+  -webkit-user-select: none;
+  transition:
+    color 0.25s ease,
+    font-weight 0.25s ease;
+}
+
+.pltabs__tab[data-active="true"] {
+  color: var(--pltabs-text);
+  font-weight: 600;
+}
+
+@media (hover: hover) {
+  .pltabs__tab:hover {
+    color: var(--pltabs-text);
+  }
+}
+
+.pltabs__tabLabel {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 2px;
+  white-space: nowrap;
+}
+
+.pltabs__tab:focus-visible .pltabs__tabLabel {
+  border-radius: 6px;
+  box-shadow: 0 0 0 2px var(--pltabs-ring);
+}
+
+.pltabs__tabText {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.pltabs__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--pltabs-badge-bg);
+  color: var(--pltabs-muted);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 10.5px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+  white-space: nowrap;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.pltabs__tab[data-active="true"] .pltabs__badge {
+  background: var(--pltabs-badge-active-bg);
+  color: var(--pltabs-badge-active-fg);
+}
+
+.pltabs__underline {
+  position: absolute;
+  bottom: 5px;
+  left: 50%;
+  width: min(52px, calc(100% - 24px));
+  height: 3px;
+  border-radius: 999px;
+  background: var(--pltabs-accent-line);
+  translate: -50% 0;
+}
+
+/* ── panel ── */
+
+.pltabs__panel {
+  position: relative;
+  z-index: 2;
+  padding: 16px 18px 20px;
+}
+
+@media (max-width: 640px) {
+  .pltabs__tab {
+    min-width: 0;
+    padding: 0 13px;
+    font-size: 12.5px;
+  }
+
+  .pltabs__panel {
+    padding: 14px 12px 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pltabs__strip,
+  .pltabs__body,
+  .pltabs__bodyFill,
+  .pltabs__blob,
+  .pltabs__tab,
+  .pltabs__badge {
+    transition: none;
+  }
+}

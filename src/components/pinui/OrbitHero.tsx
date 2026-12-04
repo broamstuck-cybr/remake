@@ -123,11 +123,11 @@ export function OrbitHero({
 
       {/* Bracket Chapter Indicator */}
       <nav aria-label="Điều hướng chương trang chủ" className="shrink-0">
-        <ul className="flex flex-wrap gap-2 lg:flex-col lg:items-end lg:gap-1.5">
+        <ul className="flex flex-wrap gap-x-3 gap-y-1.5 lg:flex-col lg:items-end lg:gap-1.5">
           {sections.map((item, i) => {
             const isActive = activeIdx === i;
             const inner = (
-              <span className="inline-flex items-center gap-1.5 text-xs font-medium sm:text-sm">
+              <span className="inline-flex items-center gap-1.5 text-xs font-medium whitespace-nowrap sm:text-sm">
                 {isActive && (
                   <motion.span
                     layoutId="orbit-br-l"

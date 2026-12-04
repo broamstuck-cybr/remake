@@ -1,0 +1,575 @@
+/* ===========================================================================
+   Search Card (PinUI).
+
+   Morphing command search bar/modal with a gliding hover sheet (.psearch__sheet),
+   drawn glossy miniature tiles (.psearch__tile-art), rolling CountBadge,
+   and gradient category filter chips.
+=========================================================================== */
+
+.psearch {
+  --psearch-card: #f8f8f9;
+  --psearch-card-ring: rgb(0 0 0 / 0.08);
+  --psearch-card-shadow: 0 28px 70px -20px rgb(16 24 48 / 0.28), 0 4px 12px -2px rgb(0 0 0 / 0.08);
+  --psearch-panel: rgb(255 255 255 / 0.86);
+  --psearch-panel-border: rgb(0 0 0 / 0.06);
+  --psearch-text: #10141f;
+  --psearch-muted: #525866;
+  --psearch-faint: #687387;
+  --psearch-placeholder: #8a92a3;
+  --psearch-divider: rgb(0 0 0 / 0.065);
+  --psearch-sheet: #ffffff;
+  --psearch-sheet-shadow: 0 10px 26px -10px rgb(0 0 0 / 0.16), 0 1px 3px rgb(0 0 0 / 0.05);
+  --psearch-btn: #e9e9eb;
+  --psearch-btn-hover: #dfdfe2;
+  --psearch-btn-fg: #55555b;
+  --psearch-accent: #b87a14;
+  --psearch-signal: #0f7a68;
+  --psearch-danger: #e46a2e;
+  --psearch-tip-bg: #111113;
+  --psearch-tip-fg: #ffffff;
+  --psearch-kbd-bg: rgb(0 0 0 / 0.04);
+  --psearch-kbd-border: rgb(0 0 0 / 0.08);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  color: var(--psearch-text);
+  font-family: var(--font-sans, "Montserrat", ui-sans-serif, system-ui, sans-serif);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.psearch--open {
+  align-items: flex-start;
+}
+
+[data-theme="dark"] .psearch,
+.psearch[data-theme="dark"] {
+  --psearch-card: #121726;
+  --psearch-card-ring: rgb(255 255 255 / 0.12);
+  --psearch-card-shadow: 0 32px 80px -20px rgb(0 0 0 / 0.85), 0 2px 8px -2px rgb(0 0 0 / 0.6);
+  --psearch-panel: #171e30;
+  --psearch-panel-border: rgb(255 255 255 / 0.08);
+  --psearch-text: #f3efe6;
+  --psearch-muted: #a6aec0;
+  --psearch-faint: #7b859a;
+  --psearch-placeholder: #687387;
+  --psearch-divider: rgb(255 255 255 / 0.07);
+  --psearch-sheet: #212a42;
+  --psearch-sheet-shadow: 0 12px 28px -10px rgb(0 0 0 / 0.7), inset 0 1px 0 rgb(255 255 255 / 0.07);
+  --psearch-btn: #232b40;
+  --psearch-btn-hover: #2d3752;
+  --psearch-btn-fg: #cfd5e3;
+  --psearch-accent: #e8b454;
+  --psearch-signal: #68c4b0;
+  --psearch-danger: #f28a55;
+  --psearch-tip-bg: #f3efe6;
+  --psearch-tip-fg: #10141f;
+  --psearch-kbd-bg: rgb(255 255 255 / 0.06);
+  --psearch-kbd-border: rgb(255 255 255 / 0.12);
+}
+
+.psearch *,
+.psearch *::before,
+.psearch *::after {
+  box-sizing: border-box;
+}
+
+.psearch :where(button) {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* ---------------------------------------------------------------- the morphing card */
+
+.psearch__card {
+  position: relative;
+  width: min(320px, 100%);
+  overflow: hidden;
+  background: var(--psearch-card);
+  box-shadow: var(--psearch-card-shadow), 0 0 0 1px var(--psearch-card-ring);
+  cursor: text;
+  will-change: transform;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.psearch__card--open {
+  width: min(640px, 100%);
+  cursor: auto;
+}
+
+.psearch__bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 52px;
+  padding: 0 12px 0 16px;
+}
+
+.psearch__glass {
+  display: flex;
+  flex-shrink: 0;
+  color: var(--psearch-faint);
+  transition: color 0.2s ease;
+}
+
+.psearch__card--open .psearch__glass {
+  color: var(--psearch-accent);
+}
+
+.psearch__input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--psearch-text);
+  caret-color: var(--psearch-accent);
+  font: inherit;
+  font-size: 14.5px;
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.psearch__input::placeholder {
+  color: var(--psearch-placeholder);
+  opacity: 1;
+}
+
+.psearch__input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.psearch__close {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  background: var(--psearch-btn);
+  color: var(--psearch-btn-fg);
+  outline: none;
+  transition: background-color 0.2s ease;
+}
+
+.psearch__kbd {
+  flex-shrink: 0;
+  margin-right: 4px;
+  padding: 2px 7px;
+  border: 1px solid var(--psearch-kbd-border);
+  border-radius: 6px;
+  background: var(--psearch-kbd-bg);
+  color: var(--psearch-muted);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+/* ---------------------------------------------------------------- the body */
+
+.psearch__body {
+  width: 100%;
+}
+
+.psearch__panel {
+  position: relative;
+  margin: 0 8px;
+  overflow: hidden;
+  border: 1px solid var(--psearch-panel-border);
+  background: var(--psearch-panel);
+}
+
+.psearch__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 38px;
+  padding: 0 16px;
+}
+
+.psearch__head-label {
+  color: var(--psearch-faint);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.psearch__action {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  color: var(--psearch-accent);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  outline: none;
+  transition: opacity 0.2s ease;
+}
+
+.psearch__foot {
+  height: 6px;
+}
+
+/* ---------------------------------------------------------------- the list */
+
+.psearch__list {
+  position: relative;
+  max-height: min(46vh, 360px);
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.psearch__sheet {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 2;
+  background: var(--psearch-sheet);
+  box-shadow: var(--psearch-sheet-shadow);
+  pointer-events: none;
+}
+
+.psearch__row {
+  position: relative;
+  overflow: hidden;
+  list-style: none;
+}
+
+.psearch__row--leaving {
+  pointer-events: none;
+}
+
+.psearch__divider {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 1px;
+  background: var(--psearch-divider);
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.psearch__row-body {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 11px 16px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.psearch__row-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.psearch__row-title,
+.psearch__row-sub {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.psearch__row-title {
+  color: var(--psearch-text);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: -0.01em;
+}
+
+.psearch__row-sub {
+  margin-top: 2px;
+  color: var(--psearch-muted);
+  font-size: 12px;
+  line-height: 17px;
+}
+
+.psearch__badge {
+  flex-shrink: 0;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--psearch-panel-border);
+  background: var(--psearch-kbd-bg);
+  color: var(--psearch-signal);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 10.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.psearch__remove-slot {
+  position: relative;
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+}
+
+.psearch__remove {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  color: var(--psearch-danger);
+  outline: none;
+  transition: background-color 0.2s ease;
+}
+
+.psearch__remove--idle {
+  pointer-events: none;
+}
+
+.psearch__tip {
+  position: absolute;
+  top: 50%;
+  right: calc(100% + 8px);
+  z-index: 10;
+  translate: 0 -50%;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: var(--psearch-tip-bg);
+  color: var(--psearch-tip-fg);
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.14);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 16px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.psearch__tip-arrow {
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  width: 8px;
+  height: 8px;
+  border-radius: 1px;
+  background: var(--psearch-tip-bg);
+  transform: translate(-4px, -50%) rotate(45deg);
+}
+
+.psearch__empty {
+  overflow: hidden;
+  list-style: none;
+}
+
+.psearch__empty > div {
+  padding: 28px 16px;
+  border-top: 1px solid var(--psearch-divider);
+  color: var(--psearch-faint);
+  font-size: 13px;
+  text-align: center;
+}
+
+/* ---------------------------------------------------------------- tiles: drawn at 76px, shown at 44 */
+
+.psearch__tile {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+}
+
+.psearch__tile-art {
+  position: relative;
+  width: 76px;
+  height: 76px;
+  overflow: hidden;
+  border-radius: 20px;
+  transform: scale(0.5789);
+  transform-origin: 0 0;
+}
+
+.psearch__tile-art > span {
+  position: absolute;
+}
+
+.psearch__window {
+  overflow: hidden;
+}
+
+.psearch__window-bar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 16px;
+  padding-left: 7px;
+  background: #7ec0fb;
+}
+
+.psearch__window-bar i {
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: #1f5fd6;
+}
+
+.psearch__window-line {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background: #a8d2fb;
+}
+
+.psearch__switch {
+  display: flex;
+  align-items: center;
+}
+
+.psearch__switch--on {
+  justify-content: flex-end;
+  padding-right: 3px;
+}
+
+.psearch__switch--off {
+  padding-left: 3px;
+}
+
+.psearch__switch i {
+  display: block;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+}
+
+.psearch__switch--on i {
+  background: #2fa83f;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.2);
+}
+
+.psearch__switch--off i {
+  border: 3px solid #3fbf50;
+  background: #ffffff;
+}
+
+/* ---------------------------------------------------------------- chips */
+
+.psearch__chips {
+  display: flex;
+  gap: 8px;
+  padding: 12px 14px 14px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.psearch__chips::-webkit-scrollbar {
+  display: none;
+}
+
+.psearch__chip {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 7px;
+  height: 32px;
+  padding: 0 12px 0 5px;
+  border-radius: 999px;
+  box-shadow: inset 0 1px 1px rgb(255 255 255 / 0.6);
+  color: #16181f;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  outline: none;
+  transition: filter 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
+}
+
+.psearch__chip[data-active="true"] {
+  box-shadow: inset 0 1px 1px rgb(255 255 255 / 0.8), 0 0 0 2px var(--psearch-accent);
+}
+
+.psearch__chip--lead {
+  background: linear-gradient(90deg, #f39a72 0%, #f7b48c 100%);
+  box-shadow: inset 0 1px 1px rgb(255 255 255 / 0.55);
+}
+
+.psearch__count,
+.psearch__chip-x {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  box-shadow: inset 0 1px 1px rgb(255 255 255 / 0.9), 0 1px 2px rgb(0 0 0 / 0.08);
+}
+
+.psearch__count {
+  position: relative;
+  overflow: hidden;
+  background: rgb(255 255 255 / 0.85);
+  color: #3a2a20;
+  font-size: 11.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.psearch__chip-x {
+  background: rgb(255 255 255 / 0.75);
+  color: #1d1d1f;
+  outline: none;
+  transition: background-color 0.2s ease;
+}
+
+@media (hover: hover) {
+  .psearch__close:hover {
+    background: var(--psearch-btn-hover);
+  }
+
+  .psearch__action:hover {
+    opacity: 0.72;
+  }
+
+  .psearch__remove:hover {
+    background: color-mix(in srgb, var(--psearch-danger) 12%, transparent);
+  }
+
+  .psearch__chip:hover {
+    filter: brightness(1.04);
+  }
+
+  .psearch__chip-x:hover {
+    background: #ffffff;
+  }
+}
+
+.psearch__close:focus-visible,
+.psearch__action:focus-visible {
+  box-shadow: 0 0 0 2px var(--psearch-accent);
+}
+
+.psearch__remove:focus-visible {
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--psearch-danger) 40%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .psearch__card,
+  .psearch__glass,
+  .psearch__divider {
+    transition: none;
+  }
+}
