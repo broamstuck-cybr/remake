@@ -1,3 +1,12 @@
+<p align="center">
+  <img width="100%" src=".github/atelier/cover.svg" alt="TeenSchools · Mô phỏng và học tập" />
+</p>
+
+<p align="center">
+  <a href="#tính-năng-chính"><img src=".github/atelier/action-1.svg" width="122" alt="Tính năng" /></a>&nbsp;
+  <a href="#cài-đặt-và-chạy"><img src=".github/atelier/action-2.svg" width="122" alt="Cài đặt" /></a>
+</p>
+
 # TeenSchools Remake (v2)
 
 Nền tảng học tập, mô phỏng Vật lý, lập trình Python & Scratch, luyện thi THPT theo chương trình GDPT 2018 và dự phóng hướng nghiệp EduFit AI, được xây dựng lại bằng React, TypeScript, Vite, Tailwind CSS v4, Motion và Three.js với giao diện Kính Lỏng (Liquid Glass) cùng bố cục Bento Grid.
