@@ -4,17 +4,20 @@
 
 # TeenSchools Remake (v2)
 
-**Không gian học tập tương tác với mô phỏng Vật lý, phòng Lab Python/Scratch và luyện thi.**
+Không gian học tập tương tác với mô phỏng Vật lý, phòng Lab Python/Scratch và luyện thi.
 
 `Bản dựng lại · React, Vite và Three.js`
 
-Ưu tiên ba lối vào: xem những gì học được, chạy thử trên máy và tra vị trí mã nguồn.
+**Lối vào**
 
-**ĐIỂM BẮT ĐẦU**　[Khu học tập](#tính-năng-chính) · [Yêu cầu](#yêu-cầu-môi-trường) · [Chạy trên máy](#cài-đặt-và-chạy) · [Cấu trúc thư mục](#cấu-trúc-thư-mục)
+<p>
+  <a href="#tính-năng-chính"><img src=".github/atelier/waypoint-1.svg" width="134" alt="Khu học tập" /></a>&nbsp;
+  <a href="#yêu-cầu-môi-trường"><img src=".github/atelier/waypoint-2.svg" width="134" alt="Yêu cầu" /></a>
+</p>
 
-<p align="center">
-  <a href="#tính-năng-chính"><img src=".github/atelier/action-1.svg" width="122" alt="Tính năng" /></a>&nbsp;
-  <a href="#cài-đặt-và-chạy"><img src=".github/atelier/action-2.svg" width="122" alt="Cài đặt" /></a>
+<p>
+  <a href="#cài-đặt-và-chạy"><img src=".github/atelier/waypoint-3.svg" width="134" alt="Chạy trên máy" /></a>&nbsp;
+  <a href="#cấu-trúc-thư-mục"><img src=".github/atelier/waypoint-4.svg" width="134" alt="Cấu trúc thư mục" /></a>
 </p>
 
 Nền tảng học tập, mô phỏng Vật lý, lập trình Python & Scratch, luyện thi THPT theo chương trình GDPT 2018 và dự phóng hướng nghiệp EduFit AI, được xây dựng lại bằng React, TypeScript, Vite, Tailwind CSS v4, Motion và Three.js với giao diện Kính Lỏng (Liquid Glass) cùng bố cục Bento Grid.
@@ -81,4 +84,4 @@ Phát hành theo giấy phép MIT. Xem chi tiết tại [LICENSE](LICENSE).
 
 ---
 
-**Tài liệu chọn lọc**　[Chạy trên máy](#cài-đặt-và-chạy) · [Cấu trúc thư mục](#cấu-trúc-thư-mục) · [Quay lên đầu](#teenschools-remake-v2)
+<p><a href="#teenschools-remake-v2"><img src=".github/atelier/marginalia.svg" width="134" alt="Về đầu trang" /></a></p>
