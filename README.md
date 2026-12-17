@@ -2,16 +2,31 @@
   <img width="100%" src=".github/atelier/cover.svg" alt="TeenSchools · Mô phỏng và học tập" />
 </p>
 
+# TeenSchools Remake (v2)
+
+**Không gian học tập tương tác với mô phỏng Vật lý, phòng Lab Python/Scratch và luyện thi.**
+
+`Bản dựng lại · React, Vite và Three.js`
+
+Ưu tiên ba lối vào: xem những gì học được, chạy thử trên máy và tra vị trí mã nguồn.
+
+**ĐIỂM BẮT ĐẦU**　[Khu học tập](#tính-năng-chính) · [Yêu cầu](#yêu-cầu-môi-trường) · [Chạy trên máy](#cài-đặt-và-chạy) · [Cấu trúc thư mục](#cấu-trúc-thư-mục)
+
 <p align="center">
   <a href="#tính-năng-chính"><img src=".github/atelier/action-1.svg" width="122" alt="Tính năng" /></a>&nbsp;
   <a href="#cài-đặt-và-chạy"><img src=".github/atelier/action-2.svg" width="122" alt="Cài đặt" /></a>
 </p>
 
-# TeenSchools Remake (v2)
-
 Nền tảng học tập, mô phỏng Vật lý, lập trình Python & Scratch, luyện thi THPT theo chương trình GDPT 2018 và dự phóng hướng nghiệp EduFit AI, được xây dựng lại bằng React, TypeScript, Vite, Tailwind CSS v4, Motion và Three.js với giao diện Kính Lỏng (Liquid Glass) cùng bố cục Bento Grid.
 
+<img src=".github/atelier/chapter-1.svg" width="100%" alt="" />
+
 ## Tính năng chính
+
+**Tìm theo mục đích:** vào phòng mô phỏng để thử thí nghiệm; vào Lab để viết code; vào phòng thi để luyện đề.
+
+<details>
+<summary>Xem danh mục đầy đủ và các tuyến trang</summary>
 
 - **Trang chủ 3D & Hệ sinh thái (`/`)**: Hệ Mặt Trời 3D WebGL2 tương tác 8 hành tinh, đồng hồ thống kê, lộ trình Tiểu học – THCS – THPT, linh vật Corgi pixel và tìm kiếm nhanh `Ctrl+K` / `⌘K`.
 - **Khoá học & Giáo trình Python 17 bài (`/khoa-hoc`, `/khoa-hoc/python`)**: 6 khoá học chuẩn GDPT 2018 và giáo trình Python 3 gồm 5 chương, 17 bài học với lý thuyết, code mẫu chạy trực tiếp, bài thực hành và bài kiểm tra chấm điểm tự động.
@@ -24,6 +39,8 @@ Nền tảng học tập, mô phỏng Vật lý, lập trình Python & Scratch, 
 - **EduFit AI Hướng nghiệp (`/edufit`)**: Khảo sát RIASEC 60 câu với biểu đồ Radar 6 trục, đối chiếu 170 ngành học và 61 trường đại học theo 3 phân vùng trúng tuyển.
 - **Kho tài liệu (`/kho-tai-lieu`)**: 11 chuyên đề Toán, Vật lý, Tin học và Hướng nghiệp kèm hộp thư mục tương tác 3D.
 - **Cổng học viên mẫu (`/hoc-vien`, `/dang-nhap`)**: Lưu cục bộ trên trình duyệt tiến độ học Python, lịch sử làm đề, điểm trò chơi và nhiệm vụ lớp học mẫu.
+
+</details>
 
 ## Yêu cầu môi trường
 
@@ -46,6 +63,8 @@ npm run build
 npm run preview
 ```
 
+<img src=".github/atelier/chapter-2.svg" width="100%" alt="" />
+
 ## Cấu trúc thư mục
 
 - `src/components/pinui/` — 25 thành phần giao diện tương tác (Navbar, OrbitHero, LiquidTabs, ThermalDial, FileBox, SearchCard, v.v.).
@@ -59,3 +78,7 @@ npm run preview
 ## Bản quyền
 
 Phát hành theo giấy phép MIT. Xem chi tiết tại [LICENSE](LICENSE).
+
+---
+
+**Tài liệu chọn lọc**　[Chạy trên máy](#cài-đặt-và-chạy) · [Cấu trúc thư mục](#cấu-trúc-thư-mục) · [Quay lên đầu](#teenschools-remake-v2)
